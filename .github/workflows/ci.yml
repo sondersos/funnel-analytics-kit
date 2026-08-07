@@ -94,7 +94,7 @@ jobs:
 
       - name: Install Evidence dependencies
         working-directory: dashboard
-        run: npm ci
+        run: npm install
 
       - name: Build Evidence sources
         working-directory: dashboard
