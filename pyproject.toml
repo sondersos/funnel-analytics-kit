@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "funnel-analytics-kit"
+version = "0.1.0"
+description = "A reproducible synthetic funnel analytics pipeline built with Python, DuckDB, and dbt."
+requires-python = ">=3.9"
+dependencies = [
+  "duckdb>=1.4,<1.5",
+  "PyYAML>=6.0,<7.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "dbt-core>=1.10,<1.11",
+  "dbt-duckdb>=1.10,<1.11",
+  "pytest>=8.4,<9.0",
+]
+
+[tool.setuptools]
+packages = ["generator", "ingestion"]
+
+[tool.pytest.ini_options]
+addopts = "-ra --strict-markers"
+testpaths = ["tests"]

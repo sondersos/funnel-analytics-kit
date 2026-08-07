@@ -1,0 +1,18 @@
+revenue_id,contact_hash,channel,signed_at,amount_usd,status
+rev_000001,d225068f77a049f56e8a,organic_content,2025-03-24 02:37:02,3250.00,signed
+rev_000002,208c330e470ff74534ce,organic_content,2025-02-02 19:08:29,2000.00,signed
+rev_000003,0a7b7e18028705963038,organic_content,2025-04-17 15:25:11,1750.00,signed
+rev_000004,f52e7581f2f5be7ab6f4,organic_content,2025-02-14 11:07:39,2750.00,signed
+rev_000005,bd11a7ca1182fadb521b,organic_content,2025-01-28 17:05:51,6500.00,signed
+rev_000006,b1dac943e9b37fb1fc5f,organic_content,2025-07-03 18:12:45,1750.00,signed
+rev_000007,f75ba2adc78a2f80fc2e,organic_content,2025-03-20 18:53:27,4750.00,signed
+rev_000008,d532923a2c2883fb5cc9,organic_content,2025-07-22 21:15:21,3250.00,signed
+rev_000009,6f21a9c1700c6f20d81e,organic_content,2025-07-06 03:40:14,4250.00,signed
+rev_000010,01a672dd208a3cfcf5f5,direct_message,2025-05-02 09:43:35,6250.00,signed
+rev_000011,f3ef4983b2a67e7c7452,direct_message,2025-04-12 11:04:41,4250.00,signed
+rev_000012,2807bc9d4a5379ff7813,direct_message,2025-04-08 22:38:26,1500.00,signed
+rev_000013,cfc9dc236c1d18ae6bf1,direct_message,2025-07-23 11:00:05,7000.00,signed
+rev_000014,47aba06907109cccb2c2,direct_message,2025-05-13 18:19:34,7000.00,signed
+rev_000015,2947b3e32e12590b85ca,direct_message,2025-04-03 09:35:33,3500.00,signed
+rev_000016,64049dc8fba42330995a,direct_message,2025-07-14 11:51:23,3750.00,signed
+rev_000017,36290cce5eb91a3c42a3,direct_message,2025-01-22 03:53:55,6250.00,signed

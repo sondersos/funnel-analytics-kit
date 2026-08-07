@@ -1,0 +1,70 @@
+version: 1
+
+sources:
+  - name: content_performance
+    file: content_performance.csv
+    table: content_performance
+    columns:
+      touch_id: VARCHAR
+      contact_hash: VARCHAR
+      channel: VARCHAR
+      content_asset: VARCHAR
+      impression_at: TIMESTAMP
+      profile_view_at: TIMESTAMP
+      engagement_at: TIMESTAMP
+      hours_spent: DOUBLE
+
+  - name: outreach_activity
+    file: outreach_activity.csv
+    table: outreach_activity
+    columns:
+      activity_id: VARCHAR
+      contact_hash: VARCHAR
+      channel: VARCHAR
+      outreach_sent_at: TIMESTAMP
+      profile_view_at: TIMESTAMP
+      engagement_at: TIMESTAMP
+      conversation_started_at: TIMESTAMP
+      qualified_at: TIMESTAMP
+      proposal_sent_at: TIMESTAMP
+      hours_spent: DOUBLE
+      outcome: VARCHAR
+
+  - name: marketplace_proposals
+    file: marketplace_proposals.csv
+    table: marketplace_proposals
+    columns:
+      proposal_id: VARCHAR
+      contact_hash: VARCHAR
+      channel: VARCHAR
+      proposal_sent_at: TIMESTAMP
+      replied_at: TIMESTAMP
+      interview_at: TIMESTAMP
+      hired_at: TIMESTAMP
+      hours_spent: DOUBLE
+      outcome: VARCHAR
+
+  - name: calls
+    file: calls.csv
+    table: calls
+    columns:
+      call_id: VARCHAR
+      contact_hash: VARCHAR
+      channel: VARCHAR
+      booked_at: TIMESTAMP
+      held_at: TIMESTAMP
+      duration_minutes: INTEGER
+      hours_spent: DOUBLE
+      outcome: VARCHAR
+
+  - name: revenue
+    file: revenue.csv
+    table: revenue
+    columns:
+      revenue_id: VARCHAR
+      contact_hash: VARCHAR
+      channel: VARCHAR
+      signed_at: TIMESTAMP
+      amount_usd: DOUBLE
+      status: VARCHAR
+
