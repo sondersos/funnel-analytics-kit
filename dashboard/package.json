@@ -1,0 +1,32 @@
+{
+  "name": "funnel-analytics-kit-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "evidence dev --open /funnel-analytics-kit",
+    "sources": "evidence sources",
+    "sources:strict": "evidence sources --strict",
+    "build": "evidence build",
+    "build:strict": "evidence build:strict",
+    "preview": "evidence preview"
+  },
+  "engines": {
+    "node": ">=20.19.5 <21",
+    "npm": ">=10"
+  },
+  "dependencies": {
+    "@evidence-dev/core-components": "5.4.2",
+    "@evidence-dev/duckdb": "2.0.1",
+    "@evidence-dev/evidence": "40.1.8"
+  },
+  "devDependencies": {
+    "typescript": "5.4.2"
+  },
+  "overrides": {
+    "axios": "^1.7.4",
+    "jsonwebtoken": "9.0.0",
+    "sqlite3": "5.1.5",
+    "trim@<0.0.3": ">0.0.3"
+  }
+}

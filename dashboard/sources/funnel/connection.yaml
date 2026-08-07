@@ -1,0 +1,5 @@
+name: funnel
+type: duckdb
+options:
+  # Resolved from this source directory to the warehouse built by dbt.
+  filename: ../../../data/warehouse/funnel.duckdb

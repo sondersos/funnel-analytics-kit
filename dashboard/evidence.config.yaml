@@ -1,0 +1,64 @@
+appearance:
+  default: light
+  switcher: true
+
+deployment:
+  basePath: /funnel-analytics-kit
+
+theme:
+  colorPalettes:
+    default:
+      light:
+        - "#0f766e"
+        - "#2563eb"
+        - "#d97706"
+        - "#7c3aed"
+        - "#0891b2"
+        - "#65a30d"
+        - "#dc2626"
+        - "#475569"
+      dark:
+        - "#2dd4bf"
+        - "#60a5fa"
+        - "#fbbf24"
+        - "#a78bfa"
+        - "#22d3ee"
+        - "#a3e635"
+        - "#f87171"
+        - "#94a3b8"
+  colorScales:
+    default:
+      light:
+        - "#ccfbf1"
+        - "#0f766e"
+      dark:
+        - "#134e4a"
+        - "#5eead4"
+  colors:
+    primary:
+      light: "#0f766e"
+      dark: "#2dd4bf"
+    accent:
+      light: "#d97706"
+      dark: "#fbbf24"
+    base:
+      light: "#ffffff"
+      dark: "#0f172a"
+    info:
+      light: "#2563eb"
+      dark: "#60a5fa"
+    positive:
+      light: "#15803d"
+      dark: "#4ade80"
+    warning:
+      light: "#d97706"
+      dark: "#fbbf24"
+    negative:
+      light: "#b91c1c"
+      dark: "#f87171"
+
+plugins:
+  components:
+    "@evidence-dev/core-components": {}
+  datasources:
+    "@evidence-dev/duckdb": {}
