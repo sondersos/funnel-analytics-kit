@@ -75,7 +75,9 @@ revenue_events as (
         'revenue:' || revenue_id as source_detail,
         'won' as source_outcome
     from {{ ref('stg_revenue') }}
-    where status = 'signed'
+    where
+        status = 'signed'
+        and channel in ('organic_content', 'direct_message')
 ),
 
 marketplace_events as (

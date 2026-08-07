@@ -79,9 +79,9 @@ Business definitions must stop at this boundary. If a chart needs a new governed
 
 `dashboard/sources/funnel/connection.yaml` opens the built DuckDB warehouse read-only. Each source SQL file is intentionally thin—`select * from <dbt_model>`—so Evidence does not create a second transformation layer.
 
-`npm run sources` materializes those exports for Evidence. Page-level SQL may filter, group, rank, and format the exported fields, but the metric meanings come from [`METRICS.md`](METRICS.md) and the owning dbt models.
+`npm run sources:strict` materializes those exports for Evidence. Page-level SQL may filter, group, rank, and format the exported fields, but the metric meanings come from [`METRICS.md`](METRICS.md) and the owning dbt models.
 
-`npm run build` creates a static site beneath `dashboard/build/funnel-analytics-kit`, matching the `/funnel-analytics-kit` GitHub Pages base path.
+`npm run build:strict` creates a static site beneath `dashboard/build/funnel-analytics-kit`, matching the `/funnel-analytics-kit` GitHub Pages base path.
 
 ## Unified event model
 
@@ -164,9 +164,9 @@ sequenceDiagram
     Python->>Python: Validate contracts and load DuckDB
     Runner->>dbt: Build models and run tests
     dbt-->>Runner: Tested marts and documentation artifacts
-    Runner->>Evidence: npm run sources
+    Runner->>Evidence: npm run sources:strict
     Evidence->>dbt: Read marts from funnel.duckdb
-    Runner->>Evidence: npm run build
+    Runner->>Evidence: npm run build:strict
     Evidence-->>Runner: Static site artifact
     Runner->>Pages: Upload and deploy artifact
 ```

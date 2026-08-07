@@ -112,7 +112,6 @@ models:
         tests: [not_null, non_negative]
       - name: conversion_rate
         tests:
-          - not_null
           - accepted_range:
               arguments:
                 min_value: 0
@@ -121,7 +120,6 @@ models:
         tests: [non_negative]
       - name: trailing_4_week_conversion_rate
         tests:
-          - not_null
           - accepted_range:
               arguments:
                 min_value: 0

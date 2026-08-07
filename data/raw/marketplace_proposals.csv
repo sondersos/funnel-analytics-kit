@@ -1,8 +1,8 @@
 proposal_id,contact_hash,channel,proposal_sent_at,replied_at,interview_at,hired_at,hours_spent,outcome
 mkt_000001,836e6ba535a6f6224dcc,services_marketplace,2025-02-10 10:18:17,,,,0.360,open
 mkt_000002,140cb61919f3d2fa999f,services_marketplace,2025-04-24 10:08:29,2025-04-29 04:08:29,2025-05-07 04:46:08,2025-05-16 21:27:29,0.657,won
-mkt_000003,716900b3206d146fab88,services_marketplace,2025-01-31 04:55:57,,,,0.625,lost
-mkt_000004,16a4ad97d2dcba363e96,services_marketplace,2025-02-22 21:02:01,,,,0.379,lost
+mkt_000003,716900b3206d146fab88,services_marketplace,2025-03-12 20:30:36,,,,0.448,lost
+mkt_000004,16a4ad97d2dcba363e96,services_marketplace,2025-04-01 04:17:22,,,,0.272,lost
 mkt_000005,04ddaa049c965166586d,services_marketplace,2025-05-12 16:50:56,,,,0.380,lost
 mkt_000006,21b10aa25dfc0a40c8fd,services_marketplace,2025-01-10 17:41:40,,,,0.386,open
 mkt_000007,63363108e22f7ed613b2,services_marketplace,2025-01-24 17:56:49,2025-01-25 06:19:01,2025-02-01 14:40:34,,0.689,open
@@ -46,705 +46,705 @@ mkt_000044,0d01b395135621d2f37c,services_marketplace,2025-03-31 23:15:30,2025-04
 mkt_000045,a60351ca82bffb3b67c3,services_marketplace,2025-01-15 17:58:34,2025-01-21 18:28:44,,,0.421,lost
 mkt_000046,7d27e1b6e8f695f1c6aa,services_marketplace,2025-06-12 12:17:15,,,,0.685,open
 mkt_000047,bd5e76d2cfa6e8d1da91,services_marketplace,2025-04-26 13:24:30,2025-04-27 03:22:36,2025-04-30 00:31:08,2025-05-06 10:57:30,0.727,won
-mkt_000048,9e3e19d9f85ec0ca9673,services_marketplace,2025-04-21 02:56:22,,,,0.548,lost
-mkt_000049,d2df1f092ef5473f4df8,services_marketplace,2025-04-16 09:51:06,,,,0.448,lost
-mkt_000050,a90f168c58e6e8995678,services_marketplace,2025-06-14 00:42:30,,,,0.631,open
-mkt_000051,f6f034b3e5b049d5dfde,services_marketplace,2025-04-13 08:01:59,,,,0.647,lost
-mkt_000052,e26204807d26c054c4b9,services_marketplace,2025-02-12 22:55:13,,,,0.502,open
-mkt_000053,37e4dc36d2466adcf794,services_marketplace,2025-02-14 18:54:05,,,,0.620,open
-mkt_000054,a52daed6eb5f7d3a3486,services_marketplace,2025-07-05 16:09:42,,,,0.436,open
-mkt_000055,8ec99669af56883fb8e7,services_marketplace,2025-04-01 20:52:16,,,,0.576,open
-mkt_000056,2505108f949bb5bdf191,services_marketplace,2025-04-26 13:08:59,2025-04-26 20:00:41,2025-04-28 21:42:42,,0.749,lost
-mkt_000057,6df0e2ecb740dde64da0,services_marketplace,2025-06-16 02:08:58,2025-06-17 05:57:09,2025-06-25 16:10:06,,0.662,open
-mkt_000058,c932ab140fa17d995a82,services_marketplace,2025-06-20 20:26:08,,,,0.675,open
-mkt_000059,0fa1fa1b36fee96c6f29,services_marketplace,2025-05-16 21:42:47,2025-05-18 05:58:13,,,0.423,lost
-mkt_000060,664fd149ce961759a94c,services_marketplace,2025-02-13 15:09:14,,,,0.682,lost
-mkt_000061,a4e96d49bb2c06d6eea5,services_marketplace,2025-05-28 01:04:27,,,,0.492,lost
-mkt_000062,79ffdf0c2b1b5b5a2984,services_marketplace,2025-01-08 13:51:55,,,,0.514,lost
-mkt_000063,02885bffd188648533f0,services_marketplace,2025-03-31 00:59:53,,,,0.376,lost
-mkt_000064,00fa7d4e1ec8f575bfd5,services_marketplace,2025-06-29 03:56:03,2025-07-01 22:23:59,,,0.554,open
-mkt_000065,0db707cded86022870f4,services_marketplace,2025-05-18 00:59:07,,,,0.574,lost
-mkt_000066,447fb80f724cf86ee4c5,services_marketplace,2025-02-02 21:52:09,2025-02-04 13:46:53,2025-02-09 18:56:37,2025-02-12 00:13:32,0.523,won
-mkt_000067,bfcc967c5570f92c0481,services_marketplace,2025-01-27 07:05:23,,,,0.658,lost
-mkt_000068,e0d3a688141176012615,services_marketplace,2025-05-21 16:31:03,,,,0.533,lost
-mkt_000069,784f5355f042a7aa81e6,services_marketplace,2025-04-17 09:19:43,2025-04-21 16:48:59,,,0.582,lost
-mkt_000070,9ccc276ac063e24fd368,services_marketplace,2025-05-28 05:16:26,,,,0.470,lost
-mkt_000071,c3ba3289aa38ecf94a61,services_marketplace,2025-01-31 21:52:59,,,,0.730,lost
-mkt_000072,485baace7773d3a059e0,services_marketplace,2025-06-27 10:45:30,,,,0.571,open
-mkt_000073,4963b15aec485983fe48,services_marketplace,2025-04-03 20:13:30,,,,0.450,open
-mkt_000074,819b9b6838faf4d57c1c,services_marketplace,2025-01-16 23:31:02,2025-01-19 03:44:20,,,0.652,lost
-mkt_000075,f95ac2afbe52855af87a,services_marketplace,2025-04-30 06:34:15,,,,0.410,lost
-mkt_000076,6a8a1002e27e80308240,services_marketplace,2025-05-16 18:18:43,,,,0.498,lost
-mkt_000077,6d4e3de2c4343aa6dd89,services_marketplace,2025-05-14 03:20:21,,,,0.674,lost
-mkt_000078,fc48e5df823f41290724,services_marketplace,2025-03-17 09:14:47,,,,0.294,lost
-mkt_000079,ada5b3e6146345ea9e2c,services_marketplace,2025-07-06 08:24:23,2025-07-11 15:18:44,2025-07-15 15:28:36,,0.355,open
-mkt_000080,2a523993e75c416a804c,services_marketplace,2025-06-25 15:01:19,,,,0.738,open
-mkt_000081,f695db7e747779bc4c6f,services_marketplace,2025-04-01 11:26:02,,,,0.614,lost
-mkt_000082,2a98ce6b808104764c50,services_marketplace,2025-06-26 03:05:55,2025-06-26 13:50:52,2025-06-29 20:52:17,2025-07-04 05:36:36,0.371,won
-mkt_000083,2b3a268b5e573c959618,services_marketplace,2025-05-06 20:44:55,,,,0.667,lost
-mkt_000084,36d107df0340aa92918f,services_marketplace,2025-03-12 12:06:15,,,,0.616,lost
-mkt_000085,3b39338e9d8f67076fe7,services_marketplace,2025-04-03 13:16:20,,,,0.440,lost
-mkt_000086,fc07800ef60d92212948,services_marketplace,2025-02-25 02:04:21,,,,0.377,lost
-mkt_000087,73cda1d042b6545defc2,services_marketplace,2025-06-15 02:19:36,,,,0.595,lost
-mkt_000088,cc29b5730a44a63e700d,services_marketplace,2025-01-20 03:07:13,,,,0.492,lost
-mkt_000089,757934a852b951c00c42,services_marketplace,2025-02-24 10:51:46,,,,0.267,lost
-mkt_000090,256a8c3d223b7f4c07a2,services_marketplace,2025-02-15 18:31:42,,,,0.738,open
-mkt_000091,d99b52d21f654c50e29a,services_marketplace,2025-06-01 16:28:32,,,,0.631,lost
-mkt_000092,743a845006a86e4236f3,services_marketplace,2025-03-13 06:09:47,,,,0.688,lost
-mkt_000093,3895989ceb5afa154571,services_marketplace,2025-05-03 07:47:23,,,,0.273,lost
-mkt_000094,3126dde33e53eef9082f,services_marketplace,2025-03-18 18:14:26,,,,0.714,lost
-mkt_000095,7e41b0fc6f5c11292c9b,services_marketplace,2025-04-14 11:00:03,,,,0.590,lost
-mkt_000096,343b6e4b2a99d01ec9b9,services_marketplace,2025-02-21 03:03:12,,,,0.525,lost
-mkt_000097,e48290791795a42d4274,services_marketplace,2025-01-19 22:22:36,2025-01-24 01:55:46,2025-02-02 02:55:55,,0.399,open
-mkt_000098,7c6b7f77f0ffc709106a,services_marketplace,2025-05-09 18:41:00,,,,0.277,open
-mkt_000099,fcd57068e2282c529f97,services_marketplace,2025-04-16 20:17:38,,,,0.671,lost
-mkt_000100,4070bf51ed461c5822ef,services_marketplace,2025-03-16 07:36:18,,,,0.287,lost
-mkt_000101,e7a316c720e34578c022,services_marketplace,2025-04-26 23:28:04,,,,0.373,lost
-mkt_000102,363edaeb4d5d6a95d907,services_marketplace,2025-06-19 04:55:21,,,,0.429,open
-mkt_000103,0fe653ef70dfeb3f8b10,services_marketplace,2025-06-11 04:07:31,2025-06-14 13:43:24,2025-06-16 01:50:01,2025-06-24 12:17:11,0.316,won
-mkt_000104,40f97f550d3cef3816fd,services_marketplace,2025-06-20 22:26:52,,,,0.573,open
-mkt_000105,64ab70f9da1da9d1cef9,services_marketplace,2025-07-01 16:22:18,,,,0.300,open
-mkt_000106,47e37e9a260787a93982,services_marketplace,2025-02-22 02:16:09,2025-02-22 20:11:09,2025-02-24 23:18:11,,0.481,open
-mkt_000107,eb478e564da4cc27fc3f,services_marketplace,2025-02-02 00:26:29,,,,0.685,lost
-mkt_000108,f38399307c745b355537,services_marketplace,2025-06-28 07:24:24,,,,0.556,open
-mkt_000109,8237ae3b1c12487c89c9,services_marketplace,2025-01-11 21:40:55,,,,0.673,lost
-mkt_000110,ba067b4b291f20fecbeb,services_marketplace,2025-03-02 08:37:45,,,,0.719,open
-mkt_000111,06aaffaee9bbc12cb238,services_marketplace,2025-04-20 04:17:13,,,,0.387,lost
-mkt_000112,f1859c892f634d371f5c,services_marketplace,2025-03-07 04:14:13,,,,0.327,lost
-mkt_000113,4f63916002ffb20beb42,services_marketplace,2025-04-03 06:48:56,2025-04-09 22:55:47,,,0.290,lost
-mkt_000114,e5d1c98adb3513b34768,services_marketplace,2025-04-13 22:10:59,2025-04-14 02:45:37,,,0.489,lost
-mkt_000115,39b6052c7b4782656255,services_marketplace,2025-05-02 07:02:23,,,,0.470,lost
-mkt_000116,e8695d9a26cfab5d807d,services_marketplace,2025-01-23 15:36:05,,,,0.700,lost
-mkt_000117,50ee1c3753551edda1b5,services_marketplace,2025-02-15 11:58:05,,,,0.294,lost
-mkt_000118,362f0c0d0a361a700604,services_marketplace,2025-04-15 19:53:21,,,,0.407,lost
-mkt_000119,91b43379a863e1525f5c,services_marketplace,2025-06-26 07:33:18,,,,0.347,open
-mkt_000120,26d7a9901998b18a1064,services_marketplace,2025-04-29 12:51:25,,,,0.315,open
-mkt_000121,c8aeb1d36ceac7e5f563,services_marketplace,2025-03-20 08:22:33,,,,0.348,lost
-mkt_000122,5ef7d4261c15b51d264b,services_marketplace,2025-02-25 06:24:22,,,,0.560,lost
-mkt_000123,c84f3e90e91db11e9b9f,services_marketplace,2025-01-25 09:28:00,,,,0.357,open
-mkt_000124,78251781c881b6572af0,services_marketplace,2025-06-04 08:17:12,,,,0.269,lost
-mkt_000125,59a92856d59ae22eb88e,services_marketplace,2025-04-10 22:31:30,,,,0.476,open
-mkt_000126,8c7542802482ef45aeab,services_marketplace,2025-05-17 22:50:06,,,,0.387,lost
-mkt_000127,a344f7058e03091a8789,services_marketplace,2025-05-03 09:35:42,,,,0.477,lost
-mkt_000128,0d390781f64ca2aecbac,services_marketplace,2025-05-22 04:09:50,,,,0.710,lost
-mkt_000129,4b2f8fe1a672316b0217,services_marketplace,2025-01-25 03:18:13,2025-01-28 14:25:18,2025-02-03 21:58:09,,0.277,lost
-mkt_000130,3c854652b9a89359b416,services_marketplace,2025-03-28 01:54:22,,,,0.252,lost
-mkt_000131,b3d51c1a8bf27c0d9c65,services_marketplace,2025-06-22 04:36:25,,,,0.645,open
-mkt_000132,b481cbe395dc5d4e1978,services_marketplace,2025-04-16 20:17:11,,,,0.746,lost
-mkt_000133,9f2c972b280c87e22557,services_marketplace,2025-01-08 05:10:41,,,,0.684,open
-mkt_000134,e1b8d069896ea371802c,services_marketplace,2025-06-23 19:38:30,,,,0.408,open
-mkt_000135,6f2da0e9bf90d46d8d5d,services_marketplace,2025-03-14 16:38:34,,,,0.385,lost
-mkt_000136,3a49a27ff79e071808f6,services_marketplace,2025-01-12 17:03:48,,,,0.509,lost
-mkt_000137,decf22ae73e8f477bb18,services_marketplace,2025-03-26 21:20:31,,,,0.668,lost
-mkt_000138,2f7ca15e78d736cdc660,services_marketplace,2025-03-24 12:17:05,,,,0.591,open
-mkt_000139,18ed3598f662002daa6d,services_marketplace,2025-01-10 23:27:29,,,,0.607,lost
-mkt_000140,bd8cb65b55f4b02636cb,services_marketplace,2025-01-20 22:20:51,,,,0.632,lost
-mkt_000141,3f8ba5cb09b72e64f5f8,services_marketplace,2025-06-11 02:05:20,2025-06-15 12:09:13,,,0.492,lost
-mkt_000142,ab6cbe9e2141660eef08,services_marketplace,2025-03-12 23:28:01,,,,0.542,lost
-mkt_000143,8aa65f31db46b8ffc863,services_marketplace,2025-02-22 10:55:15,,,,0.688,lost
-mkt_000144,263d1ffcf4a6a18bbd56,services_marketplace,2025-01-16 00:33:52,2025-01-22 02:59:40,2025-01-27 09:08:06,,0.742,lost
-mkt_000145,fa3e4af68cf8d2a619a8,services_marketplace,2025-05-15 01:21:36,,,,0.478,open
-mkt_000146,c7090850102bb8a86ab0,services_marketplace,2025-05-30 13:13:15,2025-06-06 03:52:19,2025-06-07 03:53:17,,0.312,lost
-mkt_000147,608a2a5590e21fe3c6e4,services_marketplace,2025-04-04 07:55:28,,,,0.275,lost
-mkt_000148,7fa0182edfa25094eb49,services_marketplace,2025-06-30 23:10:37,,,,0.514,open
-mkt_000149,919fd802628546edc34a,services_marketplace,2025-05-09 00:31:37,2025-05-15 17:22:28,2025-05-21 12:37:45,,0.390,lost
-mkt_000150,6454e5f231ce84383b54,services_marketplace,2025-04-05 08:53:38,,,,0.726,lost
-mkt_000151,4d467a4cceed57f17445,services_marketplace,2025-06-09 10:40:12,,,,0.547,open
-mkt_000152,7555e83b01aa6ee66537,services_marketplace,2025-06-05 09:03:44,2025-06-07 15:24:27,,,0.651,open
-mkt_000153,6758e72ab67040c34820,services_marketplace,2025-02-13 06:42:39,,,,0.726,lost
-mkt_000154,73b1587f8489149c0e3e,services_marketplace,2025-01-23 02:10:55,2025-01-26 07:35:30,,,0.530,lost
-mkt_000155,bf5f2aee2f2e203a8c26,services_marketplace,2025-04-15 22:02:33,,,,0.731,lost
-mkt_000156,efdc442f65cb02825e0c,services_marketplace,2025-03-28 22:26:16,,,,0.269,lost
-mkt_000157,1b0def0808259559b2c3,services_marketplace,2025-04-11 01:17:45,2025-04-16 23:51:33,2025-04-23 06:35:33,,0.586,lost
-mkt_000158,c3ffc5949dc7edf830f5,services_marketplace,2025-06-02 15:18:58,,,,0.622,lost
-mkt_000159,86ab7450bbe69e0d3fbb,services_marketplace,2025-03-12 21:06:07,,,,0.442,lost
-mkt_000160,802f0ce5ffbdcbf886d5,services_marketplace,2025-06-17 01:32:21,,,,0.740,open
-mkt_000161,5b705fbc15b864a0bef1,services_marketplace,2025-06-13 19:36:21,,,,0.531,lost
-mkt_000162,3bdac05f531f7cfb94db,services_marketplace,2025-06-23 01:06:12,,,,0.251,open
-mkt_000163,28ca110b0a3d6287e3d5,services_marketplace,2025-06-03 18:53:37,,,,0.649,lost
-mkt_000164,5db8703546a036937fa2,services_marketplace,2025-01-07 01:09:13,,,,0.608,lost
-mkt_000165,c816660a978de4e70058,services_marketplace,2025-06-23 14:37:16,2025-06-24 20:22:43,2025-07-02 01:35:44,2025-07-05 04:26:53,0.372,won
-mkt_000166,11ef58e010856dacbbde,services_marketplace,2025-03-14 12:22:09,,,,0.259,lost
-mkt_000167,95e1b942e97e5dc7611a,services_marketplace,2025-01-29 05:31:12,,,,0.655,lost
-mkt_000168,c3485bdbe57dd7c99474,services_marketplace,2025-03-18 22:57:56,2025-03-23 03:06:50,,,0.367,open
-mkt_000169,44c1f9241b61f250a487,services_marketplace,2025-02-11 08:53:13,,,,0.380,lost
-mkt_000170,558999850581e7d79da0,services_marketplace,2025-04-12 07:41:49,,,,0.261,lost
-mkt_000171,d5ecf74b956e2a37bb41,services_marketplace,2025-03-03 08:53:35,,,,0.315,lost
-mkt_000172,03ca6a2d027587498b2a,services_marketplace,2025-03-31 06:30:02,,,,0.294,lost
-mkt_000173,b4a1b6905047de21d095,services_marketplace,2025-06-14 08:09:36,,,,0.405,lost
-mkt_000174,32ab722f6745fbaeef0f,services_marketplace,2025-01-24 06:39:24,,,,0.558,lost
-mkt_000175,601e23a8b5c308d4c3da,services_marketplace,2025-02-01 15:19:02,,,,0.556,lost
-mkt_000176,9b2d1b45b2d2468b5b4e,services_marketplace,2025-06-09 07:22:07,2025-06-10 07:24:47,,,0.296,lost
-mkt_000177,27bb50c0df4ebebe1868,services_marketplace,2025-02-17 08:23:23,,,,0.692,open
-mkt_000178,0163e6cb05691530aff7,services_marketplace,2025-01-14 09:18:57,,,,0.410,lost
-mkt_000179,a38fa043204b4d7fbecb,services_marketplace,2025-06-23 03:04:34,,,,0.361,open
-mkt_000180,11625759557c1b03bc78,services_marketplace,2025-01-06 21:03:09,,,,0.399,lost
-mkt_000181,2500f02a542fb181cbbb,services_marketplace,2025-05-29 23:25:24,2025-06-04 21:42:31,,,0.543,open
-mkt_000182,93f6fb9795b08be5af7e,services_marketplace,2025-02-12 04:57:28,,,,0.655,open
-mkt_000183,09d1f227c356abbe7da4,services_marketplace,2025-04-12 08:13:37,,,,0.712,open
-mkt_000184,3e5017561913c8c3afa4,services_marketplace,2025-01-21 12:19:07,,,,0.298,lost
-mkt_000185,a8e0260e8ec8dc58472b,services_marketplace,2025-01-23 00:54:08,,,,0.459,open
-mkt_000186,5d0bde59b5ecd20d2e55,services_marketplace,2025-03-29 07:46:21,,,,0.678,open
-mkt_000187,2e2f1e735dcdc352e59a,services_marketplace,2025-05-18 20:58:54,,,,0.287,lost
-mkt_000188,a185e868415d0cbb5fa0,services_marketplace,2025-01-28 15:51:22,,,,0.503,lost
-mkt_000189,3382a32e442e4ace6bf9,services_marketplace,2025-05-30 13:49:57,,,,0.616,open
-mkt_000190,1f6bb0053cb948238b9a,services_marketplace,2025-01-30 08:55:00,,,,0.686,lost
-mkt_000191,a1343b333a8b027e77db,services_marketplace,2025-01-14 00:54:49,,,,0.297,lost
-mkt_000192,e5d6247d232173271f66,services_marketplace,2025-03-23 22:26:55,2025-03-28 08:30:16,2025-04-01 14:07:18,2025-04-11 07:47:54,0.701,won
-mkt_000193,66f3d6bd48d6ac8a1179,services_marketplace,2025-01-09 08:57:25,2025-01-15 17:01:58,2025-01-23 12:25:12,,0.746,open
-mkt_000194,4a32379dd712074a3d59,services_marketplace,2025-02-21 01:51:57,2025-02-25 00:08:15,2025-03-06 04:27:15,2025-03-14 17:45:59,0.512,won
-mkt_000195,b60712fe07c34329a66b,services_marketplace,2025-04-17 20:07:54,,,,0.384,lost
-mkt_000196,50a9712ab8eb1610004d,services_marketplace,2025-02-16 15:28:04,,,,0.532,open
-mkt_000197,341361e6cd2c66f18e84,services_marketplace,2025-01-06 08:44:57,2025-01-10 11:38:33,2025-01-19 00:50:50,,0.652,lost
-mkt_000198,a94760551fd3698eb578,services_marketplace,2025-02-04 08:55:55,2025-02-06 16:45:28,2025-02-11 04:42:21,2025-02-15 22:39:38,0.406,won
-mkt_000199,7c1bdf1a746c807a0286,services_marketplace,2025-06-14 18:41:39,,,,0.469,lost
-mkt_000200,72dd3baf185e85ec62ac,services_marketplace,2025-02-12 20:08:21,,,,0.529,lost
-mkt_000201,3238146647fd079fb45b,services_marketplace,2025-01-29 03:46:55,,,,0.319,open
-mkt_000202,3e6096d4d7ec6bb16399,services_marketplace,2025-01-27 02:16:21,2025-02-03 01:33:20,2025-02-07 06:50:32,,0.425,lost
-mkt_000203,d6e475156ee7d27857ca,services_marketplace,2025-06-25 05:19:02,2025-07-01 22:04:33,2025-07-11 21:36:14,2025-07-19 11:30:00,0.500,won
-mkt_000204,20aec5eb363124c34568,services_marketplace,2025-03-21 15:54:56,,,,0.304,lost
-mkt_000205,2b6e960acc8568cf8985,services_marketplace,2025-06-15 17:45:56,,,,0.463,open
-mkt_000206,6ef56c3081a64cd19220,services_marketplace,2025-04-24 20:52:13,2025-04-30 14:56:03,,,0.342,lost
-mkt_000207,b2f690e87898ade9f009,services_marketplace,2025-01-08 10:36:48,,,,0.649,lost
-mkt_000208,0384bb30001ce54b21af,services_marketplace,2025-05-14 19:25:09,2025-05-15 13:14:02,,,0.561,lost
-mkt_000209,bde755c8de2e83262809,services_marketplace,2025-02-12 14:59:10,2025-02-12 17:59:00,2025-02-19 04:08:42,,0.501,lost
-mkt_000210,f13f70466c7f871b03c5,services_marketplace,2025-04-17 05:04:52,,,,0.312,lost
-mkt_000211,31536bf9666b20219db4,services_marketplace,2025-02-27 06:57:41,,,,0.268,lost
-mkt_000212,3572ac0713155959cc58,services_marketplace,2025-04-26 23:03:58,2025-04-28 05:46:35,,,0.603,lost
-mkt_000213,cea2f58d2bb792c327f7,services_marketplace,2025-02-22 10:45:19,,,,0.649,lost
-mkt_000214,6a8a255dcf1e854af1c5,services_marketplace,2025-05-04 09:35:32,,,,0.611,lost
-mkt_000215,7e919fbc1e53add94980,services_marketplace,2025-06-08 03:40:22,,,,0.341,lost
-mkt_000216,2c1dd0ea7e944a394f7f,services_marketplace,2025-05-22 13:46:05,2025-05-23 21:06:50,,,0.324,lost
-mkt_000217,de84d5a2c8d6864cc04d,services_marketplace,2025-03-13 12:25:05,2025-03-20 05:12:46,,,0.298,open
-mkt_000218,fcef9af9ebac86b20e3e,services_marketplace,2025-04-10 05:14:27,,,,0.535,lost
-mkt_000219,2ce4e12a7460ac8f9408,services_marketplace,2025-06-04 17:44:38,2025-06-05 14:00:32,,,0.676,open
-mkt_000220,40a7ad9d4fee1fcc31d4,services_marketplace,2025-04-12 13:30:06,,,,0.317,open
-mkt_000221,1f905e11fe7019a70b0a,services_marketplace,2025-06-02 17:52:28,2025-06-08 14:31:27,2025-06-12 05:23:56,2025-06-15 22:02:18,0.414,won
-mkt_000222,145604595b3daedfe44a,services_marketplace,2025-06-25 04:29:31,,,,0.394,open
-mkt_000223,c6c3f3282de5e0c1dbc3,services_marketplace,2025-02-03 09:35:28,,,,0.540,lost
-mkt_000224,575727e6e08df6e7e0dd,services_marketplace,2025-01-27 12:14:34,,,,0.558,lost
-mkt_000225,3d73de7412559d4d95cf,services_marketplace,2025-01-29 12:26:50,,,,0.709,open
-mkt_000226,7c8c9b15cfa0f1fe5d9a,services_marketplace,2025-03-18 23:12:36,,,,0.485,open
-mkt_000227,a59df57339eefce65817,services_marketplace,2025-06-01 21:01:25,,,,0.417,open
-mkt_000228,d621852e47f5542fde59,services_marketplace,2025-04-12 13:25:09,2025-04-17 04:31:45,,,0.617,lost
-mkt_000229,b18ea8cab755d76f6bfa,services_marketplace,2025-06-17 12:00:02,2025-06-18 05:55:54,,,0.594,open
-mkt_000230,e569b9336e51e2f1bc54,services_marketplace,2025-04-14 00:51:09,,,,0.551,lost
-mkt_000231,f011388e9838df35bef7,services_marketplace,2025-03-06 11:09:36,,,,0.273,lost
-mkt_000232,166de590178b5cabc346,services_marketplace,2025-05-20 05:47:23,2025-05-21 22:40:33,,,0.480,open
-mkt_000233,61559fe180b4815981c4,services_marketplace,2025-04-07 20:58:26,,,,0.333,lost
-mkt_000234,68162ce8fac58815643e,services_marketplace,2025-01-12 18:58:31,,,,0.489,lost
-mkt_000235,fd1da5f9cf07185141e4,services_marketplace,2025-05-28 07:33:37,,,,0.585,lost
-mkt_000236,cc70624296ef6bc94505,services_marketplace,2025-05-24 01:06:33,,,,0.497,open
-mkt_000237,5e8051f4daaaf7d01eb7,services_marketplace,2025-01-07 15:37:07,,,,0.517,lost
-mkt_000238,783e7c6ee91aa79f7f2c,services_marketplace,2025-02-18 19:03:47,2025-02-22 05:31:43,2025-02-26 19:33:35,,0.366,lost
-mkt_000239,c0445343a053f65b4af9,services_marketplace,2025-01-27 12:03:27,2025-01-27 19:40:48,,,0.637,lost
-mkt_000240,40386aba5aada0eea97f,services_marketplace,2025-02-26 03:33:28,,,,0.280,lost
-mkt_000241,38ff958147cd6cd81cf1,services_marketplace,2025-06-03 19:15:56,,,,0.426,open
-mkt_000242,fd1e2c3583479ad4137f,services_marketplace,2025-02-01 12:24:29,,,,0.269,open
-mkt_000243,c7842a6906eee68b688d,services_marketplace,2025-06-05 21:34:28,2025-06-07 05:33:22,,,0.576,open
-mkt_000244,6172d14a2f515d86dade,services_marketplace,2025-06-03 22:29:51,,,,0.575,lost
-mkt_000245,ede4cb94210798cab3e5,services_marketplace,2025-04-13 21:57:52,,,,0.272,lost
-mkt_000246,75556040f907d10c04dc,services_marketplace,2025-05-24 23:08:23,2025-05-26 11:21:19,,,0.479,lost
-mkt_000247,86c861347dfc26517719,services_marketplace,2025-04-21 01:07:29,,,,0.622,open
-mkt_000248,96f1112ab79aa4b11921,services_marketplace,2025-02-28 00:58:05,,,,0.317,lost
-mkt_000249,4f9de1881833419f864a,services_marketplace,2025-01-20 09:57:20,,,,0.666,lost
-mkt_000250,4c15a4ff62b4fd23b312,services_marketplace,2025-04-24 08:16:26,2025-04-30 12:04:48,2025-05-08 13:32:31,,0.439,lost
-mkt_000251,26eab5d2f254c890fc06,services_marketplace,2025-03-24 13:47:31,,,,0.559,lost
-mkt_000252,cdf78b35ce0282fbc243,services_marketplace,2025-04-24 02:21:44,,,,0.475,lost
-mkt_000253,abbaed1027ed0e4a15f6,services_marketplace,2025-04-11 13:37:26,,,,0.627,lost
-mkt_000254,4583446933f9b0964cbf,services_marketplace,2025-02-26 01:58:43,2025-03-04 12:21:20,,,0.373,open
-mkt_000255,eea5f2a3805a3a500879,services_marketplace,2025-06-08 05:06:29,,,,0.731,lost
-mkt_000256,3cacd40c8453475b8db2,services_marketplace,2025-03-01 05:10:29,,,,0.669,lost
-mkt_000257,4ff1ff900bde35e33c88,services_marketplace,2025-06-17 05:52:36,,,,0.447,open
-mkt_000258,1f87a44027f0aa605267,services_marketplace,2025-05-22 23:28:36,,,,0.474,lost
-mkt_000259,8efe1e3ddaf8582f936d,services_marketplace,2025-02-23 12:36:13,,,,0.308,lost
-mkt_000260,9966c70f7feeddd67986,services_marketplace,2025-04-07 21:27:10,,,,0.265,open
-mkt_000261,99a390745dcdb6ce39c3,services_marketplace,2025-02-28 14:30:35,,,,0.367,lost
-mkt_000262,08204ca3a0771ec74c90,services_marketplace,2025-05-19 23:30:37,,,,0.319,open
-mkt_000263,29637df56a976841ff9f,services_marketplace,2025-02-04 01:50:07,,,,0.322,lost
-mkt_000264,e6e664af5ef31568513c,services_marketplace,2025-06-15 05:27:48,,,,0.363,lost
-mkt_000265,c680240251b2263e6f63,services_marketplace,2025-04-05 10:46:50,,,,0.466,lost
-mkt_000266,43ff5ca393d3f0029ef3,services_marketplace,2025-04-20 14:09:44,,,,0.712,lost
-mkt_000267,2755a930cb0d7a0de444,services_marketplace,2025-05-22 07:21:17,2025-05-25 14:38:39,2025-05-30 17:36:26,,0.266,open
-mkt_000268,2a6bef5d01fcec977518,services_marketplace,2025-03-24 18:33:12,,,,0.275,lost
-mkt_000269,9bbc8eda0f79447e0043,services_marketplace,2025-01-10 23:07:04,,,,0.380,lost
-mkt_000270,2f383096954f67b40966,services_marketplace,2025-01-21 04:45:23,2025-01-23 01:45:28,,,0.743,open
-mkt_000271,9009876513da71d743cb,services_marketplace,2025-06-11 05:38:59,2025-06-12 16:12:47,2025-06-19 01:48:18,,0.325,open
-mkt_000272,b5ee1eaabbab3210ae2f,services_marketplace,2025-01-14 16:03:46,,,,0.325,open
-mkt_000273,bfb0f6fb3e22787bb322,services_marketplace,2025-01-17 19:13:12,,,,0.349,lost
-mkt_000274,38fa873206cd858d065b,services_marketplace,2025-01-23 08:35:44,2025-01-29 10:42:46,2025-02-02 13:11:28,,0.423,lost
-mkt_000275,c1d0207ba34a2afe9924,services_marketplace,2025-01-19 18:52:10,,,,0.670,lost
-mkt_000276,9549d5bfa4927331bcde,services_marketplace,2025-06-13 16:32:07,,,,0.337,open
-mkt_000277,26340d3f05bc37ccfee7,services_marketplace,2025-02-04 02:33:25,,,,0.565,open
-mkt_000278,79fe610f348c96b4dfaf,services_marketplace,2025-02-17 06:40:17,,,,0.259,lost
-mkt_000279,73d60fa242a094671491,services_marketplace,2025-04-20 17:03:03,2025-04-26 21:21:03,,,0.462,lost
-mkt_000280,45d7a8d60d0d9bb08148,services_marketplace,2025-01-26 19:35:32,,,,0.444,lost
-mkt_000281,8d9c3dc8051c25824b4b,services_marketplace,2025-06-18 21:19:00,,,,0.382,open
-mkt_000282,c0c580c806cd8a6ee3e7,services_marketplace,2025-03-06 18:47:37,2025-03-13 09:08:39,,,0.530,open
-mkt_000283,4c66876204cc7038ab00,services_marketplace,2025-04-08 20:16:45,,,,0.671,lost
-mkt_000284,8bd0dc77fd13f780443d,services_marketplace,2025-06-03 08:12:28,,,,0.618,lost
-mkt_000285,a809ca5268edf395c376,services_marketplace,2025-04-15 11:43:30,,,,0.368,open
-mkt_000286,f43134a35b58bc13ed41,services_marketplace,2025-04-04 15:09:02,,,,0.332,lost
-mkt_000287,8e08ad52d4a7b6bc832a,services_marketplace,2025-05-31 11:33:52,,,,0.454,lost
-mkt_000288,cb053e9765c39698629e,services_marketplace,2025-06-24 17:27:16,,,,0.261,open
-mkt_000289,378680b8dfbc2fd2b37a,services_marketplace,2025-03-09 13:31:34,,,,0.695,lost
-mkt_000290,5d0def5208aa20f53085,services_marketplace,2025-03-30 11:47:41,,,,0.495,lost
-mkt_000291,ed53da3c4875fac1feab,services_marketplace,2025-06-27 17:16:57,,,,0.493,open
-mkt_000292,eefb56e684535d2ed481,services_marketplace,2025-05-27 12:06:02,,,,0.411,lost
-mkt_000293,0781c44ba65024db7dae,services_marketplace,2025-01-26 14:22:19,,,,0.517,lost
-mkt_000294,315b9c704a2bb6344d21,services_marketplace,2025-03-26 20:48:56,2025-04-02 09:58:59,2025-04-09 02:24:10,2025-04-15 08:35:46,0.712,won
-mkt_000295,6bd90e245a5e1bba8710,services_marketplace,2025-03-11 16:42:54,,,,0.329,open
-mkt_000296,531962a99bbec1542093,services_marketplace,2025-04-14 13:17:34,,,,0.259,lost
-mkt_000297,ae9060a5ec05366c6465,services_marketplace,2025-02-01 22:40:20,,,,0.630,open
-mkt_000298,da588d4c7d5ec1749540,services_marketplace,2025-06-27 05:26:03,,,,0.734,open
-mkt_000299,4960c2ec9c08188dc229,services_marketplace,2025-02-23 23:02:39,,,,0.586,lost
-mkt_000300,f6b87bca544b18b27dc2,services_marketplace,2025-02-01 06:38:00,,,,0.569,open
-mkt_000301,e8971109a0b390e22656,services_marketplace,2025-02-07 03:37:41,,,,0.523,lost
-mkt_000302,6e443dcdd130396fc021,services_marketplace,2025-01-13 05:54:59,,,,0.433,lost
-mkt_000303,09873563b8439c3cc277,services_marketplace,2025-04-09 03:25:22,,,,0.522,lost
-mkt_000304,eb6ae0ce10a324a4471f,services_marketplace,2025-02-15 21:59:52,,,,0.380,lost
-mkt_000305,cccc3ae80ea62e42bb5c,services_marketplace,2025-05-29 19:27:02,,,,0.733,lost
-mkt_000306,39b0d3edcd0e68b10f73,services_marketplace,2025-06-21 21:31:04,,,,0.703,open
-mkt_000307,7497ab1c78667c982bf0,services_marketplace,2025-03-07 06:44:26,,,,0.401,open
-mkt_000308,27e692c8c867123b1cb3,services_marketplace,2025-06-24 12:57:39,,,,0.286,open
-mkt_000309,9548cb86bd51de5139ca,services_marketplace,2025-01-22 10:12:12,,,,0.330,lost
-mkt_000310,69437023685230a534ff,services_marketplace,2025-05-26 12:36:48,,,,0.414,lost
-mkt_000311,6322e7bb3e9b23fea019,services_marketplace,2025-06-26 09:30:11,,,,0.478,open
-mkt_000312,1bc5d3c774093089b40d,services_marketplace,2025-07-04 11:36:18,,,,0.536,open
-mkt_000313,a569ea075199107cbaa5,services_marketplace,2025-05-31 10:07:30,,,,0.476,open
-mkt_000314,a2e67c027e2ee1a6139e,services_marketplace,2025-06-04 16:12:19,,,,0.701,open
-mkt_000315,557e29d09a0b8b2aa095,services_marketplace,2025-03-26 01:16:13,,,,0.505,open
-mkt_000316,a123732c10b9bbcdca18,services_marketplace,2025-06-18 16:27:16,2025-06-20 03:57:32,,,0.429,open
-mkt_000317,43bb36b8c9f8514b957a,services_marketplace,2025-02-20 06:07:54,,,,0.300,open
-mkt_000318,29adb8132069f420ab38,services_marketplace,2025-04-23 10:35:13,,,,0.346,open
-mkt_000319,2258e05598db8a05db93,services_marketplace,2025-04-06 23:08:50,,,,0.611,lost
-mkt_000320,42b0845261051c8ca1b4,services_marketplace,2025-03-10 08:51:43,,,,0.299,lost
-mkt_000321,b7b01997854379751ede,services_marketplace,2025-03-06 09:01:42,,,,0.638,lost
-mkt_000322,12359ac37a7a7a16c1a8,services_marketplace,2025-06-19 13:54:19,,,,0.608,open
-mkt_000323,a2e6fc8cddf6937faed9,services_marketplace,2025-01-06 03:05:23,,,,0.346,lost
-mkt_000324,df37ea8b16ed4001e278,services_marketplace,2025-05-06 12:10:51,2025-05-12 02:09:37,2025-05-17 15:54:09,,0.592,lost
-mkt_000325,4eb2c6147188cadb5061,services_marketplace,2025-03-21 05:16:11,2025-03-27 02:17:28,2025-03-29 16:54:30,,0.498,lost
-mkt_000326,77841b6c37a0d0efb375,services_marketplace,2025-02-22 06:16:24,,,,0.262,open
-mkt_000327,b46dd0f1bfb2b59eced4,services_marketplace,2025-06-12 19:52:52,2025-06-19 17:19:33,,,0.312,open
-mkt_000328,86414990eeb4f30f9a1c,services_marketplace,2025-01-17 15:00:45,2025-01-22 16:21:28,,,0.526,lost
-mkt_000329,84f115ac59843b294d90,services_marketplace,2025-05-19 10:26:09,2025-05-20 19:56:01,,,0.401,lost
-mkt_000330,39bcf672170a44b851a6,services_marketplace,2025-01-08 05:07:45,,,,0.477,open
-mkt_000331,31f543e55051fac579d6,services_marketplace,2025-02-10 19:01:43,,,,0.387,lost
-mkt_000332,633a47af4f65b260d188,services_marketplace,2025-04-29 12:54:00,,,,0.553,open
-mkt_000333,9ed899a052c05ff8ce32,services_marketplace,2025-03-07 09:00:34,,,,0.603,lost
-mkt_000334,12f708c92a626dd8d9b0,services_marketplace,2025-05-22 15:53:35,,,,0.399,lost
-mkt_000335,a779752baa3459614e4e,services_marketplace,2025-03-30 08:31:56,,,,0.703,lost
-mkt_000336,959d9e450b0282bf8049,services_marketplace,2025-01-15 19:14:44,2025-01-20 10:56:38,2025-01-24 21:54:26,,0.345,lost
-mkt_000337,42fb6d61513e41d3c40b,services_marketplace,2025-01-29 06:57:47,,,,0.718,lost
-mkt_000338,80c82b64c22b52986c66,services_marketplace,2025-06-08 07:01:17,,,,0.422,lost
-mkt_000339,f1c65c279ec631435150,services_marketplace,2025-01-25 05:42:22,,,,0.453,open
-mkt_000340,5265c290dd61bc4876a7,services_marketplace,2025-05-02 07:01:14,2025-05-03 23:52:04,,,0.331,lost
-mkt_000341,35dcb81bdd3433ea7151,services_marketplace,2025-05-22 08:56:41,,,,0.402,lost
-mkt_000342,b4311082f018783fa47e,services_marketplace,2025-04-05 02:50:17,,,,0.354,lost
-mkt_000343,489c38050d0396637fdc,services_marketplace,2025-06-15 01:34:22,2025-06-19 02:34:10,,,0.712,open
-mkt_000344,89e34992df541c78d945,services_marketplace,2025-01-14 14:38:29,,,,0.319,lost
-mkt_000345,f0d251c93bc4dd38f138,services_marketplace,2025-03-14 08:17:15,,,,0.433,lost
-mkt_000346,090e479f4cf11d208fbc,services_marketplace,2025-01-20 05:01:22,,,,0.369,open
-mkt_000347,51214f875186b6945938,services_marketplace,2025-01-21 14:03:47,,,,0.555,lost
-mkt_000348,75f12a07920639e963a4,services_marketplace,2025-06-02 15:08:01,,,,0.566,lost
-mkt_000349,4d435e1f17509ef5f91f,services_marketplace,2025-03-13 06:10:54,,,,0.408,lost
-mkt_000350,c0105cd0928819fdde66,services_marketplace,2025-06-30 10:03:33,,,,0.632,open
-mkt_000351,a857ba0470a2fa248586,services_marketplace,2025-05-08 22:35:32,2025-05-11 23:08:55,,,0.586,open
-mkt_000352,01c427c903dea29c9ad5,services_marketplace,2025-06-02 09:43:15,2025-06-03 10:26:00,,,0.356,open
-mkt_000353,de5dd4ba56f7561daaee,services_marketplace,2025-03-13 22:55:54,,,,0.517,lost
-mkt_000354,dd42c6bded506058d482,services_marketplace,2025-02-21 01:22:53,,,,0.600,lost
-mkt_000355,59072b6918f8bb8a11c9,services_marketplace,2025-05-01 01:04:09,2025-05-05 02:37:58,2025-05-11 02:51:25,,0.250,open
-mkt_000356,7b0585d89cc4281234e0,services_marketplace,2025-05-25 10:43:18,,,,0.566,lost
-mkt_000357,2bfae8c767e2e419a659,services_marketplace,2025-01-21 11:24:53,2025-01-23 15:06:20,2025-01-25 14:10:42,,0.305,open
-mkt_000358,464f6b70a14e44ec1f18,services_marketplace,2025-04-02 11:57:16,2025-04-05 15:29:04,2025-04-14 05:25:17,,0.394,lost
-mkt_000359,be62979e37d0a86736de,services_marketplace,2025-02-04 01:18:12,2025-02-09 17:46:07,2025-02-15 03:08:49,,0.404,open
-mkt_000360,ee4eb7539095c388b9e1,services_marketplace,2025-05-31 07:47:01,,,,0.550,lost
-mkt_000361,8dea34340d0560d359e7,services_marketplace,2025-06-20 06:08:50,,,,0.459,open
-mkt_000362,a85f7c0f2a720fb12705,services_marketplace,2025-07-04 21:34:39,,,,0.735,open
-mkt_000363,4973fd9604cd536b18e1,services_marketplace,2025-03-01 10:25:09,,,,0.324,lost
-mkt_000364,fdbd76994135262e14eb,services_marketplace,2025-03-28 01:46:37,,,,0.346,lost
-mkt_000365,3f1901658794b32cedaf,services_marketplace,2025-05-24 01:05:19,,,,0.615,lost
-mkt_000366,98978a1fbaf38e919cf2,services_marketplace,2025-03-09 03:02:18,,,,0.729,open
-mkt_000367,22c4626c1905ac9e004f,services_marketplace,2025-04-11 20:22:26,,,,0.559,lost
-mkt_000368,79266b6c0a13aad1608e,services_marketplace,2025-04-18 17:05:25,2025-04-23 20:59:07,2025-04-25 21:03:27,,0.410,lost
-mkt_000369,b6b58eac66247f2c22b9,services_marketplace,2025-05-20 10:20:17,2025-05-24 20:35:18,2025-06-02 05:48:57,,0.733,lost
-mkt_000370,2677e4b0b0154a00111d,services_marketplace,2025-03-18 23:43:26,,,,0.554,lost
-mkt_000371,9101bc2d6dba44d724c4,services_marketplace,2025-02-03 13:29:02,,,,0.293,open
-mkt_000372,1d4411b43fb7a1b630cd,services_marketplace,2025-02-10 02:39:17,,,,0.722,lost
-mkt_000373,58fcd6f9001ac166a3c1,services_marketplace,2025-04-20 22:29:03,,,,0.502,open
-mkt_000374,e28533e0c9fd79d3dc2c,services_marketplace,2025-04-05 12:20:44,2025-04-10 19:23:16,,,0.443,lost
-mkt_000375,5fb0218dd724e0b10735,services_marketplace,2025-02-15 19:04:59,,,,0.591,open
-mkt_000376,adb8d9e3800ad2e5c2c2,services_marketplace,2025-03-08 13:05:56,,,,0.384,lost
-mkt_000377,3025f6c71cdd5c48c512,services_marketplace,2025-02-06 07:12:55,,,,0.347,lost
-mkt_000378,894f0ef618924b5a6c9f,services_marketplace,2025-04-04 06:58:43,,,,0.558,lost
-mkt_000379,2984658f4695af6e5a84,services_marketplace,2025-01-14 01:06:52,,,,0.625,lost
-mkt_000380,f14ffd630848adace048,services_marketplace,2025-01-14 21:51:23,,,,0.504,lost
-mkt_000381,9a25b951c5d94e528cea,services_marketplace,2025-06-07 10:14:14,2025-06-09 07:09:28,2025-06-11 01:10:43,,0.348,open
-mkt_000382,7b15933ea2f6fe5d3168,services_marketplace,2025-06-01 15:15:36,,,,0.340,lost
-mkt_000383,c73a5369c45783cdb965,services_marketplace,2025-05-26 13:59:37,,,,0.281,lost
-mkt_000384,e8e3f25f30b1e33846e7,services_marketplace,2025-05-29 18:07:52,2025-05-31 22:11:16,,,0.301,lost
-mkt_000385,84a69432120e5b439021,services_marketplace,2025-02-03 12:27:18,,,,0.531,lost
-mkt_000386,2fbe957d413261d26a13,services_marketplace,2025-01-28 11:20:17,,,,0.321,open
-mkt_000387,7c6e78c304a65e0e5c51,services_marketplace,2025-06-30 17:45:28,2025-07-07 03:50:58,2025-07-16 00:11:26,,0.610,open
-mkt_000388,4e480ed611ce23a8f538,services_marketplace,2025-03-07 10:46:51,,,,0.263,open
-mkt_000389,cb7bd74d937546aec69d,services_marketplace,2025-04-19 14:15:02,,,,0.309,lost
-mkt_000390,4555aa1cd8a90fdf53a0,services_marketplace,2025-01-18 03:08:21,,,,0.511,lost
-mkt_000391,3ca254d0bec42abbbe8c,services_marketplace,2025-02-25 15:16:29,,,,0.281,lost
-mkt_000392,39c8794f1cad5b5316a4,services_marketplace,2025-06-28 21:57:36,,,,0.382,open
-mkt_000393,d9ea41e3c43f80e3eb67,services_marketplace,2025-03-03 11:30:48,2025-03-03 19:35:01,,,0.339,lost
-mkt_000394,bb13fc1ace569dbab309,services_marketplace,2025-04-17 06:55:34,,,,0.615,lost
-mkt_000395,23fa6483d5e2715d1362,services_marketplace,2025-03-06 07:04:40,,,,0.580,lost
-mkt_000396,997ced5a30fa59af369b,services_marketplace,2025-06-20 12:26:29,2025-06-25 06:43:04,2025-06-27 01:36:48,,0.451,open
-mkt_000397,25aa5388f52aec2a7d5b,services_marketplace,2025-04-29 15:40:51,,,,0.649,lost
-mkt_000398,37b3cb57736f692fbf32,services_marketplace,2025-01-27 01:51:38,2025-01-28 19:18:27,,,0.400,lost
-mkt_000399,ffc00704722924457060,services_marketplace,2025-01-10 19:00:19,2025-01-13 05:24:25,,,0.283,lost
-mkt_000400,5d1d20e3c8efd01b3e83,services_marketplace,2025-06-03 01:28:06,,,,0.531,lost
-mkt_000401,8b0ffaa1367e05715b43,services_marketplace,2025-05-28 18:42:49,2025-05-30 00:30:32,2025-06-03 13:17:31,2025-06-12 14:43:13,0.514,won
-mkt_000402,f670e5e31625e4ac1c2c,services_marketplace,2025-06-25 11:17:59,,,,0.449,open
-mkt_000403,50e4cb362ec555358120,services_marketplace,2025-06-02 04:10:47,,,,0.372,lost
-mkt_000404,cfe80a99566e3b007673,services_marketplace,2025-04-29 11:02:22,,,,0.416,lost
-mkt_000405,b81707b2713bc5f4a2c5,services_marketplace,2025-04-15 08:18:08,,,,0.379,lost
-mkt_000406,bce33aef130c34ce1114,services_marketplace,2025-02-25 23:46:45,2025-03-02 04:28:40,,,0.491,lost
-mkt_000407,9eaaac897d6655b40f49,services_marketplace,2025-03-05 03:57:50,2025-03-09 03:52:12,,,0.662,open
-mkt_000408,3cf595bc3b04e70f3dc2,services_marketplace,2025-03-22 07:16:59,,,,0.734,lost
-mkt_000409,dc65d7b76ed069c7673e,services_marketplace,2025-03-27 23:09:51,,,,0.387,lost
-mkt_000410,1f21e9054a07d24b95a9,services_marketplace,2025-03-29 17:36:22,,,,0.725,open
-mkt_000411,e2a6885f08fc8ec97540,services_marketplace,2025-01-16 20:59:50,,,,0.514,lost
-mkt_000412,9cb55afb90dba067c029,services_marketplace,2025-02-13 16:27:02,,,,0.560,lost
-mkt_000413,e8331723171ebc09cdf7,services_marketplace,2025-05-15 07:55:50,2025-05-21 11:28:05,,,0.482,lost
-mkt_000414,b42a4fcf9dd7151ac8bf,services_marketplace,2025-02-02 05:47:53,,,,0.279,open
-mkt_000415,ee18db99a62ee0d69944,services_marketplace,2025-04-18 20:59:34,,,,0.483,lost
-mkt_000416,075f856d7f77bb596d18,services_marketplace,2025-06-09 09:37:57,,,,0.720,lost
-mkt_000417,eef7da3db263494c8de9,services_marketplace,2025-02-27 11:06:06,,,,0.462,lost
-mkt_000418,106889ff2b6dd3a6c21c,services_marketplace,2025-04-12 08:20:12,,,,0.361,lost
-mkt_000419,871259a075845a49e0c4,services_marketplace,2025-01-27 12:42:42,,,,0.556,lost
-mkt_000420,9d33118e5c0a80d1c887,services_marketplace,2025-05-31 17:53:36,,,,0.682,lost
-mkt_000421,3337adbfd42e247ea694,services_marketplace,2025-04-12 08:35:22,2025-04-14 23:07:06,,,0.673,lost
-mkt_000422,17cabfbc33c14fa5469f,services_marketplace,2025-02-28 14:43:25,,,,0.343,lost
-mkt_000423,6ee5df432113e78cd30f,services_marketplace,2025-02-28 02:00:13,,,,0.598,lost
-mkt_000424,d7331685cde26d14b8aa,services_marketplace,2025-04-07 08:51:30,2025-04-09 01:48:50,,,0.271,lost
-mkt_000425,024400f78824bf82207c,services_marketplace,2025-04-05 15:31:02,,,,0.350,lost
-mkt_000426,f74772c1f0f03b51bb0d,services_marketplace,2025-04-28 00:03:16,,,,0.686,lost
-mkt_000427,16ac1b7d9b37c9128197,services_marketplace,2025-05-19 00:39:36,2025-05-21 21:08:31,2025-05-28 02:45:18,,0.617,lost
-mkt_000428,1692839f1ebab1394b4f,services_marketplace,2025-04-21 20:14:45,,,,0.498,lost
-mkt_000429,6b4cbbca9486adfbb515,services_marketplace,2025-06-17 15:10:04,2025-06-22 10:48:37,,,0.566,open
-mkt_000430,e47945247057559d41c0,services_marketplace,2025-05-16 23:35:23,,,,0.703,lost
-mkt_000431,a147503948f5f263e12d,services_marketplace,2025-04-19 08:37:40,,,,0.448,lost
-mkt_000432,7a2f320e243c8745cb69,services_marketplace,2025-05-03 22:11:04,,,,0.683,lost
-mkt_000433,8530f402cd00ac936056,services_marketplace,2025-04-25 05:01:41,,,,0.529,lost
-mkt_000434,4acba8adac44baf38540,services_marketplace,2025-04-29 10:19:40,,,,0.403,lost
-mkt_000435,9079e9f3e1d5b5b1df01,services_marketplace,2025-06-18 06:47:05,,,,0.710,open
-mkt_000436,403b9f86c29f5d56c4a4,services_marketplace,2025-02-14 08:41:58,,,,0.708,lost
-mkt_000437,d3f4854e9829814eabcc,services_marketplace,2025-04-13 06:52:24,,,,0.381,lost
-mkt_000438,8f6272c58011090a130b,services_marketplace,2025-01-16 15:26:21,,,,0.666,lost
-mkt_000439,7a836e109a972c17ba00,services_marketplace,2025-05-03 06:32:33,2025-05-05 05:17:12,2025-05-07 22:51:02,,0.446,lost
-mkt_000440,9ae60cce352863d8f5e9,services_marketplace,2025-05-04 05:10:39,,,,0.534,lost
-mkt_000441,4e45c4de2570e68ff02c,services_marketplace,2025-05-22 10:36:04,2025-05-23 17:40:21,,,0.338,open
-mkt_000442,b37d0be3539d18700112,services_marketplace,2025-03-09 06:19:43,,,,0.627,open
-mkt_000443,3600e87d85e402e11f83,services_marketplace,2025-06-10 03:44:56,,,,0.395,lost
-mkt_000444,a43fbab2eaf0cd2418da,services_marketplace,2025-01-09 14:03:11,2025-01-16 01:59:55,2025-01-19 05:48:05,,0.574,open
-mkt_000445,03a151d002c14d8017a9,services_marketplace,2025-03-28 00:51:34,,,,0.448,lost
-mkt_000446,00ed729c012dd783d1f6,services_marketplace,2025-05-26 12:09:52,2025-05-27 16:23:34,,,0.605,lost
-mkt_000447,e99023361bea0549260e,services_marketplace,2025-04-06 01:27:14,2025-04-07 08:50:46,2025-04-13 14:09:40,2025-04-21 20:25:53,0.600,won
-mkt_000448,3ecefa295a9bbf68425a,services_marketplace,2025-05-27 07:32:27,,,,0.664,open
-mkt_000449,032ce73b9b67466f2c55,services_marketplace,2025-03-31 19:46:45,2025-04-01 04:24:51,2025-04-08 11:34:08,,0.613,lost
-mkt_000450,4dbaa3902f6c8dd065c6,services_marketplace,2025-03-21 15:46:12,,,,0.617,lost
-mkt_000451,80454fd4bb51cfbcd309,services_marketplace,2025-02-19 01:15:04,2025-02-22 11:54:14,2025-02-23 20:18:29,,0.451,open
-mkt_000452,50a59ed02fdad36d12a5,services_marketplace,2025-06-24 09:49:58,,,,0.281,open
-mkt_000453,9fac5ec888d0ff7a4f6b,services_marketplace,2025-01-23 10:55:14,2025-01-26 19:13:22,,,0.720,lost
-mkt_000454,d3cbfd6324e3d076c21a,services_marketplace,2025-05-16 01:05:04,,,,0.339,open
-mkt_000455,b36c9e1b31fddd62ce07,services_marketplace,2025-04-04 09:07:22,,,,0.441,lost
-mkt_000456,7ca17b3955c7d489268c,services_marketplace,2025-05-30 15:53:32,,,,0.426,open
-mkt_000457,4e7ad9fc18125f1f9bfb,services_marketplace,2025-04-03 05:20:14,,,,0.626,lost
-mkt_000458,2444c13b5b7563c9219f,services_marketplace,2025-04-13 18:24:10,,,,0.634,open
-mkt_000459,39c86327f424ab667423,services_marketplace,2025-03-09 17:52:41,,,,0.373,lost
-mkt_000460,7dc3323e89ea7b29881b,services_marketplace,2025-05-17 06:50:10,,,,0.404,open
-mkt_000461,11d674cb7a144fce787b,services_marketplace,2025-05-30 03:37:57,,,,0.707,lost
-mkt_000462,2c92ae112497289a32f5,services_marketplace,2025-01-22 22:11:09,2025-01-24 19:37:12,2025-01-27 06:41:23,,0.516,lost
-mkt_000463,a408b78a295f28e73bd8,services_marketplace,2025-02-11 09:23:32,,,,0.393,lost
-mkt_000464,1f4de96fa1690de04936,services_marketplace,2025-02-04 03:02:55,2025-02-05 08:11:29,2025-02-13 19:43:49,,0.312,lost
-mkt_000465,f1744e9ac05a63139e6f,services_marketplace,2025-05-08 17:59:46,,,,0.514,lost
-mkt_000466,90bc3cb0f7a0ec0ec92f,services_marketplace,2025-06-29 16:33:36,,,,0.735,open
-mkt_000467,1bdeeaa2312b6624a278,services_marketplace,2025-04-28 16:51:42,,,,0.361,lost
-mkt_000468,f28e9e7088c799289357,services_marketplace,2025-02-21 02:37:25,,,,0.315,lost
-mkt_000469,a4128fadbb6701b71be9,services_marketplace,2025-04-27 03:29:38,2025-04-28 21:57:18,2025-05-05 11:07:19,,0.670,lost
-mkt_000470,85f9148c1d2ecde709bb,services_marketplace,2025-02-16 18:32:39,,,,0.664,lost
-mkt_000471,4829522861e576ab4672,services_marketplace,2025-04-18 01:11:22,,,,0.557,lost
-mkt_000472,a014df4b217e5528cf01,services_marketplace,2025-05-01 05:42:55,2025-05-05 08:31:32,,,0.378,open
-mkt_000473,5452b6c323b804b4b0bc,services_marketplace,2025-05-06 02:31:38,,,,0.490,open
-mkt_000474,4db6889675536308dc6c,services_marketplace,2025-05-26 10:10:02,,,,0.499,lost
-mkt_000475,5b7bebcaae1a2ad3f9e9,services_marketplace,2025-05-29 20:09:59,2025-05-29 23:32:50,2025-05-30 20:36:43,,0.636,open
-mkt_000476,af8c415c5c9d911f6dfb,services_marketplace,2025-05-28 00:12:59,,,,0.587,lost
-mkt_000477,28aefd9e152031bf8e9e,services_marketplace,2025-01-23 04:27:55,2025-01-29 00:04:47,2025-02-01 23:07:43,2025-02-03 06:14:55,0.646,won
-mkt_000478,b3798621d9ee59047e23,services_marketplace,2025-03-22 12:02:37,,,,0.259,lost
-mkt_000479,18424b8af869b7e7bd79,services_marketplace,2025-06-15 14:16:42,,,,0.583,lost
-mkt_000480,4b9cdc8bdaf5ec49e328,services_marketplace,2025-02-24 20:15:44,,,,0.725,lost
-mkt_000481,f15c4711c315b4d1f49d,services_marketplace,2025-01-17 21:32:02,,,,0.272,open
-mkt_000482,d8034f36364f28422681,services_marketplace,2025-03-18 15:43:08,2025-03-22 06:35:03,,,0.724,open
-mkt_000483,c1dbe87aa0a48dfff4ed,services_marketplace,2025-05-01 01:00:17,2025-05-04 05:52:33,,,0.642,lost
-mkt_000484,42eaedd6ac8d8f09e0be,services_marketplace,2025-02-12 14:52:34,,,,0.702,lost
-mkt_000485,234d18f5a0e36090e799,services_marketplace,2025-05-16 17:32:27,,,,0.660,lost
-mkt_000486,101639dc3a61b5270d4b,services_marketplace,2025-07-02 19:48:26,2025-07-09 05:45:57,2025-07-12 03:03:24,,0.471,open
-mkt_000487,6cda2a715b98b354c362,services_marketplace,2025-05-29 04:37:52,2025-05-31 18:03:31,2025-06-09 08:11:16,2025-06-10 22:43:20,0.315,won
-mkt_000488,4bcec19aa5619bd51c6d,services_marketplace,2025-06-24 23:21:59,,,,0.722,open
-mkt_000489,6c78b2e1f0b6d1cfd959,services_marketplace,2025-01-16 08:24:54,,,,0.645,lost
-mkt_000490,f91b574172fbf88c0449,services_marketplace,2025-05-30 16:31:32,,,,0.632,lost
-mkt_000491,d3fa352a7407842792bf,services_marketplace,2025-03-02 05:31:15,,,,0.737,lost
-mkt_000492,055027e4e01534749d77,services_marketplace,2025-04-07 02:00:17,2025-04-11 13:32:33,,,0.594,lost
-mkt_000493,56177c66ea8c8f1721d5,services_marketplace,2025-03-21 09:07:47,2025-03-26 10:44:31,2025-04-03 08:35:39,2025-04-07 10:19:08,0.641,won
-mkt_000494,811c00a8b96e36d05cf2,services_marketplace,2025-02-28 19:48:50,,,,0.528,open
-mkt_000495,848f19f1cb421197ce21,services_marketplace,2025-06-02 15:32:20,2025-06-03 23:09:53,,,0.463,open
-mkt_000496,bacbd0d0967e2bb3bb7f,services_marketplace,2025-02-22 03:25:57,,,,0.362,lost
-mkt_000497,2f230d4ba49e1c2046ea,services_marketplace,2025-06-13 05:14:24,,,,0.588,lost
-mkt_000498,5c889d4d04e4c5ef5a9d,services_marketplace,2025-03-05 00:09:11,2025-03-10 23:19:57,,,0.651,lost
-mkt_000499,7fca55482e1f2e72d5e2,services_marketplace,2025-05-31 05:26:36,,,,0.438,open
-mkt_000500,2d6f803d4424f5dd292e,services_marketplace,2025-03-18 04:35:32,,,,0.630,lost
-mkt_000501,a797c56e5cb5e79ae3b9,services_marketplace,2025-03-31 02:03:11,,,,0.440,lost
-mkt_000502,f6d6c3ee3cf208387bc6,services_marketplace,2025-01-10 09:16:17,2025-01-12 02:43:50,2025-01-17 17:26:03,2025-01-19 10:08:58,0.598,won
-mkt_000503,b28e4f85e1a2d5e12acc,services_marketplace,2025-04-24 13:16:46,2025-04-25 21:11:50,2025-05-01 13:57:46,,0.723,lost
-mkt_000504,048595baac7ce2fef771,services_marketplace,2025-06-23 15:23:37,,,,0.377,open
-mkt_000505,ff42064bd3dae2f13ae5,services_marketplace,2025-04-18 06:17:49,,,,0.528,open
-mkt_000506,2d448f00b779f22231e8,services_marketplace,2025-03-28 01:16:30,2025-03-31 20:45:31,2025-04-01 13:17:52,2025-04-02 05:08:38,0.431,won
-mkt_000507,88a56cfa856bd37c8ca6,services_marketplace,2025-04-19 14:43:42,,,,0.564,lost
-mkt_000508,13bef83adbf4192ec5d7,services_marketplace,2025-06-16 09:26:54,,,,0.544,open
-mkt_000509,5359242e17670c3dbedf,services_marketplace,2025-04-15 06:51:26,,,,0.580,lost
-mkt_000510,739ae1e3fa27745dfcd4,services_marketplace,2025-04-04 11:47:40,,,,0.598,open
-mkt_000511,068a234cf6c0cb6c8a19,services_marketplace,2025-01-31 00:52:43,,,,0.494,open
-mkt_000512,1fd1288147793f1823d0,services_marketplace,2025-03-22 03:17:19,,,,0.330,lost
-mkt_000513,03e9aa1a5f86bd98fb27,services_marketplace,2025-03-17 19:07:42,,,,0.577,lost
-mkt_000514,34c3dca3cc9abedf92a3,services_marketplace,2025-02-19 12:22:55,,,,0.667,lost
-mkt_000515,5e3a04454f60052a293c,services_marketplace,2025-03-02 00:29:06,2025-03-05 05:52:53,2025-03-06 09:33:22,,0.497,open
-mkt_000516,19b9de8df1b3de72fbf9,services_marketplace,2025-04-18 11:16:20,,,,0.534,lost
-mkt_000517,e83d9c3b5e33dd3b628b,services_marketplace,2025-02-17 00:51:15,,,,0.501,lost
-mkt_000518,6b5cc28b85c90097485c,services_marketplace,2025-03-07 01:49:25,,,,0.603,lost
-mkt_000519,8ab863a3052f7284a3f6,services_marketplace,2025-01-23 16:00:52,2025-01-26 02:41:51,2025-01-29 14:33:06,,0.384,lost
-mkt_000520,8ba636ab50074f9f61e8,services_marketplace,2025-03-18 15:41:37,,,,0.414,lost
-mkt_000521,a7f676565525a75a7da3,services_marketplace,2025-03-30 00:35:25,,,,0.412,lost
-mkt_000522,a74ce8b4e497d039430f,services_marketplace,2025-05-20 12:26:49,,,,0.672,lost
-mkt_000523,d48603acda78a9d3dd27,services_marketplace,2025-04-25 13:58:48,2025-05-02 01:11:41,,,0.451,lost
-mkt_000524,cd87d57bc467a15145c7,services_marketplace,2025-06-18 12:34:34,,,,0.722,open
-mkt_000525,ebf9d027275e84f7b5da,services_marketplace,2025-05-09 13:52:00,2025-05-12 00:45:21,,,0.298,lost
-mkt_000526,c28298ff8eb2579bd741,services_marketplace,2025-01-20 09:58:43,,,,0.726,lost
-mkt_000527,d0fa2bad8d094806e89d,services_marketplace,2025-04-03 07:11:15,,,,0.382,open
-mkt_000528,3d6a769bccd884b3717c,services_marketplace,2025-01-15 21:11:29,2025-01-20 13:43:49,2025-01-28 00:51:00,2025-01-31 21:15:45,0.276,won
-mkt_000529,a99f29324e91251dec3e,services_marketplace,2025-05-12 03:02:07,,,,0.546,open
-mkt_000530,fcbf5644838d239ec8ca,services_marketplace,2025-05-24 00:23:45,,,,0.460,lost
-mkt_000531,5a603280822d1ce0c0cb,services_marketplace,2025-07-06 13:59:48,2025-07-08 17:03:53,2025-07-09 12:30:49,2025-07-15 07:13:28,0.389,won
-mkt_000532,b1b461d2c91a6dc9f2c0,services_marketplace,2025-04-25 11:38:53,2025-05-01 11:49:02,2025-05-07 21:50:07,,0.482,lost
-mkt_000533,2c29478127342ca5e4df,services_marketplace,2025-01-28 18:13:34,,,,0.534,lost
-mkt_000534,7941f3f26edffbdd98ed,services_marketplace,2025-03-07 10:40:50,,,,0.610,lost
-mkt_000535,1f04b71b43029628a8dc,services_marketplace,2025-03-29 10:31:27,,,,0.584,lost
-mkt_000536,8e695a533ab9e3b5c933,services_marketplace,2025-03-11 15:09:39,,,,0.532,lost
-mkt_000537,50d22cd89a4b203f2359,services_marketplace,2025-01-09 23:01:07,,,,0.442,lost
-mkt_000538,fee6b2757c9f7d448930,services_marketplace,2025-01-15 06:16:32,,,,0.288,lost
-mkt_000539,a17dce7490f4fe5bf23a,services_marketplace,2025-03-16 16:28:20,,,,0.584,lost
-mkt_000540,74daa7ea7923ebfa7ce3,services_marketplace,2025-05-29 06:01:06,,,,0.645,lost
-mkt_000541,27e6625def12f20cdb7d,services_marketplace,2025-04-20 14:02:59,2025-04-25 08:28:49,2025-05-01 10:57:39,,0.326,open
-mkt_000542,40c241174a62d579f4b5,services_marketplace,2025-07-05 05:41:42,,,,0.523,open
-mkt_000543,21137f8ddc119dfcce2a,services_marketplace,2025-05-06 16:19:03,2025-05-12 06:56:55,,,0.339,lost
-mkt_000544,ccb55511529876cd3ef9,services_marketplace,2025-06-14 13:53:07,,,,0.625,lost
-mkt_000545,d19fd04cab72fe22ffc7,services_marketplace,2025-02-06 03:31:15,,,,0.724,lost
-mkt_000546,7000875432753614c98b,services_marketplace,2025-05-17 16:49:12,2025-05-19 19:05:13,,,0.620,lost
-mkt_000547,08675a9ecedc92efd22d,services_marketplace,2025-05-28 01:55:14,,,,0.616,open
-mkt_000548,dc2617c1486284e553e6,services_marketplace,2025-05-20 23:33:26,,,,0.567,lost
-mkt_000549,fc7848b39097ab52a9c7,services_marketplace,2025-06-03 03:28:07,,,,0.514,lost
-mkt_000550,453ecf15f0b04da1ed44,services_marketplace,2025-06-08 05:36:57,,,,0.414,lost
-mkt_000551,7e9611669acb63dba9c0,services_marketplace,2025-07-02 20:58:53,,,,0.585,open
-mkt_000552,0b64555bd8b7133fff78,services_marketplace,2025-03-28 22:17:44,,,,0.531,lost
-mkt_000553,fcb0aaed3e5de40c9822,services_marketplace,2025-06-03 06:17:08,,,,0.540,lost
-mkt_000554,5692dfee8478c75c80f0,services_marketplace,2025-01-12 21:28:43,,,,0.656,lost
-mkt_000555,d31464284494a0fd2c9c,services_marketplace,2025-04-19 18:05:06,,,,0.463,lost
-mkt_000556,3032ef54458e3ac2d7d3,services_marketplace,2025-03-21 20:35:58,2025-03-28 01:57:19,,,0.367,open
-mkt_000557,e9e5306979a25e775a76,services_marketplace,2025-02-04 22:21:42,,,,0.332,lost
-mkt_000558,afb030650b7ea15b10a2,services_marketplace,2025-03-06 19:35:10,,,,0.548,lost
-mkt_000559,0db65a4dfeb26f0fd96b,services_marketplace,2025-06-25 03:55:34,,,,0.747,open
-mkt_000560,068c501beb69a9aaa2f5,services_marketplace,2025-03-19 17:37:06,,,,0.471,lost
-mkt_000561,44930ee9c27f8d7bc026,services_marketplace,2025-04-15 23:57:49,,,,0.280,lost
-mkt_000562,c79c71e87bf82f7fbbea,services_marketplace,2025-05-31 00:28:37,,,,0.363,lost
-mkt_000563,21dc55073cbcc645896f,services_marketplace,2025-02-24 05:59:21,,,,0.535,lost
-mkt_000564,6cd2d6a62fd14ee04f6d,services_marketplace,2025-01-18 11:11:02,,,,0.621,open
-mkt_000565,e84072657ad339f7ec1a,services_marketplace,2025-05-15 15:24:13,,,,0.647,lost
-mkt_000566,7839b0fe5ca6936d80b4,services_marketplace,2025-03-12 05:00:00,,,,0.421,lost
-mkt_000567,05f9e757737ddb7a23d7,services_marketplace,2025-03-04 05:46:25,,,,0.360,lost
-mkt_000568,b50835ade55d332294b9,services_marketplace,2025-01-08 20:26:07,,,,0.643,open
-mkt_000569,6994564505374aa53fe7,services_marketplace,2025-06-14 22:09:20,,,,0.414,open
-mkt_000570,b3351e7f0311c1366cb2,services_marketplace,2025-06-12 13:26:36,2025-06-14 16:38:19,,,0.310,lost
-mkt_000571,87ad11c667ca9b594e51,services_marketplace,2025-02-01 09:06:38,,,,0.629,lost
-mkt_000572,bdf84d7c9c411f30f26e,services_marketplace,2025-06-11 06:35:56,2025-06-16 14:36:57,,,0.579,open
-mkt_000573,2ed2150e0c697d178269,services_marketplace,2025-03-08 00:20:02,2025-03-09 23:44:23,,,0.636,open
-mkt_000574,47ea870f8028127784d4,services_marketplace,2025-03-04 16:42:35,,,,0.388,lost
-mkt_000575,7f1a67119f04613ddcb7,services_marketplace,2025-01-13 02:44:42,,,,0.583,lost
-mkt_000576,bcf6b1f62e3dc3981b10,services_marketplace,2025-07-05 23:48:45,2025-07-12 18:35:39,,,0.349,open
-mkt_000577,73f91857b8ed26a3c930,services_marketplace,2025-05-20 08:44:53,,,,0.453,lost
-mkt_000578,713fcdb75e476d38f65b,services_marketplace,2025-02-11 01:47:12,,,,0.347,lost
-mkt_000579,95cbf97222d9c38c3db0,services_marketplace,2025-03-12 07:07:45,,,,0.408,lost
-mkt_000580,c9afa033b1b762313cdd,services_marketplace,2025-03-13 18:30:34,,,,0.461,open
-mkt_000581,b03d0f66b99a3b45aca5,services_marketplace,2025-01-16 03:27:19,,,,0.410,lost
-mkt_000582,c452249690c7c8925aa0,services_marketplace,2025-01-23 08:02:48,,,,0.529,lost
-mkt_000583,b057fe942e55fc14c066,services_marketplace,2025-04-02 11:36:36,,,,0.744,lost
-mkt_000584,8b116b6e1d8440bc00c9,services_marketplace,2025-06-19 10:20:33,,,,0.533,open
-mkt_000585,00f2428e81163a8e1c92,services_marketplace,2025-06-16 07:26:44,2025-06-16 14:31:15,,,0.322,open
-mkt_000586,487f7c106949f0ace99b,services_marketplace,2025-01-18 01:41:01,2025-01-18 23:32:46,,,0.701,open
-mkt_000587,c142df5f8ad0679b85a1,services_marketplace,2025-06-14 09:37:52,,,,0.519,lost
-mkt_000588,29bb3eb9a6c1aac638f1,services_marketplace,2025-05-25 20:14:52,,,,0.575,open
-mkt_000589,962c8814a5ffbe127a98,services_marketplace,2025-02-10 18:20:10,,,,0.564,lost
-mkt_000590,9a4e7033833fc7d4ab4d,services_marketplace,2025-06-10 14:42:25,,,,0.268,lost
-mkt_000591,71ea668a9d0138b22798,services_marketplace,2025-06-04 16:41:54,,,,0.393,open
-mkt_000592,7f5afb469710869ee151,services_marketplace,2025-05-03 01:06:53,,,,0.577,lost
-mkt_000593,ace402b5071ca2862b9e,services_marketplace,2025-04-15 05:21:41,2025-04-16 08:53:42,2025-04-25 11:02:58,,0.387,lost
-mkt_000594,9de80d4185ba32c62848,services_marketplace,2025-04-27 15:42:33,,,,0.431,lost
-mkt_000595,c6dc9c610bffcee2cc5f,services_marketplace,2025-07-04 16:47:38,,,,0.607,open
-mkt_000596,316351844fd900394fc2,services_marketplace,2025-07-01 21:55:58,2025-07-08 07:49:07,,,0.364,open
-mkt_000597,f96885342acb90edccf6,services_marketplace,2025-06-25 14:27:36,2025-06-28 22:47:31,2025-06-30 02:41:23,,0.567,open
-mkt_000598,216ea24d7b074b76c6ba,services_marketplace,2025-05-14 14:02:50,,,,0.739,lost
-mkt_000599,9c709f626efa33f42348,services_marketplace,2025-02-05 03:39:25,,,,0.311,open
-mkt_000600,cae7d54705718c2a9632,services_marketplace,2025-04-16 20:06:41,,,,0.261,lost
-mkt_000601,6f29c707f0cc9a038152,services_marketplace,2025-04-18 10:18:30,,,,0.625,lost
-mkt_000602,735c45776b6c8ac11727,services_marketplace,2025-06-23 14:58:07,,,,0.685,open
-mkt_000603,f7392c782bf6adecc2fa,services_marketplace,2025-03-08 02:05:51,2025-03-13 06:36:10,,,0.316,lost
-mkt_000604,004cc0555fd2dc8f6eb6,services_marketplace,2025-01-30 20:29:54,,,,0.713,lost
-mkt_000605,ab9bb9d5577b1276ad05,services_marketplace,2025-04-28 10:37:32,2025-05-04 00:33:11,,,0.451,lost
-mkt_000606,5b1bca5cf178089d9dd4,services_marketplace,2025-03-17 17:44:28,,,,0.630,lost
-mkt_000607,3c41a6e5202dfa564c2b,services_marketplace,2025-06-17 22:12:38,,,,0.613,open
-mkt_000608,7c03561504996ee30cc3,services_marketplace,2025-03-05 10:24:41,2025-03-09 07:33:02,2025-03-14 03:12:42,,0.551,lost
-mkt_000609,9ce3dcdd117586aa62fd,services_marketplace,2025-06-12 19:18:27,,,,0.372,lost
-mkt_000610,a47c45c6ac61f36499c8,services_marketplace,2025-03-17 04:28:32,,,,0.537,open
-mkt_000611,d641fd805bb838565752,services_marketplace,2025-02-07 14:20:56,,,,0.708,lost
-mkt_000612,43a0cb64743fa6ec3db4,services_marketplace,2025-01-14 05:15:59,,,,0.367,lost
-mkt_000613,54c618c2e44aa7833011,services_marketplace,2025-05-20 11:34:33,,,,0.294,lost
-mkt_000614,4dd899eff96767b8a162,services_marketplace,2025-06-04 13:01:24,,,,0.584,lost
-mkt_000615,c90a7adff3f38bc3eaaa,services_marketplace,2025-05-23 21:17:19,,,,0.643,open
-mkt_000616,c9b24922da78460dd6f1,services_marketplace,2025-04-04 11:01:12,,,,0.423,lost
-mkt_000617,4ca2f51bf860a168154a,services_marketplace,2025-02-20 12:00:13,,,,0.393,open
-mkt_000618,0222b1cc702d9254c2ef,services_marketplace,2025-02-13 16:21:36,,,,0.295,lost
-mkt_000619,f43b23b6e86a2add706d,services_marketplace,2025-02-18 06:36:02,,,,0.695,lost
-mkt_000620,89c3966044cd030819f5,services_marketplace,2025-03-11 12:20:06,,,,0.370,lost
-mkt_000621,5e0eb4ef1c8ba533d2ec,services_marketplace,2025-06-16 18:29:41,2025-06-20 00:37:50,,,0.440,open
-mkt_000622,7e84561fabdae92c7e63,services_marketplace,2025-03-21 02:01:40,,,,0.370,lost
-mkt_000623,be2c34ea616ed1d6f3aa,services_marketplace,2025-02-16 11:51:28,,,,0.564,open
-mkt_000624,703a890db7cc30c59d49,services_marketplace,2025-06-12 20:42:37,,,,0.470,lost
-mkt_000625,f7d007fa6017c078381c,services_marketplace,2025-03-10 08:42:17,2025-03-16 04:34:03,2025-03-19 21:59:43,,0.558,lost
-mkt_000626,b9813a7443b42bd99769,services_marketplace,2025-01-07 18:24:59,2025-01-13 07:08:25,,,0.646,open
-mkt_000627,ff19ce617509daf009e2,services_marketplace,2025-03-22 11:55:59,,,,0.748,lost
-mkt_000628,85540b840394bdb14453,services_marketplace,2025-04-05 16:37:55,,,,0.270,lost
-mkt_000629,84e1114b0aa146c1b98f,services_marketplace,2025-06-16 18:45:15,,,,0.449,open
-mkt_000630,70a57bd97c49757a4741,services_marketplace,2025-05-24 06:49:00,,,,0.572,lost
-mkt_000631,50bf0b61cd75bc0d9866,services_marketplace,2025-01-25 23:18:06,,,,0.451,lost
-mkt_000632,0e2fd97daa1ee9336ba8,services_marketplace,2025-05-06 20:40:16,2025-05-10 11:46:27,,,0.278,open
-mkt_000633,a528ee758ec08bcde28b,services_marketplace,2025-04-18 10:24:14,2025-04-22 19:13:58,,,0.716,lost
-mkt_000634,7d7f51ce10c30963d4d2,services_marketplace,2025-01-18 16:51:00,,,,0.294,lost
-mkt_000635,1de829a5053557d29f24,services_marketplace,2025-02-19 05:36:50,,,,0.342,open
-mkt_000636,8fa3069214f43c573eab,services_marketplace,2025-04-20 01:08:16,,,,0.547,open
-mkt_000637,3cd0fdc94358ba1a7e32,services_marketplace,2025-06-09 14:09:45,2025-06-13 23:01:11,,,0.746,lost
-mkt_000638,7c2a7c6caffeedc0555d,services_marketplace,2025-07-06 17:03:44,,,,0.413,open
-mkt_000639,8b0b1c86017da0747198,services_marketplace,2025-06-18 10:50:27,,,,0.674,open
-mkt_000640,ea9040c11dc876740bc1,services_marketplace,2025-01-12 06:28:00,,,,0.536,open
-mkt_000641,6464538bd241c4d367ac,services_marketplace,2025-05-18 09:33:40,,,,0.533,open
-mkt_000642,ec15b6b8250b099502d1,services_marketplace,2025-05-20 15:37:19,,,,0.312,lost
-mkt_000643,f776b59827765051ca0c,services_marketplace,2025-04-24 19:45:04,2025-04-26 07:08:02,,,0.467,open
-mkt_000644,9fe79d08a69c91790c3e,services_marketplace,2025-06-27 12:29:16,,,,0.545,open
-mkt_000645,d5667a43bd270175e1cb,services_marketplace,2025-03-15 02:19:16,,,,0.628,lost
-mkt_000646,3ecf70932e33b911739d,services_marketplace,2025-02-03 02:30:50,,,,0.440,lost
-mkt_000647,57a8e02c6fecb251b280,services_marketplace,2025-02-12 12:49:35,2025-02-15 19:11:08,,,0.313,open
-mkt_000648,6f484af9af786ba84464,services_marketplace,2025-04-20 11:50:41,,,,0.438,lost
-mkt_000649,54d4f2e4e7fbbfb6672f,services_marketplace,2025-07-02 02:21:48,,,,0.288,open
-mkt_000650,eb652407c3f06ca8e168,services_marketplace,2025-04-02 03:42:47,2025-04-04 16:10:29,2025-04-10 14:45:57,,0.469,lost
-mkt_000651,2a97157e9856565e8c31,services_marketplace,2025-06-23 02:51:27,2025-06-29 05:50:18,2025-07-02 07:25:07,,0.644,open
-mkt_000652,e826fbd301eeedb99aef,services_marketplace,2025-05-29 14:48:35,2025-05-31 05:57:09,2025-06-08 16:44:52,,0.664,lost
-mkt_000653,4a023b501b59bfed4d5b,services_marketplace,2025-05-11 02:09:46,,,,0.624,lost
-mkt_000654,2dcc4bd27a77c295d544,services_marketplace,2025-07-02 22:51:12,,,,0.406,open
-mkt_000655,f16682784a81ba23ee13,services_marketplace,2025-05-08 00:34:29,,,,0.557,lost
-mkt_000656,b8318ec08db92b67dd1c,services_marketplace,2025-01-29 23:40:50,,,,0.619,lost
-mkt_000657,f07bfb485b7564e863b3,services_marketplace,2025-04-01 03:08:13,,,,0.317,lost
-mkt_000658,1de489ce4d03b96c9fe7,services_marketplace,2025-05-18 04:17:26,,,,0.517,lost
-mkt_000659,be8e6b6ab59568b705e0,services_marketplace,2025-04-21 06:11:21,,,,0.403,lost
-mkt_000660,d629c19023817b6aa681,services_marketplace,2025-02-03 04:34:00,,,,0.301,lost
-mkt_000661,bd05bc877391980e96b9,services_marketplace,2025-05-15 02:05:50,,,,0.490,lost
-mkt_000662,707751550dbc07020dcd,services_marketplace,2025-03-04 23:19:20,,,,0.347,lost
-mkt_000663,f2fa870df9ca88f1da8d,services_marketplace,2025-03-27 21:38:11,,,,0.656,open
-mkt_000664,49a0fd584a7f8563e431,services_marketplace,2025-01-07 01:19:33,,,,0.542,lost
-mkt_000665,0242716cf750b2f58f50,services_marketplace,2025-06-12 06:00:21,,,,0.303,lost
-mkt_000666,cb42d37ac6992873be9b,services_marketplace,2025-01-14 04:22:40,,,,0.408,lost
-mkt_000667,11a198022fdda1805dad,services_marketplace,2025-06-15 21:54:01,,,,0.657,lost
-mkt_000668,417584e61bbf94ad7bcc,services_marketplace,2025-02-26 10:58:55,2025-03-04 10:53:49,2025-03-07 21:27:50,2025-03-10 00:27:17,0.347,won
-mkt_000669,20580ec43e29e28c6f09,services_marketplace,2025-06-08 14:43:22,,,,0.467,lost
-mkt_000670,d4f423d07da67d662f6a,services_marketplace,2025-07-01 11:32:29,2025-07-08 04:12:29,2025-07-17 03:04:18,,0.518,open
-mkt_000671,bbee68d6e3e93e7c65de,services_marketplace,2025-05-11 22:38:23,,,,0.559,lost
-mkt_000672,89cd900bbfc6241ccbe7,services_marketplace,2025-03-06 09:52:14,,,,0.305,lost
-mkt_000673,9886d122ec389d1e8b9c,services_marketplace,2025-05-23 18:34:33,,,,0.593,lost
-mkt_000674,4c8a65b0339cd5d15767,services_marketplace,2025-06-21 14:51:20,,,,0.444,open
-mkt_000675,5a93f5cbe6fb12f36aff,services_marketplace,2025-02-18 09:30:38,,,,0.289,open
-mkt_000676,db76aef8e38dfd450990,services_marketplace,2025-04-13 23:23:00,,,,0.731,open
-mkt_000677,2418fdf95fb3b2ba4245,services_marketplace,2025-04-30 07:58:03,,,,0.407,lost
-mkt_000678,e2dc455b409864c77f40,services_marketplace,2025-03-16 11:13:01,,,,0.591,lost
-mkt_000679,5b1067cdff0e0357e9ce,services_marketplace,2025-05-01 01:55:14,,,,0.325,lost
-mkt_000680,39f7d80ce1769fb0fa85,services_marketplace,2025-05-25 19:34:13,2025-05-30 14:08:32,2025-06-07 02:25:46,,0.466,open
-mkt_000681,524a33f9208484377b9b,services_marketplace,2025-05-29 11:23:56,,,,0.365,lost
-mkt_000682,a6abc545aa18c15334d5,services_marketplace,2025-04-29 12:42:38,2025-05-04 11:45:55,,,0.445,lost
-mkt_000683,ce5ee14915942432370a,services_marketplace,2025-03-12 18:35:37,,,,0.266,lost
-mkt_000684,c512cc65fe4664eb98c3,services_marketplace,2025-06-13 09:01:03,,,,0.539,lost
-mkt_000685,f870b5aaabcd5b57b427,services_marketplace,2025-04-01 23:37:15,,,,0.452,lost
-mkt_000686,91a7ef4e9c11d1639b1a,services_marketplace,2025-01-17 04:01:23,,,,0.645,open
-mkt_000687,10f2adabb262692b0d60,services_marketplace,2025-05-07 00:18:13,2025-05-13 09:29:05,,,0.610,lost
-mkt_000688,089b356f4010d580c8f5,services_marketplace,2025-02-09 11:00:21,,,,0.270,lost
-mkt_000689,d87a6a1241ba7bee127c,services_marketplace,2025-03-24 19:09:14,,,,0.498,lost
-mkt_000690,3fdc5eac3d39fb3a415b,services_marketplace,2025-01-13 14:17:21,,,,0.538,lost
-mkt_000691,27accb684106e8fee3a2,services_marketplace,2025-07-05 18:08:51,,,,0.641,open
-mkt_000692,41abf15366e0b61c0ebe,services_marketplace,2025-06-29 03:42:30,,,,0.603,open
-mkt_000693,53acd3b23956a13ddc43,services_marketplace,2025-06-02 06:39:52,,,,0.508,lost
-mkt_000694,1224a78b83113e6c12bb,services_marketplace,2025-04-07 22:41:16,2025-04-10 13:21:42,2025-04-13 15:21:10,,0.678,lost
-mkt_000695,b9d503207bb4ed96427a,services_marketplace,2025-01-13 14:39:48,,,,0.718,lost
-mkt_000696,52180d0c3012193cf32e,services_marketplace,2025-01-14 08:54:24,,,,0.310,lost
-mkt_000697,79a545be95acb518be88,services_marketplace,2025-02-03 12:51:27,2025-02-08 13:11:36,,,0.549,lost
-mkt_000698,c2336f4e79f84bfa11c5,services_marketplace,2025-01-31 04:23:08,,,,0.576,lost
-mkt_000699,a7e724ee47074373ddf0,services_marketplace,2025-04-22 19:38:39,,,,0.748,lost
-mkt_000700,f4b4bf92d7b229817277,services_marketplace,2025-05-28 19:26:47,,,,0.719,lost
-mkt_000701,1b1e6b306a648a2bb1a3,services_marketplace,2025-06-30 13:11:35,,,,0.639,open
-mkt_000702,f34c747edc8e21bf6a63,services_marketplace,2025-01-27 01:48:59,,,,0.328,lost
-mkt_000703,cf8ddd061946682e573f,services_marketplace,2025-02-06 06:33:29,,,,0.400,open
-mkt_000704,e021eaf6e348d9c10280,services_marketplace,2025-06-27 12:47:49,2025-06-30 19:46:22,,,0.582,open
-mkt_000705,095d53391a14e481efba,services_marketplace,2025-03-22 17:00:09,,,,0.732,open
-mkt_000706,13bbebf6af3c2502d006,services_marketplace,2025-01-09 11:31:10,2025-01-15 20:01:45,,,0.281,lost
-mkt_000707,fb984256dd64a3fb048f,services_marketplace,2025-06-08 22:03:23,2025-06-13 04:21:26,2025-06-18 19:46:48,,0.538,open
-mkt_000708,5f565b19e4e7deb05980,services_marketplace,2025-05-09 06:40:25,,,,0.439,lost
-mkt_000709,1e6a33fb4c3e53f6d628,services_marketplace,2025-03-29 22:30:46,,,,0.320,lost
-mkt_000710,234ec1d84e8a5c77382a,services_marketplace,2025-02-19 21:28:03,,,,0.342,open
-mkt_000711,04c5da8d6f80fc1c6c33,services_marketplace,2025-02-26 04:01:55,2025-02-28 13:40:58,,,0.531,open
-mkt_000712,fb9fefafccdf7f1cea75,services_marketplace,2025-06-29 13:31:39,,,,0.352,open
-mkt_000713,6beae36c1c02bf27f769,services_marketplace,2025-06-17 20:00:23,,,,0.639,open
-mkt_000714,9148b33fc4c60131184f,services_marketplace,2025-04-26 14:43:27,,,,0.599,lost
-mkt_000715,324ba6e3603f4251fff8,services_marketplace,2025-06-07 01:32:54,,,,0.697,lost
-mkt_000716,e6fba65590c61a51de67,services_marketplace,2025-06-22 04:16:55,,,,0.554,open
-mkt_000717,5b2a68a26c62ee890fd4,services_marketplace,2025-06-23 11:56:05,,,,0.361,open
-mkt_000718,d0c66b520ab8e120d313,services_marketplace,2025-07-01 13:20:01,,,,0.341,open
-mkt_000719,b7d808e3cfda650b2937,services_marketplace,2025-04-11 04:17:29,2025-04-13 07:30:43,2025-04-16 20:16:35,,0.461,lost
-mkt_000720,b3aadb93fe6f5c73c8e2,services_marketplace,2025-05-07 10:08:28,,,,0.504,open
-mkt_000721,4f52d531dc53a9d346af,services_marketplace,2025-03-18 08:20:08,,,,0.433,lost
-mkt_000722,5267b23254d375cf5ec8,services_marketplace,2025-03-14 07:46:17,,,,0.502,open
-mkt_000723,925198161594ff63b888,services_marketplace,2025-05-07 08:24:54,,,,0.668,lost
-mkt_000724,f7055fcfeda03401e3dd,services_marketplace,2025-04-05 19:12:00,,,,0.346,lost
-mkt_000725,f07dbd875c271245e516,services_marketplace,2025-01-30 20:03:47,,,,0.275,lost
-mkt_000726,a3a92b71d645c7d81e32,services_marketplace,2025-03-29 07:02:27,,,,0.506,open
-mkt_000727,b0f858d8c427b0b5dd04,services_marketplace,2025-03-06 14:50:29,,,,0.546,lost
-mkt_000728,429645bf8c05e1a3fda7,services_marketplace,2025-02-23 13:50:00,,,,0.597,lost
-mkt_000729,ff4f152e931a3058ae30,services_marketplace,2025-04-13 08:16:34,,,,0.623,lost
-mkt_000730,4f86f765f5599ece4e8f,services_marketplace,2025-04-22 01:05:45,2025-04-25 16:22:56,2025-05-05 06:29:33,,0.716,lost
-mkt_000731,3ca4e914b5e555ceb6f9,services_marketplace,2025-04-12 19:54:32,,,,0.681,open
-mkt_000732,d637ff54da8b7daa7199,services_marketplace,2025-06-15 10:45:34,,,,0.376,open
-mkt_000733,a0b55080188771020e1e,services_marketplace,2025-05-19 10:33:18,,,,0.318,open
-mkt_000734,13ebf7b66ba7ab0577d3,services_marketplace,2025-03-27 07:31:47,,,,0.689,open
-mkt_000735,f5d890a4ff1b4155dff8,services_marketplace,2025-05-25 04:10:25,,,,0.441,lost
-mkt_000736,7e1721fa1899a2fd3869,services_marketplace,2025-05-08 10:10:41,,,,0.341,open
-mkt_000737,e613bbe1e5f24a51da41,services_marketplace,2025-04-09 07:55:04,,,,0.598,open
-mkt_000738,9543372b82509c98e817,services_marketplace,2025-06-30 09:29:29,,,,0.350,open
-mkt_000739,363451f322bbd0713c99,services_marketplace,2025-01-16 12:17:04,,,,0.297,open
-mkt_000740,92c61c07f71c9d305a3c,services_marketplace,2025-03-05 18:41:00,,,,0.345,lost
-mkt_000741,4f8d892280d0d58b8e7c,services_marketplace,2025-02-07 15:47:25,2025-02-11 09:33:39,2025-02-18 20:21:48,2025-02-20 20:31:21,0.416,won
-mkt_000742,daae93d1a5f5a2b8cc65,services_marketplace,2025-02-23 06:37:49,2025-02-26 04:39:12,,,0.545,lost
-mkt_000743,acc0f94ed0ca2fe6df32,services_marketplace,2025-05-23 17:00:06,,,,0.744,open
-mkt_000744,2b74e352b7aa9d85283d,services_marketplace,2025-03-07 17:09:56,,,,0.258,lost
-mkt_000745,37c240bcbda21397fc5d,services_marketplace,2025-04-28 09:24:05,2025-04-30 10:31:54,,,0.643,lost
-mkt_000746,5434c86e451170e13366,services_marketplace,2025-05-25 17:46:31,2025-05-28 01:42:05,2025-06-03 08:30:30,,0.630,lost
+mkt_000048,9e3e19d9f85ec0ca9673,services_marketplace,2025-06-30 04:03:50,,,,0.444,open
+mkt_000049,d2df1f092ef5473f4df8,services_marketplace,2025-02-06 13:56:42,,,,0.406,lost
+mkt_000050,a90f168c58e6e8995678,services_marketplace,2025-04-02 10:41:34,,,,0.619,lost
+mkt_000051,f6f034b3e5b049d5dfde,services_marketplace,2025-03-20 19:29:56,,,,0.534,lost
+mkt_000052,e26204807d26c054c4b9,services_marketplace,2025-02-14 11:55:37,2025-02-20 19:36:57,2025-02-27 21:29:51,,0.620,open
+mkt_000053,37e4dc36d2466adcf794,services_marketplace,2025-07-05 16:09:42,,,,0.436,open
+mkt_000054,a52daed6eb5f7d3a3486,services_marketplace,2025-04-01 20:52:16,,,,0.576,open
+mkt_000055,8ec99669af56883fb8e7,services_marketplace,2025-04-26 13:08:59,2025-04-26 20:00:41,2025-04-28 21:42:42,,0.749,lost
+mkt_000056,2505108f949bb5bdf191,services_marketplace,2025-06-16 02:08:58,2025-06-17 05:57:09,2025-06-25 16:10:06,,0.662,open
+mkt_000057,6df0e2ecb740dde64da0,services_marketplace,2025-06-20 20:26:08,,,,0.675,open
+mkt_000058,c932ab140fa17d995a82,services_marketplace,2025-05-16 21:42:47,2025-05-18 05:58:13,,,0.423,lost
+mkt_000059,0fa1fa1b36fee96c6f29,services_marketplace,2025-02-13 15:09:14,,,,0.682,lost
+mkt_000060,664fd149ce961759a94c,services_marketplace,2025-05-28 01:04:27,,,,0.492,lost
+mkt_000061,a4e96d49bb2c06d6eea5,services_marketplace,2025-01-08 13:51:55,,,,0.514,lost
+mkt_000062,79ffdf0c2b1b5b5a2984,services_marketplace,2025-03-31 00:59:53,,,,0.376,lost
+mkt_000063,02885bffd188648533f0,services_marketplace,2025-06-29 03:56:03,2025-07-01 22:23:59,,,0.554,open
+mkt_000064,00fa7d4e1ec8f575bfd5,services_marketplace,2025-05-18 00:59:07,,,,0.574,lost
+mkt_000065,0db707cded86022870f4,services_marketplace,2025-02-02 21:52:09,2025-02-04 13:46:53,2025-02-09 18:56:37,2025-02-12 00:13:32,0.523,won
+mkt_000066,447fb80f724cf86ee4c5,services_marketplace,2025-06-07 07:30:04,,,,0.493,lost
+mkt_000067,bfcc967c5570f92c0481,services_marketplace,2025-06-11 13:50:49,,,,0.444,lost
+mkt_000068,e0d3a688141176012615,services_marketplace,2025-02-05 08:45:45,2025-02-10 21:23:29,2025-02-14 14:24:05,,0.251,lost
+mkt_000069,784f5355f042a7aa81e6,services_marketplace,2025-04-01 10:46:34,,,,0.427,open
+mkt_000070,9ccc276ac063e24fd368,services_marketplace,2025-06-27 10:45:30,,,,0.571,open
+mkt_000071,c3ba3289aa38ecf94a61,services_marketplace,2025-04-03 20:13:30,,,,0.450,open
+mkt_000072,485baace7773d3a059e0,services_marketplace,2025-01-16 23:31:02,2025-01-19 03:44:20,,,0.652,lost
+mkt_000073,4963b15aec485983fe48,services_marketplace,2025-04-30 06:34:15,,,,0.410,lost
+mkt_000074,819b9b6838faf4d57c1c,services_marketplace,2025-05-16 18:18:43,,,,0.498,lost
+mkt_000075,f95ac2afbe52855af87a,services_marketplace,2025-05-14 03:20:21,,,,0.674,lost
+mkt_000076,6a8a1002e27e80308240,services_marketplace,2025-03-17 09:14:47,,,,0.294,lost
+mkt_000077,6d4e3de2c4343aa6dd89,services_marketplace,2025-07-06 08:24:23,2025-07-11 15:18:44,2025-07-15 15:28:36,,0.355,open
+mkt_000078,fc48e5df823f41290724,services_marketplace,2025-06-25 15:01:19,,,,0.738,open
+mkt_000079,ada5b3e6146345ea9e2c,services_marketplace,2025-04-01 11:26:02,,,,0.614,lost
+mkt_000080,2a523993e75c416a804c,services_marketplace,2025-06-26 03:05:55,2025-06-26 13:50:52,2025-06-29 20:52:17,2025-07-04 05:36:36,0.371,won
+mkt_000081,f695db7e747779bc4c6f,services_marketplace,2025-02-23 07:58:14,,,,0.610,lost
+mkt_000082,2a98ce6b808104764c50,services_marketplace,2025-04-12 10:06:55,,,,0.521,lost
+mkt_000083,2b3a268b5e573c959618,services_marketplace,2025-01-11 23:26:06,,,,0.379,lost
+mkt_000084,36d107df0340aa92918f,services_marketplace,2025-03-12 14:04:00,,,,0.662,lost
+mkt_000085,3b39338e9d8f67076fe7,services_marketplace,2025-01-25 13:46:36,,,,0.729,lost
+mkt_000086,fc07800ef60d92212948,services_marketplace,2025-06-25 19:03:23,,,,0.330,open
+mkt_000087,73cda1d042b6545defc2,services_marketplace,2025-03-16 20:53:55,,,,0.674,lost
+mkt_000088,cc29b5730a44a63e700d,services_marketplace,2025-03-24 07:49:15,2025-03-29 17:39:06,2025-04-08 09:35:48,,0.631,lost
+mkt_000089,757934a852b951c00c42,services_marketplace,2025-03-13 06:09:47,,,,0.688,lost
+mkt_000090,256a8c3d223b7f4c07a2,services_marketplace,2025-05-03 07:47:23,,,,0.273,lost
+mkt_000091,d99b52d21f654c50e29a,services_marketplace,2025-03-18 18:14:26,,,,0.714,lost
+mkt_000092,743a845006a86e4236f3,services_marketplace,2025-04-14 11:00:03,,,,0.590,lost
+mkt_000093,3895989ceb5afa154571,services_marketplace,2025-02-21 03:03:12,,,,0.525,lost
+mkt_000094,3126dde33e53eef9082f,services_marketplace,2025-01-19 22:22:36,2025-01-24 01:55:46,2025-02-02 02:55:55,,0.399,open
+mkt_000095,7e41b0fc6f5c11292c9b,services_marketplace,2025-05-09 18:41:00,,,,0.277,open
+mkt_000096,343b6e4b2a99d01ec9b9,services_marketplace,2025-04-16 20:17:38,,,,0.671,lost
+mkt_000097,e48290791795a42d4274,services_marketplace,2025-03-16 07:36:18,,,,0.287,lost
+mkt_000098,7c6b7f77f0ffc709106a,services_marketplace,2025-04-26 23:28:04,,,,0.373,lost
+mkt_000099,fcd57068e2282c529f97,services_marketplace,2025-06-19 04:55:21,,,,0.429,open
+mkt_000100,4070bf51ed461c5822ef,services_marketplace,2025-06-11 04:07:31,2025-06-14 13:43:24,2025-06-16 01:50:01,2025-06-24 12:17:11,0.316,won
+mkt_000101,e7a316c720e34578c022,services_marketplace,2025-06-26 22:19:52,,,,0.705,open
+mkt_000102,363edaeb4d5d6a95d907,services_marketplace,2025-05-26 12:16:54,2025-05-28 06:32:29,,,0.422,lost
+mkt_000103,0fe653ef70dfeb3f8b10,services_marketplace,2025-06-11 20:56:20,,,,0.481,open
+mkt_000104,40f97f550d3cef3816fd,services_marketplace,2025-02-02 00:26:29,,,,0.685,lost
+mkt_000105,64ab70f9da1da9d1cef9,services_marketplace,2025-06-28 07:24:24,,,,0.556,open
+mkt_000106,47e37e9a260787a93982,services_marketplace,2025-01-11 21:40:55,,,,0.673,lost
+mkt_000107,eb478e564da4cc27fc3f,services_marketplace,2025-03-02 08:37:45,,,,0.719,open
+mkt_000108,f38399307c745b355537,services_marketplace,2025-04-20 04:17:13,,,,0.387,lost
+mkt_000109,8237ae3b1c12487c89c9,services_marketplace,2025-03-07 04:14:13,,,,0.327,lost
+mkt_000110,ba067b4b291f20fecbeb,services_marketplace,2025-04-03 06:48:56,2025-04-09 22:55:47,,,0.290,lost
+mkt_000111,06aaffaee9bbc12cb238,services_marketplace,2025-04-13 22:10:59,2025-04-14 02:45:37,,,0.489,lost
+mkt_000112,f1859c892f634d371f5c,services_marketplace,2025-05-02 07:02:23,,,,0.470,lost
+mkt_000113,4f63916002ffb20beb42,services_marketplace,2025-01-23 15:36:05,,,,0.700,lost
+mkt_000114,e5d1c98adb3513b34768,services_marketplace,2025-02-15 11:58:05,,,,0.294,lost
+mkt_000115,39b6052c7b4782656255,services_marketplace,2025-04-15 19:53:21,,,,0.407,lost
+mkt_000116,e8695d9a26cfab5d807d,services_marketplace,2025-06-26 07:33:18,,,,0.347,open
+mkt_000117,50ee1c3753551edda1b5,services_marketplace,2025-04-29 12:51:25,,,,0.315,open
+mkt_000118,362f0c0d0a361a700604,services_marketplace,2025-03-20 08:22:33,,,,0.348,lost
+mkt_000119,91b43379a863e1525f5c,services_marketplace,2025-02-25 06:24:22,,,,0.560,lost
+mkt_000120,26d7a9901998b18a1064,services_marketplace,2025-01-25 09:28:00,,,,0.357,open
+mkt_000121,c8aeb1d36ceac7e5f563,services_marketplace,2025-06-04 08:17:12,,,,0.269,lost
+mkt_000122,5ef7d4261c15b51d264b,services_marketplace,2025-04-10 22:31:30,,,,0.476,open
+mkt_000123,c84f3e90e91db11e9b9f,services_marketplace,2025-05-17 22:50:06,,,,0.387,lost
+mkt_000124,78251781c881b6572af0,services_marketplace,2025-05-03 09:35:42,,,,0.477,lost
+mkt_000125,59a92856d59ae22eb88e,services_marketplace,2025-05-22 04:09:50,,,,0.710,lost
+mkt_000126,8c7542802482ef45aeab,services_marketplace,2025-01-25 03:18:13,2025-01-28 14:25:18,2025-02-03 21:58:09,,0.277,lost
+mkt_000127,a344f7058e03091a8789,services_marketplace,2025-03-28 01:54:22,,,,0.252,lost
+mkt_000128,0d390781f64ca2aecbac,services_marketplace,2025-06-22 04:36:25,,,,0.645,open
+mkt_000129,4b2f8fe1a672316b0217,services_marketplace,2025-04-16 20:17:11,,,,0.746,lost
+mkt_000130,3c854652b9a89359b416,services_marketplace,2025-01-08 05:10:41,,,,0.684,open
+mkt_000131,b3d51c1a8bf27c0d9c65,services_marketplace,2025-06-23 19:38:30,,,,0.408,open
+mkt_000132,b481cbe395dc5d4e1978,services_marketplace,2025-03-14 16:38:34,,,,0.385,lost
+mkt_000133,9f2c972b280c87e22557,services_marketplace,2025-01-12 17:03:48,,,,0.509,lost
+mkt_000134,e1b8d069896ea371802c,services_marketplace,2025-03-26 21:20:31,,,,0.668,lost
+mkt_000135,6f2da0e9bf90d46d8d5d,services_marketplace,2025-03-24 12:17:05,,,,0.591,open
+mkt_000136,3a49a27ff79e071808f6,services_marketplace,2025-01-10 23:27:29,,,,0.607,lost
+mkt_000137,decf22ae73e8f477bb18,services_marketplace,2025-01-20 22:20:51,,,,0.632,lost
+mkt_000138,2f7ca15e78d736cdc660,services_marketplace,2025-06-11 02:05:20,2025-06-15 12:09:13,,,0.492,lost
+mkt_000139,18ed3598f662002daa6d,services_marketplace,2025-03-12 23:28:01,,,,0.542,lost
+mkt_000140,bd8cb65b55f4b02636cb,services_marketplace,2025-02-22 10:55:15,,,,0.688,lost
+mkt_000141,3f8ba5cb09b72e64f5f8,services_marketplace,2025-01-16 00:33:52,2025-01-22 02:59:40,2025-01-27 09:08:06,,0.742,lost
+mkt_000142,ab6cbe9e2141660eef08,services_marketplace,2025-05-15 01:21:36,,,,0.478,open
+mkt_000143,8aa65f31db46b8ffc863,services_marketplace,2025-05-30 13:13:15,2025-06-06 03:52:19,2025-06-07 03:53:17,,0.312,lost
+mkt_000144,263d1ffcf4a6a18bbd56,services_marketplace,2025-04-04 07:55:28,,,,0.275,lost
+mkt_000145,fa3e4af68cf8d2a619a8,services_marketplace,2025-06-30 23:10:37,,,,0.514,open
+mkt_000146,c7090850102bb8a86ab0,services_marketplace,2025-05-09 00:31:37,2025-05-15 17:22:28,2025-05-21 12:37:45,,0.390,lost
+mkt_000147,608a2a5590e21fe3c6e4,services_marketplace,2025-04-05 08:53:38,,,,0.726,lost
+mkt_000148,7fa0182edfa25094eb49,services_marketplace,2025-06-09 10:40:12,,,,0.547,open
+mkt_000149,919fd802628546edc34a,services_marketplace,2025-06-05 09:03:44,2025-06-07 15:24:27,,,0.651,open
+mkt_000150,6454e5f231ce84383b54,services_marketplace,2025-02-13 06:42:39,,,,0.726,lost
+mkt_000151,4d467a4cceed57f17445,services_marketplace,2025-01-23 02:10:55,2025-01-26 07:35:30,,,0.530,lost
+mkt_000152,7555e83b01aa6ee66537,services_marketplace,2025-04-15 22:02:33,,,,0.731,lost
+mkt_000153,6758e72ab67040c34820,services_marketplace,2025-03-28 22:26:16,,,,0.269,lost
+mkt_000154,73b1587f8489149c0e3e,services_marketplace,2025-04-11 01:17:45,2025-04-16 23:51:33,2025-04-23 06:35:33,,0.586,lost
+mkt_000155,bf5f2aee2f2e203a8c26,services_marketplace,2025-06-02 15:18:58,,,,0.622,lost
+mkt_000156,efdc442f65cb02825e0c,services_marketplace,2025-03-12 21:06:07,,,,0.442,lost
+mkt_000157,1b0def0808259559b2c3,services_marketplace,2025-06-17 01:32:21,,,,0.740,open
+mkt_000158,c3ffc5949dc7edf830f5,services_marketplace,2025-06-13 19:36:21,,,,0.531,lost
+mkt_000159,86ab7450bbe69e0d3fbb,services_marketplace,2025-06-23 01:06:12,,,,0.251,open
+mkt_000160,802f0ce5ffbdcbf886d5,services_marketplace,2025-06-03 18:53:37,,,,0.649,lost
+mkt_000161,5b705fbc15b864a0bef1,services_marketplace,2025-01-07 01:09:13,,,,0.608,lost
+mkt_000162,3bdac05f531f7cfb94db,services_marketplace,2025-06-23 14:37:16,2025-06-24 20:22:43,2025-07-02 01:35:44,2025-07-05 04:26:53,0.372,won
+mkt_000163,28ca110b0a3d6287e3d5,services_marketplace,2025-06-11 16:42:09,,,,0.564,lost
+mkt_000164,5db8703546a036937fa2,services_marketplace,2025-05-06 17:36:33,,,,0.378,lost
+mkt_000165,c816660a978de4e70058,services_marketplace,2025-01-11 12:22:39,2025-01-15 03:09:09,,,0.654,lost
+mkt_000166,11ef58e010856dacbbde,services_marketplace,2025-05-14 16:10:04,,,,0.559,lost
+mkt_000167,95e1b942e97e5dc7611a,services_marketplace,2025-06-27 01:36:57,2025-07-03 14:01:17,2025-07-12 18:16:17,,0.315,open
+mkt_000168,c3485bdbe57dd7c99474,services_marketplace,2025-03-31 06:30:02,,,,0.294,lost
+mkt_000169,44c1f9241b61f250a487,services_marketplace,2025-06-14 08:09:36,,,,0.405,lost
+mkt_000170,558999850581e7d79da0,services_marketplace,2025-01-24 06:39:24,,,,0.558,lost
+mkt_000171,d5ecf74b956e2a37bb41,services_marketplace,2025-02-01 15:19:02,,,,0.556,lost
+mkt_000172,03ca6a2d027587498b2a,services_marketplace,2025-06-09 07:22:07,2025-06-10 07:24:47,,,0.296,lost
+mkt_000173,b4a1b6905047de21d095,services_marketplace,2025-02-17 08:23:23,,,,0.692,open
+mkt_000174,32ab722f6745fbaeef0f,services_marketplace,2025-01-14 09:18:57,,,,0.410,lost
+mkt_000175,601e23a8b5c308d4c3da,services_marketplace,2025-06-23 03:04:34,,,,0.361,open
+mkt_000176,9b2d1b45b2d2468b5b4e,services_marketplace,2025-01-06 21:03:09,,,,0.399,lost
+mkt_000177,27bb50c0df4ebebe1868,services_marketplace,2025-05-29 23:25:24,2025-06-04 21:42:31,,,0.543,open
+mkt_000178,0163e6cb05691530aff7,services_marketplace,2025-02-12 04:57:28,,,,0.655,open
+mkt_000179,a38fa043204b4d7fbecb,services_marketplace,2025-04-12 08:13:37,,,,0.712,open
+mkt_000180,11625759557c1b03bc78,services_marketplace,2025-01-21 12:19:07,,,,0.298,lost
+mkt_000181,2500f02a542fb181cbbb,services_marketplace,2025-01-23 00:54:08,,,,0.459,open
+mkt_000182,93f6fb9795b08be5af7e,services_marketplace,2025-03-29 07:46:21,,,,0.678,open
+mkt_000183,09d1f227c356abbe7da4,services_marketplace,2025-05-18 20:58:54,,,,0.287,lost
+mkt_000184,3e5017561913c8c3afa4,services_marketplace,2025-01-28 15:51:22,,,,0.503,lost
+mkt_000185,a8e0260e8ec8dc58472b,services_marketplace,2025-05-30 13:49:57,,,,0.616,open
+mkt_000186,5d0bde59b5ecd20d2e55,services_marketplace,2025-01-30 08:55:00,,,,0.686,lost
+mkt_000187,2e2f1e735dcdc352e59a,services_marketplace,2025-01-14 00:54:49,,,,0.297,lost
+mkt_000188,a185e868415d0cbb5fa0,services_marketplace,2025-03-23 22:26:55,2025-03-28 08:30:16,2025-04-01 14:07:18,2025-04-11 07:47:54,0.701,won
+mkt_000189,3382a32e442e4ace6bf9,services_marketplace,2025-02-21 00:52:52,,,,0.519,lost
+mkt_000190,1f6bb0053cb948238b9a,services_marketplace,2025-05-15 03:09:29,,,,0.746,open
+mkt_000191,a1343b333a8b027e77db,services_marketplace,2025-02-21 01:51:57,2025-02-25 00:08:15,2025-03-06 04:27:15,2025-03-14 17:45:59,0.512,won
+mkt_000192,e5d6247d232173271f66,services_marketplace,2025-04-11 19:14:39,,,,0.252,lost
+mkt_000193,66f3d6bd48d6ac8a1179,services_marketplace,2025-05-28 14:54:34,,,,0.553,lost
+mkt_000194,4a32379dd712074a3d59,services_marketplace,2025-02-17 18:45:49,,,,0.496,lost
+mkt_000195,b60712fe07c34329a66b,services_marketplace,2025-04-21 10:40:58,,,,0.652,lost
+mkt_000196,50a9712ab8eb1610004d,services_marketplace,2025-02-04 08:55:55,2025-02-06 16:45:28,2025-02-11 04:42:21,2025-02-15 22:39:38,0.406,won
+mkt_000197,341361e6cd2c66f18e84,services_marketplace,2025-03-30 09:45:14,,,,0.347,lost
+mkt_000198,a94760551fd3698eb578,services_marketplace,2025-06-13 09:47:19,2025-06-17 08:31:08,2025-06-26 04:41:59,2025-06-26 22:00:03,0.357,won
+mkt_000199,7c1bdf1a746c807a0286,services_marketplace,2025-03-23 01:01:36,2025-03-26 04:42:17,2025-03-30 14:22:22,2025-04-09 04:25:37,0.281,won
+mkt_000200,72dd3baf185e85ec62ac,services_marketplace,2025-04-16 09:32:17,,,,0.442,lost
+mkt_000201,3238146647fd079fb45b,services_marketplace,2025-01-13 20:38:41,,,,0.664,lost
+mkt_000202,3e6096d4d7ec6bb16399,services_marketplace,2025-03-29 05:54:53,,,,0.530,lost
+mkt_000203,d6e475156ee7d27857ca,services_marketplace,2025-02-04 10:10:18,,,,0.378,open
+mkt_000204,20aec5eb363124c34568,services_marketplace,2025-02-10 19:11:23,,,,0.258,lost
+mkt_000205,2b6e960acc8568cf8985,services_marketplace,2025-06-09 22:32:18,,,,0.298,lost
+mkt_000206,6ef56c3081a64cd19220,services_marketplace,2025-06-05 15:59:33,,,,0.689,open
+mkt_000207,b2f690e87898ade9f009,services_marketplace,2025-02-12 23:15:36,,,,0.536,lost
+mkt_000208,0384bb30001ce54b21af,services_marketplace,2025-06-21 04:54:02,2025-06-22 14:11:54,2025-06-28 01:02:15,,0.523,open
+mkt_000209,bde755c8de2e83262809,services_marketplace,2025-06-29 15:30:39,,,,0.626,open
+mkt_000210,f13f70466c7f871b03c5,services_marketplace,2025-02-25 00:35:44,2025-03-01 01:27:11,,,0.661,lost
+mkt_000211,31536bf9666b20219db4,services_marketplace,2025-05-14 14:24:33,,,,0.637,lost
+mkt_000212,3572ac0713155959cc58,services_marketplace,2025-05-06 20:27:14,,,,0.324,lost
+mkt_000213,cea2f58d2bb792c327f7,services_marketplace,2025-06-07 07:46:16,,,,0.611,open
+mkt_000214,6a8a255dcf1e854af1c5,services_marketplace,2025-01-10 11:18:14,2025-01-15 10:03:25,2025-01-19 16:56:29,,0.561,lost
+mkt_000215,7e919fbc1e53add94980,services_marketplace,2025-01-11 01:30:17,,,,0.258,lost
+mkt_000216,2c1dd0ea7e944a394f7f,services_marketplace,2025-05-19 17:07:54,2025-05-23 03:40:35,2025-05-25 15:43:00,,0.305,lost
+mkt_000217,de84d5a2c8d6864cc04d,services_marketplace,2025-06-30 23:14:05,,,,0.578,open
+mkt_000218,fcef9af9ebac86b20e3e,services_marketplace,2025-01-27 05:34:10,,,,0.659,lost
+mkt_000219,2ce4e12a7460ac8f9408,services_marketplace,2025-01-07 12:15:04,,,,0.352,lost
+mkt_000220,40a7ad9d4fee1fcc31d4,services_marketplace,2025-06-13 04:57:54,,,,0.418,lost
+mkt_000221,1f905e11fe7019a70b0a,services_marketplace,2025-03-10 17:23:15,,,,0.394,lost
+mkt_000222,145604595b3daedfe44a,services_marketplace,2025-02-03 09:35:28,,,,0.540,lost
+mkt_000223,c6c3f3282de5e0c1dbc3,services_marketplace,2025-01-27 12:14:34,,,,0.558,lost
+mkt_000224,575727e6e08df6e7e0dd,services_marketplace,2025-01-29 12:26:50,,,,0.709,open
+mkt_000225,3d73de7412559d4d95cf,services_marketplace,2025-03-18 23:12:36,,,,0.485,open
+mkt_000226,7c8c9b15cfa0f1fe5d9a,services_marketplace,2025-06-01 21:01:25,,,,0.417,open
+mkt_000227,a59df57339eefce65817,services_marketplace,2025-04-12 13:25:09,2025-04-17 04:31:45,,,0.617,lost
+mkt_000228,d621852e47f5542fde59,services_marketplace,2025-06-17 12:00:02,2025-06-18 05:55:54,,,0.594,open
+mkt_000229,b18ea8cab755d76f6bfa,services_marketplace,2025-04-14 00:51:09,,,,0.551,lost
+mkt_000230,e569b9336e51e2f1bc54,services_marketplace,2025-03-06 11:09:36,,,,0.273,lost
+mkt_000231,f011388e9838df35bef7,services_marketplace,2025-05-20 05:47:23,2025-05-21 22:40:33,,,0.480,open
+mkt_000232,166de590178b5cabc346,services_marketplace,2025-04-07 20:58:26,,,,0.333,lost
+mkt_000233,61559fe180b4815981c4,services_marketplace,2025-01-12 18:58:31,,,,0.489,lost
+mkt_000234,68162ce8fac58815643e,services_marketplace,2025-05-28 07:33:37,,,,0.585,lost
+mkt_000235,fd1da5f9cf07185141e4,services_marketplace,2025-05-24 01:06:33,,,,0.497,open
+mkt_000236,cc70624296ef6bc94505,services_marketplace,2025-01-07 15:37:07,,,,0.517,lost
+mkt_000237,5e8051f4daaaf7d01eb7,services_marketplace,2025-02-18 19:03:47,2025-02-22 05:31:43,2025-02-26 19:33:35,,0.366,lost
+mkt_000238,783e7c6ee91aa79f7f2c,services_marketplace,2025-01-27 12:03:27,2025-01-27 19:40:48,,,0.637,lost
+mkt_000239,c0445343a053f65b4af9,services_marketplace,2025-02-26 03:33:28,,,,0.280,lost
+mkt_000240,40386aba5aada0eea97f,services_marketplace,2025-06-03 19:15:56,,,,0.426,open
+mkt_000241,38ff958147cd6cd81cf1,services_marketplace,2025-02-01 12:24:29,,,,0.269,open
+mkt_000242,fd1e2c3583479ad4137f,services_marketplace,2025-06-05 21:34:28,2025-06-07 05:33:22,,,0.576,open
+mkt_000243,c7842a6906eee68b688d,services_marketplace,2025-06-03 22:29:51,,,,0.575,lost
+mkt_000244,6172d14a2f515d86dade,services_marketplace,2025-04-13 21:57:52,,,,0.272,lost
+mkt_000245,ede4cb94210798cab3e5,services_marketplace,2025-05-24 23:08:23,2025-05-26 11:21:19,,,0.479,lost
+mkt_000246,75556040f907d10c04dc,services_marketplace,2025-04-21 01:07:29,,,,0.622,open
+mkt_000247,86c861347dfc26517719,services_marketplace,2025-02-28 00:58:05,,,,0.317,lost
+mkt_000248,96f1112ab79aa4b11921,services_marketplace,2025-01-20 09:57:20,,,,0.666,lost
+mkt_000249,4f9de1881833419f864a,services_marketplace,2025-04-24 08:16:26,2025-04-30 12:04:48,2025-05-08 13:32:31,,0.439,lost
+mkt_000250,4c15a4ff62b4fd23b312,services_marketplace,2025-03-24 13:47:31,,,,0.559,lost
+mkt_000251,26eab5d2f254c890fc06,services_marketplace,2025-04-24 02:21:44,,,,0.475,lost
+mkt_000252,cdf78b35ce0282fbc243,services_marketplace,2025-04-11 13:37:26,,,,0.627,lost
+mkt_000253,abbaed1027ed0e4a15f6,services_marketplace,2025-02-26 01:58:43,2025-03-04 12:21:20,,,0.373,open
+mkt_000254,4583446933f9b0964cbf,services_marketplace,2025-06-08 05:06:29,,,,0.731,lost
+mkt_000255,eea5f2a3805a3a500879,services_marketplace,2025-03-01 05:10:29,,,,0.669,lost
+mkt_000256,3cacd40c8453475b8db2,services_marketplace,2025-06-17 05:52:36,,,,0.447,open
+mkt_000257,4ff1ff900bde35e33c88,services_marketplace,2025-05-22 23:28:36,,,,0.474,lost
+mkt_000258,1f87a44027f0aa605267,services_marketplace,2025-02-23 12:36:13,,,,0.308,lost
+mkt_000259,8efe1e3ddaf8582f936d,services_marketplace,2025-04-07 21:27:10,,,,0.265,open
+mkt_000260,9966c70f7feeddd67986,services_marketplace,2025-02-28 14:30:35,,,,0.367,lost
+mkt_000261,99a390745dcdb6ce39c3,services_marketplace,2025-05-19 23:30:37,,,,0.319,open
+mkt_000262,08204ca3a0771ec74c90,services_marketplace,2025-02-04 01:50:07,,,,0.322,lost
+mkt_000263,29637df56a976841ff9f,services_marketplace,2025-06-15 05:27:48,,,,0.363,lost
+mkt_000264,e6e664af5ef31568513c,services_marketplace,2025-04-05 10:46:50,,,,0.466,lost
+mkt_000265,c680240251b2263e6f63,services_marketplace,2025-04-20 14:09:44,,,,0.712,lost
+mkt_000266,43ff5ca393d3f0029ef3,services_marketplace,2025-05-22 07:21:17,2025-05-25 14:38:39,2025-05-30 17:36:26,,0.266,open
+mkt_000267,2755a930cb0d7a0de444,services_marketplace,2025-03-24 18:33:12,,,,0.275,lost
+mkt_000268,2a6bef5d01fcec977518,services_marketplace,2025-01-10 23:07:04,,,,0.380,lost
+mkt_000269,9bbc8eda0f79447e0043,services_marketplace,2025-01-21 04:45:23,2025-01-23 01:45:28,,,0.743,open
+mkt_000270,2f383096954f67b40966,services_marketplace,2025-06-11 05:38:59,2025-06-12 16:12:47,2025-06-19 01:48:18,,0.325,open
+mkt_000271,9009876513da71d743cb,services_marketplace,2025-01-14 16:03:46,,,,0.325,open
+mkt_000272,b5ee1eaabbab3210ae2f,services_marketplace,2025-01-17 19:13:12,,,,0.349,lost
+mkt_000273,bfb0f6fb3e22787bb322,services_marketplace,2025-01-23 08:35:44,2025-01-29 10:42:46,2025-02-02 13:11:28,,0.423,lost
+mkt_000274,38fa873206cd858d065b,services_marketplace,2025-01-19 18:52:10,,,,0.670,lost
+mkt_000275,c1d0207ba34a2afe9924,services_marketplace,2025-06-13 16:32:07,,,,0.337,open
+mkt_000276,9549d5bfa4927331bcde,services_marketplace,2025-02-04 02:33:25,,,,0.565,open
+mkt_000277,26340d3f05bc37ccfee7,services_marketplace,2025-02-17 06:40:17,,,,0.259,lost
+mkt_000278,79fe610f348c96b4dfaf,services_marketplace,2025-04-20 17:03:03,2025-04-26 21:21:03,,,0.462,lost
+mkt_000279,73d60fa242a094671491,services_marketplace,2025-01-26 19:35:32,,,,0.444,lost
+mkt_000280,45d7a8d60d0d9bb08148,services_marketplace,2025-06-18 21:19:00,,,,0.382,open
+mkt_000281,8d9c3dc8051c25824b4b,services_marketplace,2025-03-06 18:47:37,2025-03-13 09:08:39,,,0.530,open
+mkt_000282,c0c580c806cd8a6ee3e7,services_marketplace,2025-04-08 20:16:45,,,,0.671,lost
+mkt_000283,4c66876204cc7038ab00,services_marketplace,2025-06-03 08:12:28,,,,0.618,lost
+mkt_000284,8bd0dc77fd13f780443d,services_marketplace,2025-04-15 11:43:30,,,,0.368,open
+mkt_000285,a809ca5268edf395c376,services_marketplace,2025-04-04 15:09:02,,,,0.332,lost
+mkt_000286,f43134a35b58bc13ed41,services_marketplace,2025-05-31 11:33:52,,,,0.454,lost
+mkt_000287,8e08ad52d4a7b6bc832a,services_marketplace,2025-06-24 17:27:16,,,,0.261,open
+mkt_000288,cb053e9765c39698629e,services_marketplace,2025-03-09 13:31:34,,,,0.695,lost
+mkt_000289,378680b8dfbc2fd2b37a,services_marketplace,2025-03-30 11:47:41,,,,0.495,lost
+mkt_000290,5d0def5208aa20f53085,services_marketplace,2025-06-27 17:16:57,,,,0.493,open
+mkt_000291,ed53da3c4875fac1feab,services_marketplace,2025-05-27 12:06:02,,,,0.411,lost
+mkt_000292,eefb56e684535d2ed481,services_marketplace,2025-01-26 14:22:19,,,,0.517,lost
+mkt_000293,0781c44ba65024db7dae,services_marketplace,2025-03-26 20:48:56,2025-04-02 09:58:59,2025-04-09 02:24:10,2025-04-15 08:35:46,0.712,won
+mkt_000294,315b9c704a2bb6344d21,services_marketplace,2025-06-12 03:15:06,,,,0.513,open
+mkt_000295,6bd90e245a5e1bba8710,services_marketplace,2025-05-09 08:46:44,,,,0.459,open
+mkt_000296,531962a99bbec1542093,services_marketplace,2025-04-12 17:50:09,,,,0.435,lost
+mkt_000297,ae9060a5ec05366c6465,services_marketplace,2025-03-06 06:53:35,2025-03-09 15:31:39,2025-03-14 13:25:12,,0.718,lost
+mkt_000298,da588d4c7d5ec1749540,services_marketplace,2025-04-20 20:55:45,,,,0.519,lost
+mkt_000299,4960c2ec9c08188dc229,services_marketplace,2025-01-29 01:13:03,,,,0.271,lost
+mkt_000300,f6b87bca544b18b27dc2,services_marketplace,2025-04-27 21:43:51,,,,0.627,lost
+mkt_000301,e8971109a0b390e22656,services_marketplace,2025-04-21 12:02:47,,,,0.535,lost
+mkt_000302,6e443dcdd130396fc021,services_marketplace,2025-02-25 15:23:39,2025-03-02 00:46:30,2025-03-11 17:10:47,,0.534,lost
+mkt_000303,09873563b8439c3cc277,services_marketplace,2025-03-04 01:21:01,,,,0.698,lost
+mkt_000304,eb6ae0ce10a324a4471f,services_marketplace,2025-05-12 00:57:26,,,,0.475,lost
+mkt_000305,cccc3ae80ea62e42bb5c,services_marketplace,2025-02-16 10:47:58,,,,0.376,lost
+mkt_000306,39b0d3edcd0e68b10f73,services_marketplace,2025-01-11 02:05:36,,,,0.499,lost
+mkt_000307,7497ab1c78667c982bf0,services_marketplace,2025-04-04 10:40:16,,,,0.435,open
+mkt_000308,27e692c8c867123b1cb3,services_marketplace,2025-04-07 04:14:21,,,,0.264,lost
+mkt_000309,9548cb86bd51de5139ca,services_marketplace,2025-03-11 17:56:46,,,,0.710,lost
+mkt_000310,69437023685230a534ff,services_marketplace,2025-03-26 01:16:13,,,,0.505,open
+mkt_000311,6322e7bb3e9b23fea019,services_marketplace,2025-06-18 16:27:16,2025-06-20 03:57:32,,,0.429,open
+mkt_000312,1bc5d3c774093089b40d,services_marketplace,2025-02-20 06:07:54,,,,0.300,open
+mkt_000313,a569ea075199107cbaa5,services_marketplace,2025-04-23 10:35:13,,,,0.346,open
+mkt_000314,a2e67c027e2ee1a6139e,services_marketplace,2025-04-06 23:08:50,,,,0.611,lost
+mkt_000315,557e29d09a0b8b2aa095,services_marketplace,2025-03-10 08:51:43,,,,0.299,lost
+mkt_000316,a123732c10b9bbcdca18,services_marketplace,2025-03-06 09:01:42,,,,0.638,lost
+mkt_000317,43bb36b8c9f8514b957a,services_marketplace,2025-06-19 13:54:19,,,,0.608,open
+mkt_000318,29adb8132069f420ab38,services_marketplace,2025-01-06 03:05:23,,,,0.346,lost
+mkt_000319,2258e05598db8a05db93,services_marketplace,2025-05-06 12:10:51,2025-05-12 02:09:37,2025-05-17 15:54:09,,0.592,lost
+mkt_000320,42b0845261051c8ca1b4,services_marketplace,2025-03-21 05:16:11,2025-03-27 02:17:28,2025-03-29 16:54:30,,0.498,lost
+mkt_000321,b7b01997854379751ede,services_marketplace,2025-02-22 06:16:24,,,,0.262,open
+mkt_000322,12359ac37a7a7a16c1a8,services_marketplace,2025-06-12 19:52:52,2025-06-19 17:19:33,,,0.312,open
+mkt_000323,a2e6fc8cddf6937faed9,services_marketplace,2025-01-17 15:00:45,2025-01-22 16:21:28,,,0.526,lost
+mkt_000324,df37ea8b16ed4001e278,services_marketplace,2025-05-19 10:26:09,2025-05-20 19:56:01,,,0.401,lost
+mkt_000325,4eb2c6147188cadb5061,services_marketplace,2025-01-08 05:07:45,,,,0.477,open
+mkt_000326,77841b6c37a0d0efb375,services_marketplace,2025-02-10 19:01:43,,,,0.387,lost
+mkt_000327,b46dd0f1bfb2b59eced4,services_marketplace,2025-04-29 12:54:00,,,,0.553,open
+mkt_000328,86414990eeb4f30f9a1c,services_marketplace,2025-03-07 09:00:34,,,,0.603,lost
+mkt_000329,84f115ac59843b294d90,services_marketplace,2025-05-22 15:53:35,,,,0.399,lost
+mkt_000330,39bcf672170a44b851a6,services_marketplace,2025-03-30 08:31:56,,,,0.703,lost
+mkt_000331,31f543e55051fac579d6,services_marketplace,2025-01-15 19:14:44,2025-01-20 10:56:38,2025-01-24 21:54:26,,0.345,lost
+mkt_000332,633a47af4f65b260d188,services_marketplace,2025-01-29 06:57:47,,,,0.718,lost
+mkt_000333,9ed899a052c05ff8ce32,services_marketplace,2025-06-08 07:01:17,,,,0.422,lost
+mkt_000334,12f708c92a626dd8d9b0,services_marketplace,2025-01-25 05:42:22,,,,0.453,open
+mkt_000335,a779752baa3459614e4e,services_marketplace,2025-05-02 07:01:14,2025-05-03 23:52:04,,,0.331,lost
+mkt_000336,959d9e450b0282bf8049,services_marketplace,2025-05-22 08:56:41,,,,0.402,lost
+mkt_000337,42fb6d61513e41d3c40b,services_marketplace,2025-04-05 02:50:17,,,,0.354,lost
+mkt_000338,80c82b64c22b52986c66,services_marketplace,2025-06-15 01:34:22,2025-06-19 02:34:10,,,0.712,open
+mkt_000339,f1c65c279ec631435150,services_marketplace,2025-01-14 14:38:29,,,,0.319,lost
+mkt_000340,5265c290dd61bc4876a7,services_marketplace,2025-03-14 08:17:15,,,,0.433,lost
+mkt_000341,35dcb81bdd3433ea7151,services_marketplace,2025-01-20 05:01:22,,,,0.369,open
+mkt_000342,b4311082f018783fa47e,services_marketplace,2025-01-21 14:03:47,,,,0.555,lost
+mkt_000343,489c38050d0396637fdc,services_marketplace,2025-06-02 15:08:01,,,,0.566,lost
+mkt_000344,89e34992df541c78d945,services_marketplace,2025-03-13 06:10:54,,,,0.408,lost
+mkt_000345,f0d251c93bc4dd38f138,services_marketplace,2025-06-30 10:03:33,,,,0.632,open
+mkt_000346,090e479f4cf11d208fbc,services_marketplace,2025-05-08 22:35:32,2025-05-11 23:08:55,,,0.586,open
+mkt_000347,51214f875186b6945938,services_marketplace,2025-06-02 09:43:15,2025-06-03 10:26:00,,,0.356,open
+mkt_000348,75f12a07920639e963a4,services_marketplace,2025-03-13 22:55:54,,,,0.517,lost
+mkt_000349,4d435e1f17509ef5f91f,services_marketplace,2025-02-21 01:22:53,,,,0.600,lost
+mkt_000350,c0105cd0928819fdde66,services_marketplace,2025-05-01 01:04:09,2025-05-05 02:37:58,2025-05-11 02:51:25,,0.250,open
+mkt_000351,a857ba0470a2fa248586,services_marketplace,2025-05-25 10:43:18,,,,0.566,lost
+mkt_000352,01c427c903dea29c9ad5,services_marketplace,2025-01-21 11:24:53,2025-01-23 15:06:20,2025-01-25 14:10:42,,0.305,open
+mkt_000353,de5dd4ba56f7561daaee,services_marketplace,2025-04-02 11:57:16,2025-04-05 15:29:04,2025-04-14 05:25:17,,0.394,lost
+mkt_000354,dd42c6bded506058d482,services_marketplace,2025-02-04 01:18:12,2025-02-09 17:46:07,2025-02-15 03:08:49,,0.404,open
+mkt_000355,59072b6918f8bb8a11c9,services_marketplace,2025-05-31 07:47:01,,,,0.550,lost
+mkt_000356,7b0585d89cc4281234e0,services_marketplace,2025-06-20 06:08:50,,,,0.459,open
+mkt_000357,2bfae8c767e2e419a659,services_marketplace,2025-07-04 21:34:39,,,,0.735,open
+mkt_000358,464f6b70a14e44ec1f18,services_marketplace,2025-03-01 10:25:09,,,,0.324,lost
+mkt_000359,be62979e37d0a86736de,services_marketplace,2025-03-28 01:46:37,,,,0.346,lost
+mkt_000360,ee4eb7539095c388b9e1,services_marketplace,2025-05-24 01:05:19,,,,0.615,lost
+mkt_000361,8dea34340d0560d359e7,services_marketplace,2025-03-09 03:02:18,,,,0.729,open
+mkt_000362,a85f7c0f2a720fb12705,services_marketplace,2025-04-11 20:22:26,,,,0.559,lost
+mkt_000363,4973fd9604cd536b18e1,services_marketplace,2025-04-18 17:05:25,2025-04-23 20:59:07,2025-04-25 21:03:27,,0.410,lost
+mkt_000364,fdbd76994135262e14eb,services_marketplace,2025-05-20 10:20:17,2025-05-24 20:35:18,2025-06-02 05:48:57,,0.733,lost
+mkt_000365,3f1901658794b32cedaf,services_marketplace,2025-03-18 23:43:26,,,,0.554,lost
+mkt_000366,98978a1fbaf38e919cf2,services_marketplace,2025-02-03 13:29:02,,,,0.293,open
+mkt_000367,22c4626c1905ac9e004f,services_marketplace,2025-02-10 02:39:17,,,,0.722,lost
+mkt_000368,79266b6c0a13aad1608e,services_marketplace,2025-04-20 22:29:03,,,,0.502,open
+mkt_000369,b6b58eac66247f2c22b9,services_marketplace,2025-04-05 12:20:44,2025-04-10 19:23:16,,,0.443,lost
+mkt_000370,2677e4b0b0154a00111d,services_marketplace,2025-02-15 19:04:59,,,,0.591,open
+mkt_000371,9101bc2d6dba44d724c4,services_marketplace,2025-03-08 13:05:56,,,,0.384,lost
+mkt_000372,1d4411b43fb7a1b630cd,services_marketplace,2025-02-06 07:12:55,,,,0.347,lost
+mkt_000373,58fcd6f9001ac166a3c1,services_marketplace,2025-04-04 06:58:43,,,,0.558,lost
+mkt_000374,e28533e0c9fd79d3dc2c,services_marketplace,2025-01-14 01:06:52,,,,0.625,lost
+mkt_000375,5fb0218dd724e0b10735,services_marketplace,2025-01-14 21:51:23,,,,0.504,lost
+mkt_000376,adb8d9e3800ad2e5c2c2,services_marketplace,2025-06-07 10:14:14,2025-06-09 07:09:28,2025-06-11 01:10:43,,0.348,open
+mkt_000377,3025f6c71cdd5c48c512,services_marketplace,2025-06-01 15:15:36,,,,0.340,lost
+mkt_000378,894f0ef618924b5a6c9f,services_marketplace,2025-05-26 13:59:37,,,,0.281,lost
+mkt_000379,2984658f4695af6e5a84,services_marketplace,2025-05-29 18:07:52,2025-05-31 22:11:16,,,0.301,lost
+mkt_000380,f14ffd630848adace048,services_marketplace,2025-02-03 12:27:18,,,,0.531,lost
+mkt_000381,9a25b951c5d94e528cea,services_marketplace,2025-01-28 11:20:17,,,,0.321,open
+mkt_000382,7b15933ea2f6fe5d3168,services_marketplace,2025-06-30 17:45:28,2025-07-07 03:50:58,2025-07-16 00:11:26,,0.610,open
+mkt_000383,c73a5369c45783cdb965,services_marketplace,2025-03-07 10:46:51,,,,0.263,open
+mkt_000384,e8e3f25f30b1e33846e7,services_marketplace,2025-04-19 14:15:02,,,,0.309,lost
+mkt_000385,84a69432120e5b439021,services_marketplace,2025-01-18 03:08:21,,,,0.511,lost
+mkt_000386,2fbe957d413261d26a13,services_marketplace,2025-02-25 15:16:29,,,,0.281,lost
+mkt_000387,7c6e78c304a65e0e5c51,services_marketplace,2025-06-28 21:57:36,,,,0.382,open
+mkt_000388,4e480ed611ce23a8f538,services_marketplace,2025-03-03 11:30:48,2025-03-03 19:35:01,,,0.339,lost
+mkt_000389,cb7bd74d937546aec69d,services_marketplace,2025-04-17 06:55:34,,,,0.615,lost
+mkt_000390,4555aa1cd8a90fdf53a0,services_marketplace,2025-03-06 07:04:40,,,,0.580,lost
+mkt_000391,3ca254d0bec42abbbe8c,services_marketplace,2025-06-20 12:26:29,2025-06-25 06:43:04,2025-06-27 01:36:48,,0.451,open
+mkt_000392,39c8794f1cad5b5316a4,services_marketplace,2025-04-29 15:40:51,,,,0.649,lost
+mkt_000393,d9ea41e3c43f80e3eb67,services_marketplace,2025-01-27 01:51:38,2025-01-28 19:18:27,,,0.400,lost
+mkt_000394,bb13fc1ace569dbab309,services_marketplace,2025-01-10 19:00:19,2025-01-13 05:24:25,,,0.283,lost
+mkt_000395,23fa6483d5e2715d1362,services_marketplace,2025-06-03 01:28:06,,,,0.531,lost
+mkt_000396,997ced5a30fa59af369b,services_marketplace,2025-05-28 18:42:49,2025-05-30 00:30:32,2025-06-03 13:17:31,2025-06-12 14:43:13,0.514,won
+mkt_000397,25aa5388f52aec2a7d5b,services_marketplace,2025-06-11 12:30:13,,,,0.651,lost
+mkt_000398,37b3cb57736f692fbf32,services_marketplace,2025-02-15 12:54:42,,,,0.513,lost
+mkt_000399,ffc00704722924457060,services_marketplace,2025-03-19 06:04:36,,,,0.282,lost
+mkt_000400,5d1d20e3c8efd01b3e83,services_marketplace,2025-04-04 15:38:03,,,,0.650,lost
+mkt_000401,8b0ffaa1367e05715b43,services_marketplace,2025-04-18 20:28:04,,,,0.491,lost
+mkt_000402,f670e5e31625e4ac1c2c,services_marketplace,2025-03-05 03:57:50,2025-03-09 03:52:12,,,0.662,open
+mkt_000403,50e4cb362ec555358120,services_marketplace,2025-03-22 07:16:59,,,,0.734,lost
+mkt_000404,cfe80a99566e3b007673,services_marketplace,2025-03-27 23:09:51,,,,0.387,lost
+mkt_000405,b81707b2713bc5f4a2c5,services_marketplace,2025-03-29 17:36:22,,,,0.725,open
+mkt_000406,bce33aef130c34ce1114,services_marketplace,2025-01-16 20:59:50,,,,0.514,lost
+mkt_000407,9eaaac897d6655b40f49,services_marketplace,2025-02-13 16:27:02,,,,0.560,lost
+mkt_000408,3cf595bc3b04e70f3dc2,services_marketplace,2025-05-15 07:55:50,2025-05-21 11:28:05,,,0.482,lost
+mkt_000409,dc65d7b76ed069c7673e,services_marketplace,2025-02-02 05:47:53,,,,0.279,open
+mkt_000410,1f21e9054a07d24b95a9,services_marketplace,2025-04-18 20:59:34,,,,0.483,lost
+mkt_000411,e2a6885f08fc8ec97540,services_marketplace,2025-06-09 09:37:57,,,,0.720,lost
+mkt_000412,9cb55afb90dba067c029,services_marketplace,2025-02-27 11:06:06,,,,0.462,lost
+mkt_000413,e8331723171ebc09cdf7,services_marketplace,2025-04-12 08:20:12,,,,0.361,lost
+mkt_000414,b42a4fcf9dd7151ac8bf,services_marketplace,2025-01-27 12:42:42,,,,0.556,lost
+mkt_000415,ee18db99a62ee0d69944,services_marketplace,2025-05-31 17:53:36,,,,0.682,lost
+mkt_000416,075f856d7f77bb596d18,services_marketplace,2025-04-12 08:35:22,2025-04-14 23:07:06,,,0.673,lost
+mkt_000417,eef7da3db263494c8de9,services_marketplace,2025-02-28 14:43:25,,,,0.343,lost
+mkt_000418,106889ff2b6dd3a6c21c,services_marketplace,2025-02-28 02:00:13,,,,0.598,lost
+mkt_000419,871259a075845a49e0c4,services_marketplace,2025-04-07 08:51:30,2025-04-09 01:48:50,,,0.271,lost
+mkt_000420,9d33118e5c0a80d1c887,services_marketplace,2025-04-05 15:31:02,,,,0.350,lost
+mkt_000421,3337adbfd42e247ea694,services_marketplace,2025-04-28 00:03:16,,,,0.686,lost
+mkt_000422,17cabfbc33c14fa5469f,services_marketplace,2025-05-19 00:39:36,2025-05-21 21:08:31,2025-05-28 02:45:18,,0.617,lost
+mkt_000423,6ee5df432113e78cd30f,services_marketplace,2025-04-21 20:14:45,,,,0.498,lost
+mkt_000424,d7331685cde26d14b8aa,services_marketplace,2025-06-17 15:10:04,2025-06-22 10:48:37,,,0.566,open
+mkt_000425,024400f78824bf82207c,services_marketplace,2025-05-16 23:35:23,,,,0.703,lost
+mkt_000426,f74772c1f0f03b51bb0d,services_marketplace,2025-04-19 08:37:40,,,,0.448,lost
+mkt_000427,16ac1b7d9b37c9128197,services_marketplace,2025-05-03 22:11:04,,,,0.683,lost
+mkt_000428,1692839f1ebab1394b4f,services_marketplace,2025-04-25 05:01:41,,,,0.529,lost
+mkt_000429,6b4cbbca9486adfbb515,services_marketplace,2025-04-29 10:19:40,,,,0.403,lost
+mkt_000430,e47945247057559d41c0,services_marketplace,2025-06-18 06:47:05,,,,0.710,open
+mkt_000431,a147503948f5f263e12d,services_marketplace,2025-02-14 08:41:58,,,,0.708,lost
+mkt_000432,7a2f320e243c8745cb69,services_marketplace,2025-04-13 06:52:24,,,,0.381,lost
+mkt_000433,8530f402cd00ac936056,services_marketplace,2025-01-16 15:26:21,,,,0.666,lost
+mkt_000434,4acba8adac44baf38540,services_marketplace,2025-05-03 06:32:33,2025-05-05 05:17:12,2025-05-07 22:51:02,,0.446,lost
+mkt_000435,9079e9f3e1d5b5b1df01,services_marketplace,2025-05-04 05:10:39,,,,0.534,lost
+mkt_000436,403b9f86c29f5d56c4a4,services_marketplace,2025-05-22 10:36:04,2025-05-23 17:40:21,,,0.338,open
+mkt_000437,d3f4854e9829814eabcc,services_marketplace,2025-03-09 06:19:43,,,,0.627,open
+mkt_000438,8f6272c58011090a130b,services_marketplace,2025-06-10 03:44:56,,,,0.395,lost
+mkt_000439,7a836e109a972c17ba00,services_marketplace,2025-01-09 14:03:11,2025-01-16 01:59:55,2025-01-19 05:48:05,,0.574,open
+mkt_000440,9ae60cce352863d8f5e9,services_marketplace,2025-03-28 00:51:34,,,,0.448,lost
+mkt_000441,4e45c4de2570e68ff02c,services_marketplace,2025-05-26 12:09:52,2025-05-27 16:23:34,,,0.605,lost
+mkt_000442,b37d0be3539d18700112,services_marketplace,2025-04-06 01:27:14,2025-04-07 08:50:46,2025-04-13 14:09:40,2025-04-21 20:25:53,0.600,won
+mkt_000443,3600e87d85e402e11f83,services_marketplace,2025-05-12 09:44:05,,,,0.428,open
+mkt_000444,a43fbab2eaf0cd2418da,services_marketplace,2025-02-04 05:04:32,,,,0.251,open
+mkt_000445,03a151d002c14d8017a9,services_marketplace,2025-04-09 01:24:48,,,,0.613,lost
+mkt_000446,00ed729c012dd783d1f6,services_marketplace,2025-03-21 15:46:12,,,,0.617,lost
+mkt_000447,e99023361bea0549260e,services_marketplace,2025-02-19 01:15:04,2025-02-22 11:54:14,2025-02-23 20:18:29,,0.451,open
+mkt_000448,3ecefa295a9bbf68425a,services_marketplace,2025-06-24 09:49:58,,,,0.281,open
+mkt_000449,032ce73b9b67466f2c55,services_marketplace,2025-01-23 10:55:14,2025-01-26 19:13:22,,,0.720,lost
+mkt_000450,4dbaa3902f6c8dd065c6,services_marketplace,2025-05-16 01:05:04,,,,0.339,open
+mkt_000451,80454fd4bb51cfbcd309,services_marketplace,2025-04-04 09:07:22,,,,0.441,lost
+mkt_000452,50a59ed02fdad36d12a5,services_marketplace,2025-05-30 15:53:32,,,,0.426,open
+mkt_000453,9fac5ec888d0ff7a4f6b,services_marketplace,2025-04-03 05:20:14,,,,0.626,lost
+mkt_000454,d3cbfd6324e3d076c21a,services_marketplace,2025-04-13 18:24:10,,,,0.634,open
+mkt_000455,b36c9e1b31fddd62ce07,services_marketplace,2025-03-09 17:52:41,,,,0.373,lost
+mkt_000456,7ca17b3955c7d489268c,services_marketplace,2025-05-17 06:50:10,,,,0.404,open
+mkt_000457,4e7ad9fc18125f1f9bfb,services_marketplace,2025-05-30 03:37:57,,,,0.707,lost
+mkt_000458,2444c13b5b7563c9219f,services_marketplace,2025-01-22 22:11:09,2025-01-24 19:37:12,2025-01-27 06:41:23,,0.516,lost
+mkt_000459,39c86327f424ab667423,services_marketplace,2025-02-11 09:23:32,,,,0.393,lost
+mkt_000460,7dc3323e89ea7b29881b,services_marketplace,2025-02-04 03:02:55,2025-02-05 08:11:29,2025-02-13 19:43:49,,0.312,lost
+mkt_000461,11d674cb7a144fce787b,services_marketplace,2025-05-08 17:59:46,,,,0.514,lost
+mkt_000462,2c92ae112497289a32f5,services_marketplace,2025-06-29 16:33:36,,,,0.735,open
+mkt_000463,a408b78a295f28e73bd8,services_marketplace,2025-04-28 16:51:42,,,,0.361,lost
+mkt_000464,1f4de96fa1690de04936,services_marketplace,2025-02-21 02:37:25,,,,0.315,lost
+mkt_000465,f1744e9ac05a63139e6f,services_marketplace,2025-04-27 03:29:38,2025-04-28 21:57:18,2025-05-05 11:07:19,,0.670,lost
+mkt_000466,90bc3cb0f7a0ec0ec92f,services_marketplace,2025-02-16 18:32:39,,,,0.664,lost
+mkt_000467,1bdeeaa2312b6624a278,services_marketplace,2025-04-18 01:11:22,,,,0.557,lost
+mkt_000468,f28e9e7088c799289357,services_marketplace,2025-05-01 05:42:55,2025-05-05 08:31:32,,,0.378,open
+mkt_000469,a4128fadbb6701b71be9,services_marketplace,2025-05-06 02:31:38,,,,0.490,open
+mkt_000470,85f9148c1d2ecde709bb,services_marketplace,2025-05-26 10:10:02,,,,0.499,lost
+mkt_000471,4829522861e576ab4672,services_marketplace,2025-05-29 20:09:59,2025-05-29 23:32:50,2025-05-30 20:36:43,,0.636,open
+mkt_000472,a014df4b217e5528cf01,services_marketplace,2025-05-28 00:12:59,,,,0.587,lost
+mkt_000473,5452b6c323b804b4b0bc,services_marketplace,2025-01-23 04:27:55,2025-01-29 00:04:47,2025-02-01 23:07:43,2025-02-03 06:14:55,0.646,won
+mkt_000474,4db6889675536308dc6c,services_marketplace,2025-04-18 12:07:34,,,,0.646,lost
+mkt_000475,5b7bebcaae1a2ad3f9e9,services_marketplace,2025-07-01 18:30:00,,,,0.522,open
+mkt_000476,af8c415c5c9d911f6dfb,services_marketplace,2025-02-08 14:46:42,,,,0.295,open
+mkt_000477,28aefd9e152031bf8e9e,services_marketplace,2025-04-09 19:15:20,2025-04-12 13:35:49,2025-04-19 05:55:11,,0.604,lost
+mkt_000478,b3798621d9ee59047e23,services_marketplace,2025-06-16 05:36:20,,,,0.724,open
+mkt_000479,18424b8af869b7e7bd79,services_marketplace,2025-05-01 01:00:17,2025-05-04 05:52:33,,,0.642,lost
+mkt_000480,4b9cdc8bdaf5ec49e328,services_marketplace,2025-02-12 14:52:34,,,,0.702,lost
+mkt_000481,f15c4711c315b4d1f49d,services_marketplace,2025-05-16 17:32:27,,,,0.660,lost
+mkt_000482,d8034f36364f28422681,services_marketplace,2025-07-02 19:48:26,2025-07-09 05:45:57,2025-07-12 03:03:24,,0.471,open
+mkt_000483,c1dbe87aa0a48dfff4ed,services_marketplace,2025-05-29 04:37:52,2025-05-31 18:03:31,2025-06-09 08:11:16,2025-06-10 22:43:20,0.315,won
+mkt_000484,42eaedd6ac8d8f09e0be,services_marketplace,2025-03-23 05:23:50,2025-03-26 07:15:53,2025-03-27 01:41:58,,0.632,lost
+mkt_000485,234d18f5a0e36090e799,services_marketplace,2025-03-02 05:31:15,,,,0.737,lost
+mkt_000486,101639dc3a61b5270d4b,services_marketplace,2025-04-07 02:00:17,2025-04-11 13:32:33,,,0.594,lost
+mkt_000487,6cda2a715b98b354c362,services_marketplace,2025-03-21 09:07:47,2025-03-26 10:44:31,2025-04-03 08:35:39,2025-04-07 10:19:08,0.641,won
+mkt_000488,4bcec19aa5619bd51c6d,services_marketplace,2025-05-04 02:32:48,2025-05-08 19:36:27,,,0.339,lost
+mkt_000489,6c78b2e1f0b6d1cfd959,services_marketplace,2025-04-23 10:05:05,2025-04-25 05:14:07,2025-05-01 19:20:34,,0.657,lost
+mkt_000490,f91b574172fbf88c0449,services_marketplace,2025-06-28 01:46:29,,,,0.588,open
+mkt_000491,d3fa352a7407842792bf,services_marketplace,2025-03-05 00:09:11,2025-03-10 23:19:57,,,0.651,lost
+mkt_000492,055027e4e01534749d77,services_marketplace,2025-05-31 05:26:36,,,,0.438,open
+mkt_000493,56177c66ea8c8f1721d5,services_marketplace,2025-03-18 04:35:32,,,,0.630,lost
+mkt_000494,811c00a8b96e36d05cf2,services_marketplace,2025-03-31 02:03:11,,,,0.440,lost
+mkt_000495,848f19f1cb421197ce21,services_marketplace,2025-01-10 09:16:17,2025-01-12 02:43:50,2025-01-17 17:26:03,2025-01-19 10:08:58,0.598,won
+mkt_000496,bacbd0d0967e2bb3bb7f,services_marketplace,2025-01-30 14:06:25,2025-02-05 01:37:24,2025-02-09 12:17:37,2025-02-11 04:55:43,0.371,won
+mkt_000497,2f230d4ba49e1c2046ea,services_marketplace,2025-03-20 07:54:47,,,,0.744,lost
+mkt_000498,5c889d4d04e4c5ef5a9d,services_marketplace,2025-01-28 00:54:48,,,,0.457,lost
+mkt_000499,7fca55482e1f2e72d5e2,services_marketplace,2025-04-08 18:23:41,,,,0.287,lost
+mkt_000500,2d6f803d4424f5dd292e,services_marketplace,2025-01-09 06:36:56,,,,0.439,open
+mkt_000501,a797c56e5cb5e79ae3b9,services_marketplace,2025-02-26 01:50:40,,,,0.647,open
+mkt_000502,f6d6c3ee3cf208387bc6,services_marketplace,2025-04-30 05:19:58,,,,0.321,lost
+mkt_000503,b28e4f85e1a2d5e12acc,services_marketplace,2025-05-13 23:33:48,,,,0.713,lost
+mkt_000504,048595baac7ce2fef771,services_marketplace,2025-05-21 01:13:19,,,,0.748,lost
+mkt_000505,ff42064bd3dae2f13ae5,services_marketplace,2025-04-10 15:38:13,,,,0.589,lost
+mkt_000506,2d448f00b779f22231e8,services_marketplace,2025-02-06 04:23:24,,,,0.425,lost
+mkt_000507,88a56cfa856bd37c8ca6,services_marketplace,2025-05-13 04:27:52,2025-05-16 22:39:09,,,0.392,open
+mkt_000508,13bef83adbf4192ec5d7,services_marketplace,2025-04-05 15:17:23,,,,0.284,lost
+mkt_000509,5359242e17670c3dbedf,services_marketplace,2025-04-24 01:26:24,,,,0.657,lost
+mkt_000510,739ae1e3fa27745dfcd4,services_marketplace,2025-05-24 21:34:56,,,,0.559,open
+mkt_000511,068a234cf6c0cb6c8a19,services_marketplace,2025-07-01 07:12:15,2025-07-06 09:41:18,2025-07-15 02:28:03,2025-07-22 07:34:21,0.295,won
+mkt_000512,1fd1288147793f1823d0,services_marketplace,2025-03-13 07:20:34,,,,0.314,lost
+mkt_000513,03e9aa1a5f86bd98fb27,services_marketplace,2025-03-10 20:36:31,,,,0.435,lost
+mkt_000514,34c3dca3cc9abedf92a3,services_marketplace,2025-01-20 00:27:25,2025-01-22 09:02:26,2025-01-23 03:07:59,,0.596,open
+mkt_000515,5e3a04454f60052a293c,services_marketplace,2025-03-09 09:13:56,,,,0.259,open
+mkt_000516,19b9de8df1b3de72fbf9,services_marketplace,2025-07-04 05:24:16,,,,0.730,open
+mkt_000517,e83d9c3b5e33dd3b628b,services_marketplace,2025-02-28 15:38:21,,,,0.651,open
+mkt_000518,6b5cc28b85c90097485c,services_marketplace,2025-03-30 23:57:27,,,,0.328,lost
+mkt_000519,8ab863a3052f7284a3f6,services_marketplace,2025-06-01 20:34:33,,,,0.287,lost
+mkt_000520,8ba636ab50074f9f61e8,services_marketplace,2025-03-20 14:39:58,,,,0.475,open
+mkt_000521,a7f676565525a75a7da3,services_marketplace,2025-04-04 23:59:24,,,,0.275,lost
+mkt_000522,a74ce8b4e497d039430f,services_marketplace,2025-06-27 23:12:16,,,,0.496,open
+mkt_000523,d48603acda78a9d3dd27,services_marketplace,2025-05-28 07:56:22,,,,0.590,lost
+mkt_000524,cd87d57bc467a15145c7,services_marketplace,2025-02-15 09:20:16,,,,0.351,open
+mkt_000525,ebf9d027275e84f7b5da,services_marketplace,2025-01-12 07:04:08,,,,0.716,lost
+mkt_000526,c28298ff8eb2579bd741,services_marketplace,2025-01-24 01:53:38,,,,0.398,lost
+mkt_000527,d0fa2bad8d094806e89d,services_marketplace,2025-01-08 02:59:37,,,,0.380,open
+mkt_000528,3d6a769bccd884b3717c,services_marketplace,2025-06-07 21:51:40,,,,0.519,lost
+mkt_000529,a99f29324e91251dec3e,services_marketplace,2025-05-25 07:11:54,,,,0.375,lost
+mkt_000530,fcbf5644838d239ec8ca,services_marketplace,2025-05-03 20:11:56,,,,0.393,lost
+mkt_000531,5a603280822d1ce0c0cb,services_marketplace,2025-05-20 07:56:10,,,,0.733,lost
+mkt_000532,b1b461d2c91a6dc9f2c0,services_marketplace,2025-03-09 17:06:01,,,,0.554,lost
+mkt_000533,2c29478127342ca5e4df,services_marketplace,2025-04-27 03:05:52,,,,0.447,open
+mkt_000534,7941f3f26edffbdd98ed,services_marketplace,2025-05-24 23:04:09,,,,0.565,lost
+mkt_000535,1f04b71b43029628a8dc,services_marketplace,2025-05-30 11:10:25,,,,0.710,lost
+mkt_000536,8e695a533ab9e3b5c933,services_marketplace,2025-03-20 17:16:35,,,,0.532,lost
+mkt_000537,50d22cd89a4b203f2359,services_marketplace,2025-01-12 08:47:32,,,,0.407,open
+mkt_000538,fee6b2757c9f7d448930,services_marketplace,2025-06-02 21:20:19,,,,0.284,lost
+mkt_000539,a17dce7490f4fe5bf23a,services_marketplace,2025-05-17 12:24:51,,,,0.260,lost
+mkt_000540,74daa7ea7923ebfa7ce3,services_marketplace,2025-04-26 15:51:42,,,,0.714,lost
+mkt_000541,27e6625def12f20cdb7d,services_marketplace,2025-02-09 23:40:56,,,,0.255,lost
+mkt_000542,40c241174a62d579f4b5,services_marketplace,2025-03-07 02:08:27,,,,0.339,lost
+mkt_000543,21137f8ddc119dfcce2a,services_marketplace,2025-06-14 13:53:07,,,,0.625,lost
+mkt_000544,ccb55511529876cd3ef9,services_marketplace,2025-02-06 03:31:15,,,,0.724,lost
+mkt_000545,d19fd04cab72fe22ffc7,services_marketplace,2025-05-17 16:49:12,2025-05-19 19:05:13,,,0.620,lost
+mkt_000546,7000875432753614c98b,services_marketplace,2025-05-28 01:55:14,,,,0.616,open
+mkt_000547,08675a9ecedc92efd22d,services_marketplace,2025-05-20 23:33:26,,,,0.567,lost
+mkt_000548,dc2617c1486284e553e6,services_marketplace,2025-06-03 03:28:07,,,,0.514,lost
+mkt_000549,fc7848b39097ab52a9c7,services_marketplace,2025-06-08 05:36:57,,,,0.414,lost
+mkt_000550,453ecf15f0b04da1ed44,services_marketplace,2025-07-02 20:58:53,,,,0.585,open
+mkt_000551,7e9611669acb63dba9c0,services_marketplace,2025-03-28 22:17:44,,,,0.531,lost
+mkt_000552,0b64555bd8b7133fff78,services_marketplace,2025-06-03 06:17:08,,,,0.540,lost
+mkt_000553,fcb0aaed3e5de40c9822,services_marketplace,2025-01-12 21:28:43,,,,0.656,lost
+mkt_000554,5692dfee8478c75c80f0,services_marketplace,2025-04-19 18:05:06,,,,0.463,lost
+mkt_000555,d31464284494a0fd2c9c,services_marketplace,2025-03-21 20:35:58,2025-03-28 01:57:19,,,0.367,open
+mkt_000556,3032ef54458e3ac2d7d3,services_marketplace,2025-02-04 22:21:42,,,,0.332,lost
+mkt_000557,e9e5306979a25e775a76,services_marketplace,2025-03-06 19:35:10,,,,0.548,lost
+mkt_000558,afb030650b7ea15b10a2,services_marketplace,2025-06-25 03:55:34,,,,0.747,open
+mkt_000559,0db65a4dfeb26f0fd96b,services_marketplace,2025-03-19 17:37:06,,,,0.471,lost
+mkt_000560,068c501beb69a9aaa2f5,services_marketplace,2025-04-15 23:57:49,,,,0.280,lost
+mkt_000561,44930ee9c27f8d7bc026,services_marketplace,2025-05-31 00:28:37,,,,0.363,lost
+mkt_000562,c79c71e87bf82f7fbbea,services_marketplace,2025-02-24 05:59:21,,,,0.535,lost
+mkt_000563,21dc55073cbcc645896f,services_marketplace,2025-01-18 11:11:02,,,,0.621,open
+mkt_000564,6cd2d6a62fd14ee04f6d,services_marketplace,2025-05-15 15:24:13,,,,0.647,lost
+mkt_000565,e84072657ad339f7ec1a,services_marketplace,2025-03-12 05:00:00,,,,0.421,lost
+mkt_000566,7839b0fe5ca6936d80b4,services_marketplace,2025-03-04 05:46:25,,,,0.360,lost
+mkt_000567,05f9e757737ddb7a23d7,services_marketplace,2025-01-08 20:26:07,,,,0.643,open
+mkt_000568,b50835ade55d332294b9,services_marketplace,2025-06-14 22:09:20,,,,0.414,open
+mkt_000569,6994564505374aa53fe7,services_marketplace,2025-06-12 13:26:36,2025-06-14 16:38:19,,,0.310,lost
+mkt_000570,b3351e7f0311c1366cb2,services_marketplace,2025-02-01 09:06:38,,,,0.629,lost
+mkt_000571,87ad11c667ca9b594e51,services_marketplace,2025-06-11 06:35:56,2025-06-16 14:36:57,,,0.579,open
+mkt_000572,bdf84d7c9c411f30f26e,services_marketplace,2025-03-08 00:20:02,2025-03-09 23:44:23,,,0.636,open
+mkt_000573,2ed2150e0c697d178269,services_marketplace,2025-03-04 16:42:35,,,,0.388,lost
+mkt_000574,47ea870f8028127784d4,services_marketplace,2025-01-13 02:44:42,,,,0.583,lost
+mkt_000575,7f1a67119f04613ddcb7,services_marketplace,2025-07-05 23:48:45,2025-07-12 18:35:39,,,0.349,open
+mkt_000576,bcf6b1f62e3dc3981b10,services_marketplace,2025-05-20 08:44:53,,,,0.453,lost
+mkt_000577,73f91857b8ed26a3c930,services_marketplace,2025-02-11 01:47:12,,,,0.347,lost
+mkt_000578,713fcdb75e476d38f65b,services_marketplace,2025-03-12 07:07:45,,,,0.408,lost
+mkt_000579,95cbf97222d9c38c3db0,services_marketplace,2025-03-13 18:30:34,,,,0.461,open
+mkt_000580,c9afa033b1b762313cdd,services_marketplace,2025-01-16 03:27:19,,,,0.410,lost
+mkt_000581,b03d0f66b99a3b45aca5,services_marketplace,2025-01-23 08:02:48,,,,0.529,lost
+mkt_000582,c452249690c7c8925aa0,services_marketplace,2025-04-02 11:36:36,,,,0.744,lost
+mkt_000583,b057fe942e55fc14c066,services_marketplace,2025-06-19 10:20:33,,,,0.533,open
+mkt_000584,8b116b6e1d8440bc00c9,services_marketplace,2025-06-16 07:26:44,2025-06-16 14:31:15,,,0.322,open
+mkt_000585,00f2428e81163a8e1c92,services_marketplace,2025-01-18 01:41:01,2025-01-18 23:32:46,,,0.701,open
+mkt_000586,487f7c106949f0ace99b,services_marketplace,2025-06-14 09:37:52,,,,0.519,lost
+mkt_000587,c142df5f8ad0679b85a1,services_marketplace,2025-05-25 20:14:52,,,,0.575,open
+mkt_000588,29bb3eb9a6c1aac638f1,services_marketplace,2025-02-10 18:20:10,,,,0.564,lost
+mkt_000589,962c8814a5ffbe127a98,services_marketplace,2025-06-10 14:42:25,,,,0.268,lost
+mkt_000590,9a4e7033833fc7d4ab4d,services_marketplace,2025-06-04 16:41:54,,,,0.393,open
+mkt_000591,71ea668a9d0138b22798,services_marketplace,2025-05-03 01:06:53,,,,0.577,lost
+mkt_000592,7f5afb469710869ee151,services_marketplace,2025-04-15 05:21:41,2025-04-16 08:53:42,2025-04-25 11:02:58,,0.387,lost
+mkt_000593,ace402b5071ca2862b9e,services_marketplace,2025-04-27 15:42:33,,,,0.431,lost
+mkt_000594,9de80d4185ba32c62848,services_marketplace,2025-07-04 16:47:38,,,,0.607,open
+mkt_000595,c6dc9c610bffcee2cc5f,services_marketplace,2025-07-01 21:55:58,2025-07-08 07:49:07,,,0.364,open
+mkt_000596,316351844fd900394fc2,services_marketplace,2025-06-25 14:27:36,2025-06-28 22:47:31,2025-06-30 02:41:23,,0.567,open
+mkt_000597,f96885342acb90edccf6,services_marketplace,2025-05-14 14:02:50,,,,0.739,lost
+mkt_000598,216ea24d7b074b76c6ba,services_marketplace,2025-02-05 03:39:25,,,,0.311,open
+mkt_000599,9c709f626efa33f42348,services_marketplace,2025-04-16 20:06:41,,,,0.261,lost
+mkt_000600,cae7d54705718c2a9632,services_marketplace,2025-04-18 10:18:30,,,,0.625,lost
+mkt_000601,6f29c707f0cc9a038152,services_marketplace,2025-06-23 14:58:07,,,,0.685,open
+mkt_000602,735c45776b6c8ac11727,services_marketplace,2025-03-08 02:05:51,2025-03-13 06:36:10,,,0.316,lost
+mkt_000603,f7392c782bf6adecc2fa,services_marketplace,2025-01-30 20:29:54,,,,0.713,lost
+mkt_000604,004cc0555fd2dc8f6eb6,services_marketplace,2025-04-28 10:37:32,2025-05-04 00:33:11,,,0.451,lost
+mkt_000605,ab9bb9d5577b1276ad05,services_marketplace,2025-03-17 17:44:28,,,,0.630,lost
+mkt_000606,5b1bca5cf178089d9dd4,services_marketplace,2025-06-17 22:12:38,,,,0.613,open
+mkt_000607,3c41a6e5202dfa564c2b,services_marketplace,2025-03-05 10:24:41,2025-03-09 07:33:02,2025-03-14 03:12:42,,0.551,lost
+mkt_000608,7c03561504996ee30cc3,services_marketplace,2025-06-12 19:18:27,,,,0.372,lost
+mkt_000609,9ce3dcdd117586aa62fd,services_marketplace,2025-03-17 04:28:32,,,,0.537,open
+mkt_000610,a47c45c6ac61f36499c8,services_marketplace,2025-02-07 14:20:56,,,,0.708,lost
+mkt_000611,d641fd805bb838565752,services_marketplace,2025-01-14 05:15:59,,,,0.367,lost
+mkt_000612,43a0cb64743fa6ec3db4,services_marketplace,2025-05-20 11:34:33,,,,0.294,lost
+mkt_000613,54c618c2e44aa7833011,services_marketplace,2025-06-04 13:01:24,,,,0.584,lost
+mkt_000614,4dd899eff96767b8a162,services_marketplace,2025-05-23 21:17:19,,,,0.643,open
+mkt_000615,c90a7adff3f38bc3eaaa,services_marketplace,2025-04-04 11:01:12,,,,0.423,lost
+mkt_000616,c9b24922da78460dd6f1,services_marketplace,2025-02-20 12:00:13,,,,0.393,open
+mkt_000617,4ca2f51bf860a168154a,services_marketplace,2025-02-13 16:21:36,,,,0.295,lost
+mkt_000618,0222b1cc702d9254c2ef,services_marketplace,2025-02-18 06:36:02,,,,0.695,lost
+mkt_000619,f43b23b6e86a2add706d,services_marketplace,2025-03-11 12:20:06,,,,0.370,lost
+mkt_000620,89c3966044cd030819f5,services_marketplace,2025-06-16 18:29:41,2025-06-20 00:37:50,,,0.440,open
+mkt_000621,5e0eb4ef1c8ba533d2ec,services_marketplace,2025-03-21 02:01:40,,,,0.370,lost
+mkt_000622,7e84561fabdae92c7e63,services_marketplace,2025-02-16 11:51:28,,,,0.564,open
+mkt_000623,be2c34ea616ed1d6f3aa,services_marketplace,2025-06-12 20:42:37,,,,0.470,lost
+mkt_000624,703a890db7cc30c59d49,services_marketplace,2025-03-10 08:42:17,2025-03-16 04:34:03,2025-03-19 21:59:43,,0.558,lost
+mkt_000625,f7d007fa6017c078381c,services_marketplace,2025-01-07 18:24:59,2025-01-13 07:08:25,,,0.646,open
+mkt_000626,b9813a7443b42bd99769,services_marketplace,2025-03-22 11:55:59,,,,0.748,lost
+mkt_000627,ff19ce617509daf009e2,services_marketplace,2025-04-05 16:37:55,,,,0.270,lost
+mkt_000628,85540b840394bdb14453,services_marketplace,2025-06-16 18:45:15,,,,0.449,open
+mkt_000629,84e1114b0aa146c1b98f,services_marketplace,2025-05-24 06:49:00,,,,0.572,lost
+mkt_000630,70a57bd97c49757a4741,services_marketplace,2025-01-25 23:18:06,,,,0.451,lost
+mkt_000631,50bf0b61cd75bc0d9866,services_marketplace,2025-05-06 20:40:16,2025-05-10 11:46:27,,,0.278,open
+mkt_000632,0e2fd97daa1ee9336ba8,services_marketplace,2025-04-18 10:24:14,2025-04-22 19:13:58,,,0.716,lost
+mkt_000633,a528ee758ec08bcde28b,services_marketplace,2025-01-18 16:51:00,,,,0.294,lost
+mkt_000634,7d7f51ce10c30963d4d2,services_marketplace,2025-02-19 05:36:50,,,,0.342,open
+mkt_000635,1de829a5053557d29f24,services_marketplace,2025-04-20 01:08:16,,,,0.547,open
+mkt_000636,8fa3069214f43c573eab,services_marketplace,2025-06-09 14:09:45,2025-06-13 23:01:11,,,0.746,lost
+mkt_000637,3cd0fdc94358ba1a7e32,services_marketplace,2025-07-06 17:03:44,,,,0.413,open
+mkt_000638,7c2a7c6caffeedc0555d,services_marketplace,2025-06-18 10:50:27,,,,0.674,open
+mkt_000639,8b0b1c86017da0747198,services_marketplace,2025-01-12 06:28:00,,,,0.536,open
+mkt_000640,ea9040c11dc876740bc1,services_marketplace,2025-05-18 09:33:40,,,,0.533,open
+mkt_000641,6464538bd241c4d367ac,services_marketplace,2025-05-20 15:37:19,,,,0.312,lost
+mkt_000642,ec15b6b8250b099502d1,services_marketplace,2025-04-24 19:45:04,2025-04-26 07:08:02,,,0.467,open
+mkt_000643,f776b59827765051ca0c,services_marketplace,2025-06-27 12:29:16,,,,0.545,open
+mkt_000644,9fe79d08a69c91790c3e,services_marketplace,2025-03-15 02:19:16,,,,0.628,lost
+mkt_000645,d5667a43bd270175e1cb,services_marketplace,2025-02-03 02:30:50,,,,0.440,lost
+mkt_000646,3ecf70932e33b911739d,services_marketplace,2025-02-12 12:49:35,2025-02-15 19:11:08,,,0.313,open
+mkt_000647,57a8e02c6fecb251b280,services_marketplace,2025-04-20 11:50:41,,,,0.438,lost
+mkt_000648,6f484af9af786ba84464,services_marketplace,2025-07-02 02:21:48,,,,0.288,open
+mkt_000649,54d4f2e4e7fbbfb6672f,services_marketplace,2025-04-02 03:42:47,2025-04-04 16:10:29,2025-04-10 14:45:57,,0.469,lost
+mkt_000650,eb652407c3f06ca8e168,services_marketplace,2025-06-23 02:51:27,2025-06-29 05:50:18,2025-07-02 07:25:07,,0.644,open
+mkt_000651,2a97157e9856565e8c31,services_marketplace,2025-05-29 14:48:35,2025-05-31 05:57:09,2025-06-08 16:44:52,,0.664,lost
+mkt_000652,e826fbd301eeedb99aef,services_marketplace,2025-05-11 02:09:46,,,,0.624,lost
+mkt_000653,4a023b501b59bfed4d5b,services_marketplace,2025-07-02 22:51:12,,,,0.406,open
+mkt_000654,2dcc4bd27a77c295d544,services_marketplace,2025-05-08 00:34:29,,,,0.557,lost
+mkt_000655,f16682784a81ba23ee13,services_marketplace,2025-01-29 23:40:50,,,,0.619,lost
+mkt_000656,b8318ec08db92b67dd1c,services_marketplace,2025-04-01 03:08:13,,,,0.317,lost
+mkt_000657,f07bfb485b7564e863b3,services_marketplace,2025-05-18 04:17:26,,,,0.517,lost
+mkt_000658,1de489ce4d03b96c9fe7,services_marketplace,2025-04-21 06:11:21,,,,0.403,lost
+mkt_000659,be8e6b6ab59568b705e0,services_marketplace,2025-02-03 04:34:00,,,,0.301,lost
+mkt_000660,d629c19023817b6aa681,services_marketplace,2025-05-15 02:05:50,,,,0.490,lost
+mkt_000661,bd05bc877391980e96b9,services_marketplace,2025-03-04 23:19:20,,,,0.347,lost
+mkt_000662,707751550dbc07020dcd,services_marketplace,2025-03-27 21:38:11,,,,0.656,open
+mkt_000663,f2fa870df9ca88f1da8d,services_marketplace,2025-01-07 01:19:33,,,,0.542,lost
+mkt_000664,49a0fd584a7f8563e431,services_marketplace,2025-06-12 06:00:21,,,,0.303,lost
+mkt_000665,0242716cf750b2f58f50,services_marketplace,2025-01-14 04:22:40,,,,0.408,lost
+mkt_000666,cb42d37ac6992873be9b,services_marketplace,2025-06-15 21:54:01,,,,0.657,lost
+mkt_000667,11a198022fdda1805dad,services_marketplace,2025-02-26 10:58:55,2025-03-04 10:53:49,2025-03-07 21:27:50,2025-03-10 00:27:17,0.347,won
+mkt_000668,417584e61bbf94ad7bcc,services_marketplace,2025-05-02 04:09:04,2025-05-05 06:02:00,,,0.286,lost
+mkt_000669,20580ec43e29e28c6f09,services_marketplace,2025-01-16 12:15:24,,,,0.518,lost
+mkt_000670,d4f423d07da67d662f6a,services_marketplace,2025-05-11 22:38:23,,,,0.559,lost
+mkt_000671,bbee68d6e3e93e7c65de,services_marketplace,2025-03-06 09:52:14,,,,0.305,lost
+mkt_000672,89cd900bbfc6241ccbe7,services_marketplace,2025-05-23 18:34:33,,,,0.593,lost
+mkt_000673,9886d122ec389d1e8b9c,services_marketplace,2025-06-21 14:51:20,,,,0.444,open
+mkt_000674,4c8a65b0339cd5d15767,services_marketplace,2025-02-18 09:30:38,,,,0.289,open
+mkt_000675,5a93f5cbe6fb12f36aff,services_marketplace,2025-04-13 23:23:00,,,,0.731,open
+mkt_000676,db76aef8e38dfd450990,services_marketplace,2025-04-30 07:58:03,,,,0.407,lost
+mkt_000677,2418fdf95fb3b2ba4245,services_marketplace,2025-03-16 11:13:01,,,,0.591,lost
+mkt_000678,e2dc455b409864c77f40,services_marketplace,2025-05-01 01:55:14,,,,0.325,lost
+mkt_000679,5b1067cdff0e0357e9ce,services_marketplace,2025-05-25 19:34:13,2025-05-30 14:08:32,2025-06-07 02:25:46,,0.466,open
+mkt_000680,39f7d80ce1769fb0fa85,services_marketplace,2025-05-29 11:23:56,,,,0.365,lost
+mkt_000681,524a33f9208484377b9b,services_marketplace,2025-04-29 12:42:38,2025-05-04 11:45:55,,,0.445,lost
+mkt_000682,a6abc545aa18c15334d5,services_marketplace,2025-03-12 18:35:37,,,,0.266,lost
+mkt_000683,ce5ee14915942432370a,services_marketplace,2025-06-13 09:01:03,,,,0.539,lost
+mkt_000684,c512cc65fe4664eb98c3,services_marketplace,2025-04-01 23:37:15,,,,0.452,lost
+mkt_000685,f870b5aaabcd5b57b427,services_marketplace,2025-01-17 04:01:23,,,,0.645,open
+mkt_000686,91a7ef4e9c11d1639b1a,services_marketplace,2025-05-07 00:18:13,2025-05-13 09:29:05,,,0.610,lost
+mkt_000687,10f2adabb262692b0d60,services_marketplace,2025-02-09 11:00:21,,,,0.270,lost
+mkt_000688,089b356f4010d580c8f5,services_marketplace,2025-03-24 19:09:14,,,,0.498,lost
+mkt_000689,d87a6a1241ba7bee127c,services_marketplace,2025-01-13 14:17:21,,,,0.538,lost
+mkt_000690,3fdc5eac3d39fb3a415b,services_marketplace,2025-07-05 18:08:51,,,,0.641,open
+mkt_000691,27accb684106e8fee3a2,services_marketplace,2025-06-29 03:42:30,,,,0.603,open
+mkt_000692,41abf15366e0b61c0ebe,services_marketplace,2025-06-02 06:39:52,,,,0.508,lost
+mkt_000693,53acd3b23956a13ddc43,services_marketplace,2025-04-07 22:41:16,2025-04-10 13:21:42,2025-04-13 15:21:10,,0.678,lost
+mkt_000694,1224a78b83113e6c12bb,services_marketplace,2025-01-13 14:39:48,,,,0.718,lost
+mkt_000695,b9d503207bb4ed96427a,services_marketplace,2025-01-14 08:54:24,,,,0.310,lost
+mkt_000696,52180d0c3012193cf32e,services_marketplace,2025-02-03 12:51:27,2025-02-08 13:11:36,,,0.549,lost
+mkt_000697,79a545be95acb518be88,services_marketplace,2025-01-31 04:23:08,,,,0.576,lost
+mkt_000698,c2336f4e79f84bfa11c5,services_marketplace,2025-04-22 19:38:39,,,,0.748,lost
+mkt_000699,a7e724ee47074373ddf0,services_marketplace,2025-05-28 19:26:47,,,,0.719,lost
+mkt_000700,f4b4bf92d7b229817277,services_marketplace,2025-06-30 13:11:35,,,,0.639,open
+mkt_000701,1b1e6b306a648a2bb1a3,services_marketplace,2025-01-27 01:48:59,,,,0.328,lost
+mkt_000702,f34c747edc8e21bf6a63,services_marketplace,2025-02-06 06:33:29,,,,0.400,open
+mkt_000703,cf8ddd061946682e573f,services_marketplace,2025-06-27 12:47:49,2025-06-30 19:46:22,,,0.582,open
+mkt_000704,e021eaf6e348d9c10280,services_marketplace,2025-03-22 17:00:09,,,,0.732,open
+mkt_000705,095d53391a14e481efba,services_marketplace,2025-01-09 11:31:10,2025-01-15 20:01:45,,,0.281,lost
+mkt_000706,13bbebf6af3c2502d006,services_marketplace,2025-06-08 22:03:23,2025-06-13 04:21:26,2025-06-18 19:46:48,,0.538,open
+mkt_000707,fb984256dd64a3fb048f,services_marketplace,2025-05-09 06:40:25,,,,0.439,lost
+mkt_000708,5f565b19e4e7deb05980,services_marketplace,2025-03-29 22:30:46,,,,0.320,lost
+mkt_000709,1e6a33fb4c3e53f6d628,services_marketplace,2025-02-19 21:28:03,,,,0.342,open
+mkt_000710,234ec1d84e8a5c77382a,services_marketplace,2025-02-26 04:01:55,2025-02-28 13:40:58,,,0.531,open
+mkt_000711,04c5da8d6f80fc1c6c33,services_marketplace,2025-06-29 13:31:39,,,,0.352,open
+mkt_000712,fb9fefafccdf7f1cea75,services_marketplace,2025-06-17 20:00:23,,,,0.639,open
+mkt_000713,6beae36c1c02bf27f769,services_marketplace,2025-04-26 14:43:27,,,,0.599,lost
+mkt_000714,9148b33fc4c60131184f,services_marketplace,2025-06-07 01:32:54,,,,0.697,lost
+mkt_000715,324ba6e3603f4251fff8,services_marketplace,2025-06-22 04:16:55,,,,0.554,open
+mkt_000716,e6fba65590c61a51de67,services_marketplace,2025-06-23 11:56:05,,,,0.361,open
+mkt_000717,5b2a68a26c62ee890fd4,services_marketplace,2025-07-01 13:20:01,,,,0.341,open
+mkt_000718,d0c66b520ab8e120d313,services_marketplace,2025-04-11 04:17:29,2025-04-13 07:30:43,2025-04-16 20:16:35,,0.461,lost
+mkt_000719,b7d808e3cfda650b2937,services_marketplace,2025-05-07 10:08:28,,,,0.504,open
+mkt_000720,b3aadb93fe6f5c73c8e2,services_marketplace,2025-03-18 08:20:08,,,,0.433,lost
+mkt_000721,4f52d531dc53a9d346af,services_marketplace,2025-03-14 07:46:17,,,,0.502,open
+mkt_000722,5267b23254d375cf5ec8,services_marketplace,2025-05-07 08:24:54,,,,0.668,lost
+mkt_000723,925198161594ff63b888,services_marketplace,2025-04-05 19:12:00,,,,0.346,lost
+mkt_000724,f7055fcfeda03401e3dd,services_marketplace,2025-01-30 20:03:47,,,,0.275,lost
+mkt_000725,f07dbd875c271245e516,services_marketplace,2025-03-29 07:02:27,,,,0.506,open
+mkt_000726,a3a92b71d645c7d81e32,services_marketplace,2025-03-06 14:50:29,,,,0.546,lost
+mkt_000727,b0f858d8c427b0b5dd04,services_marketplace,2025-02-23 13:50:00,,,,0.597,lost
+mkt_000728,429645bf8c05e1a3fda7,services_marketplace,2025-04-13 08:16:34,,,,0.623,lost
+mkt_000729,ff4f152e931a3058ae30,services_marketplace,2025-04-22 01:05:45,2025-04-25 16:22:56,2025-05-05 06:29:33,,0.716,lost
+mkt_000730,4f86f765f5599ece4e8f,services_marketplace,2025-04-12 19:54:32,,,,0.681,open
+mkt_000731,3ca4e914b5e555ceb6f9,services_marketplace,2025-06-15 10:45:34,,,,0.376,open
+mkt_000732,d637ff54da8b7daa7199,services_marketplace,2025-05-19 10:33:18,,,,0.318,open
+mkt_000733,a0b55080188771020e1e,services_marketplace,2025-03-27 07:31:47,,,,0.689,open
+mkt_000734,13ebf7b66ba7ab0577d3,services_marketplace,2025-05-25 04:10:25,,,,0.441,lost
+mkt_000735,f5d890a4ff1b4155dff8,services_marketplace,2025-05-08 10:10:41,,,,0.341,open
+mkt_000736,7e1721fa1899a2fd3869,services_marketplace,2025-04-09 07:55:04,,,,0.598,open
+mkt_000737,e613bbe1e5f24a51da41,services_marketplace,2025-06-30 09:29:29,,,,0.350,open
+mkt_000738,9543372b82509c98e817,services_marketplace,2025-01-16 12:17:04,,,,0.297,open
+mkt_000739,363451f322bbd0713c99,services_marketplace,2025-03-05 18:41:00,,,,0.345,lost
+mkt_000740,92c61c07f71c9d305a3c,services_marketplace,2025-02-07 15:47:25,2025-02-11 09:33:39,2025-02-18 20:21:48,2025-02-20 20:31:21,0.416,won
+mkt_000741,4f8d892280d0d58b8e7c,services_marketplace,2025-02-20 02:24:47,,,,0.537,lost
+mkt_000742,daae93d1a5f5a2b8cc65,services_marketplace,2025-05-02 02:09:15,,,,0.725,lost
+mkt_000743,acc0f94ed0ca2fe6df32,services_marketplace,2025-01-16 06:25:10,,,,0.394,lost
+mkt_000744,2b74e352b7aa9d85283d,services_marketplace,2025-04-10 16:10:00,2025-04-14 18:14:50,2025-04-17 20:31:21,,0.539,lost
+mkt_000745,37c240bcbda21397fc5d,services_marketplace,2025-01-31 01:35:23,,,,0.680,lost
+mkt_000746,5434c86e451170e13366,services_marketplace,2025-05-28 20:50:31,,,,0.630,lost
 mkt_000747,afbbea21ce01e6a2d9ff,services_marketplace,2025-02-11 09:39:54,,,,0.253,lost
 mkt_000748,9345c16e7c9128e1cb48,services_marketplace,2025-03-01 00:38:45,,,,0.603,lost
 mkt_000749,60403a311476ffee661f,services_marketplace,2025-02-28 06:43:21,,,,0.690,lost
@@ -758,44 +758,44 @@ mkt_000756,7b338a53ad12a0506f12,services_marketplace,2025-04-05 04:36:17,2025-04
 mkt_000757,ce0c246a8e130427627e,services_marketplace,2025-06-06 03:20:15,,,,0.445,lost
 mkt_000758,7d7e2aafe7d8d1a3dd8f,services_marketplace,2025-06-28 06:27:28,,,,0.466,open
 mkt_000759,771a5e96930f7e61e386,services_marketplace,2025-02-16 14:09:11,2025-02-19 17:46:17,2025-02-27 13:21:44,2025-03-04 00:55:37,0.707,won
-mkt_000760,a52a19165541b2ac898f,services_marketplace,2025-01-11 21:12:27,,,,0.289,lost
-mkt_000761,0eee9a11e54bbe3d56ed,services_marketplace,2025-06-17 02:37:40,,,,0.283,open
-mkt_000762,8b8cb7c02278a65a26cc,services_marketplace,2025-01-31 19:47:07,2025-02-01 15:27:44,2025-02-03 19:14:57,,0.406,lost
-mkt_000763,c9c5829bcf1d5b628d8b,services_marketplace,2025-05-17 07:06:58,,,,0.364,lost
-mkt_000764,8cc56b44392699598077,services_marketplace,2025-05-05 15:22:23,,,,0.434,open
-mkt_000765,fe18f531a68aed44ae07,services_marketplace,2025-07-02 14:05:31,,,,0.483,open
-mkt_000766,2fcd9a80f03df1e60763,services_marketplace,2025-05-08 10:42:57,,,,0.423,lost
-mkt_000767,69584a0d9de72d065ef1,services_marketplace,2025-03-01 07:42:10,,,,0.578,lost
-mkt_000768,a85fc973806c8edcd50b,services_marketplace,2025-02-25 23:06:15,2025-03-01 07:50:11,2025-03-10 17:27:12,,0.673,lost
-mkt_000769,f3d37805ab0a72cb6f5d,services_marketplace,2025-06-21 16:30:57,2025-06-27 10:21:26,,,0.300,open
-mkt_000770,813f3f70e32f715bb6f7,services_marketplace,2025-06-21 20:02:55,,,,0.434,open
-mkt_000771,ad9c06339183500babfa,services_marketplace,2025-01-27 23:26:54,,,,0.683,lost
-mkt_000772,e01394fd3382d0d0a172,services_marketplace,2025-06-02 09:52:46,2025-06-07 18:57:50,,,0.624,lost
-mkt_000773,29632802d910cf0269df,services_marketplace,2025-02-26 22:13:47,,,,0.655,lost
-mkt_000774,cc01e73c27ea2e4072f1,services_marketplace,2025-04-05 17:05:01,,,,0.681,lost
-mkt_000775,c723ac57629f9a4bebd4,services_marketplace,2025-03-26 19:25:43,2025-03-30 04:18:22,2025-04-07 20:34:17,,0.697,open
-mkt_000776,c4856a328e06bf57ce6f,services_marketplace,2025-01-06 07:09:25,,,,0.555,lost
-mkt_000777,55dc9ebac4f4eafd6ab3,services_marketplace,2025-03-16 19:19:34,,,,0.499,lost
-mkt_000778,721ac50b398a8dd7863c,services_marketplace,2025-05-08 02:57:10,,,,0.324,lost
-mkt_000779,0350e34b6001d4095fd2,services_marketplace,2025-01-27 18:40:12,2025-01-28 08:41:17,,,0.311,lost
-mkt_000780,635c6e0e3b5342f158bd,services_marketplace,2025-02-14 21:43:28,2025-02-18 03:24:16,,,0.697,lost
-mkt_000781,48bebb38d3e32c44a53d,services_marketplace,2025-06-28 19:26:06,,,,0.647,open
-mkt_000782,5899ad07f6ad29e78f3d,services_marketplace,2025-04-18 03:43:42,,,,0.641,lost
-mkt_000783,31bb3f91915f6ba7d67b,services_marketplace,2025-03-18 20:20:30,,,,0.340,lost
-mkt_000784,31d167205c3e588fe5ac,services_marketplace,2025-05-13 12:58:25,2025-05-16 06:07:39,,,0.413,lost
-mkt_000785,fa8d97833a418498c20c,services_marketplace,2025-03-16 22:20:26,,,,0.495,lost
-mkt_000786,9d650396bfd8320d8ff7,services_marketplace,2025-02-22 21:14:01,,,,0.603,lost
-mkt_000787,1f9ba179ee7a12031328,services_marketplace,2025-06-06 01:36:14,,,,0.518,lost
-mkt_000788,bb9e3e73abe8f67b67fb,services_marketplace,2025-03-12 17:03:00,,,,0.370,open
-mkt_000789,1b4bd22fe1f5c363e7fa,services_marketplace,2025-06-22 22:31:27,2025-06-25 11:21:07,2025-06-30 10:51:23,,0.727,open
-mkt_000790,f466572fa10375e46f63,services_marketplace,2025-05-13 01:56:30,,,,0.737,open
-mkt_000791,c228e9d378ac54612716,services_marketplace,2025-04-29 21:34:29,,,,0.534,lost
-mkt_000792,143e145ffabe19a3d8a7,services_marketplace,2025-02-14 18:30:58,,,,0.335,lost
-mkt_000793,06a38ca3c0efefe8e7ff,services_marketplace,2025-04-02 19:09:49,2025-04-04 01:17:41,2025-04-13 13:29:53,2025-04-23 11:33:55,0.634,won
-mkt_000794,f5b4cd43a8ff30590452,services_marketplace,2025-03-30 01:19:59,,,,0.322,lost
-mkt_000795,24c1f60ab3440ced4ede,services_marketplace,2025-03-29 15:41:10,,,,0.735,open
-mkt_000796,fc20d8a3e44126482287,services_marketplace,2025-04-01 15:48:35,,,,0.623,lost
-mkt_000797,5be76557c798bf68f24e,services_marketplace,2025-03-22 09:31:15,,,,0.630,lost
-mkt_000798,db1a4c5bcf31459c7101,services_marketplace,2025-02-09 09:54:31,,,,0.738,lost
-mkt_000799,e7a37e7404d78b791d97,services_marketplace,2025-01-16 13:54:59,2025-01-19 15:51:46,2025-01-22 10:16:20,,0.305,lost
+mkt_000760,a52a19165541b2ac898f,services_marketplace,2025-03-16 11:08:40,,,,0.516,open
+mkt_000761,0eee9a11e54bbe3d56ed,services_marketplace,2025-06-06 04:14:45,2025-06-12 11:16:49,2025-06-13 23:33:34,2025-06-16 03:20:48,0.716,won
+mkt_000762,8b8cb7c02278a65a26cc,services_marketplace,2025-04-18 14:33:03,,,,0.657,lost
+mkt_000763,c9c5829bcf1d5b628d8b,services_marketplace,2025-05-17 07:05:40,2025-05-21 15:22:19,,,0.683,lost
+mkt_000764,8cc56b44392699598077,services_marketplace,2025-04-26 11:19:18,,,,0.642,lost
+mkt_000765,fe18f531a68aed44ae07,services_marketplace,2025-04-22 23:52:40,,,,0.457,lost
+mkt_000766,2fcd9a80f03df1e60763,services_marketplace,2025-02-08 23:19:57,,,,0.381,open
+mkt_000767,69584a0d9de72d065ef1,services_marketplace,2025-03-24 16:07:06,,,,0.718,lost
+mkt_000768,a85fc973806c8edcd50b,services_marketplace,2025-05-19 10:44:55,,,,0.672,lost
+mkt_000769,f3d37805ab0a72cb6f5d,services_marketplace,2025-02-09 19:48:14,,,,0.560,lost
+mkt_000770,813f3f70e32f715bb6f7,services_marketplace,2025-06-14 15:44:01,,,,0.334,open
+mkt_000771,ad9c06339183500babfa,services_marketplace,2025-04-25 20:45:40,2025-04-26 11:20:39,2025-04-27 09:54:36,,0.584,open
+mkt_000772,e01394fd3382d0d0a172,services_marketplace,2025-05-31 04:03:54,,,,0.419,lost
+mkt_000773,29632802d910cf0269df,services_marketplace,2025-06-12 10:14:48,,,,0.588,open
+mkt_000774,cc01e73c27ea2e4072f1,services_marketplace,2025-06-22 06:45:10,,,,0.342,open
+mkt_000775,c723ac57629f9a4bebd4,services_marketplace,2025-04-08 06:26:02,2025-04-11 10:03:56,2025-04-19 14:46:18,,0.622,lost
+mkt_000776,c4856a328e06bf57ce6f,services_marketplace,2025-03-08 04:02:44,,,,0.647,open
+mkt_000777,55dc9ebac4f4eafd6ab3,services_marketplace,2025-05-18 20:19:43,2025-05-23 04:41:37,,,0.324,lost
+mkt_000778,721ac50b398a8dd7863c,services_marketplace,2025-01-27 18:40:12,2025-01-28 08:41:17,,,0.311,lost
+mkt_000779,0350e34b6001d4095fd2,services_marketplace,2025-02-14 21:43:28,2025-02-18 03:24:16,,,0.697,lost
+mkt_000780,635c6e0e3b5342f158bd,services_marketplace,2025-06-28 19:26:06,,,,0.647,open
+mkt_000781,48bebb38d3e32c44a53d,services_marketplace,2025-04-18 03:43:42,,,,0.641,lost
+mkt_000782,5899ad07f6ad29e78f3d,services_marketplace,2025-03-18 20:20:30,,,,0.340,lost
+mkt_000783,31bb3f91915f6ba7d67b,services_marketplace,2025-05-13 12:58:25,2025-05-16 06:07:39,,,0.413,lost
+mkt_000784,31d167205c3e588fe5ac,services_marketplace,2025-03-16 22:20:26,,,,0.495,lost
+mkt_000785,fa8d97833a418498c20c,services_marketplace,2025-02-22 21:14:01,,,,0.603,lost
+mkt_000786,9d650396bfd8320d8ff7,services_marketplace,2025-06-06 01:36:14,,,,0.518,lost
+mkt_000787,1f9ba179ee7a12031328,services_marketplace,2025-03-12 17:03:00,,,,0.370,open
+mkt_000788,bb9e3e73abe8f67b67fb,services_marketplace,2025-06-22 22:31:27,2025-06-25 11:21:07,2025-06-30 10:51:23,,0.727,open
+mkt_000789,1b4bd22fe1f5c363e7fa,services_marketplace,2025-05-13 01:56:30,,,,0.737,open
+mkt_000790,f466572fa10375e46f63,services_marketplace,2025-04-29 21:34:29,,,,0.534,lost
+mkt_000791,c228e9d378ac54612716,services_marketplace,2025-02-14 18:30:58,,,,0.335,lost
+mkt_000792,143e145ffabe19a3d8a7,services_marketplace,2025-04-02 19:09:49,2025-04-04 01:17:41,2025-04-13 13:29:53,2025-04-23 11:33:55,0.634,won
+mkt_000793,06a38ca3c0efefe8e7ff,services_marketplace,2025-03-23 02:43:23,,,,0.544,lost
+mkt_000794,f5b4cd43a8ff30590452,services_marketplace,2025-03-26 17:11:14,,,,0.518,lost
+mkt_000795,24c1f60ab3440ced4ede,services_marketplace,2025-06-04 18:44:47,,,,0.258,lost
+mkt_000796,fc20d8a3e44126482287,services_marketplace,2025-07-02 05:06:23,2025-07-06 01:29:54,,,0.735,open
+mkt_000797,5be76557c798bf68f24e,services_marketplace,2025-06-03 22:10:19,,,,0.297,lost
+mkt_000798,db1a4c5bcf31459c7101,services_marketplace,2025-03-31 03:51:09,,,,0.747,lost
+mkt_000799,e7a37e7404d78b791d97,services_marketplace,2025-06-26 03:35:14,,,,0.305,open
 mkt_000800,3e610e76fbd5384552d5,services_marketplace,2025-04-19 20:32:58,2025-04-24 15:34:38,,,0.385,lost

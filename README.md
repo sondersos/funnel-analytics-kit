@@ -30,11 +30,14 @@ Each outbound channel reports a different vanity metric, so small service busine
 
 ## Quick start
 
+From this local checkout:
+
 ```bash
-git clone https://github.com/sondersos/funnel-analytics-kit.git
-cd funnel-analytics-kit
+cd /path/to/funnel-analytics-kit
 make demo
 ```
+
+After the public repository exists, the equivalent fresh-clone command will be `git clone https://github.com/sondersos/funnel-analytics-kit.git`. That URL is intentionally not presented as working while GitHub returns 404.
 
 `make demo` creates a local Python environment, regenerates deterministic synthetic sources, loads DuckDB, builds and tests dbt models, generates dbt docs, installs the dashboard dependencies, and builds the Evidence site.
 
@@ -50,6 +53,10 @@ npm run dev
 ```
 
 Evidence serves the app beneath `/funnel-analytics-kit`. Use `npm run build` for the GitHub Pages-ready static output.
+
+### Dependency security boundary
+
+The pinned Evidence 40.1.8 packages are the latest releases available at build time, but their locked transitive tree currently reports known npm advisories. This repository uses Evidence only as a local build tool and publishes static output; do not expose `npm run dev` or `npm run preview` to an untrusted network. Re-run `npm audit --omit=dev` and upgrade the Evidence packages as upstream fixes become available.
 
 ## What this demonstrates
 

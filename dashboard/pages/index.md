@@ -46,7 +46,11 @@ select
     median_days_in_stage
 from funnel.fct_channel_conversion
 where is_trailing_4_week_bottleneck
-  and week_start = (select max(week_start) from funnel.fct_channel_conversion)
+  and week_start = (
+      select max(week_start)
+      from funnel.mart_weekly_leading_lagging
+      where reach_count > 0
+  )
 order by trailing_4_week_conversion_rate, channel
 ```
 

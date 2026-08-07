@@ -102,7 +102,7 @@ sources:
               - not_null
               - accepted_values:
                   arguments:
-                    values: [organic_content, direct_message]
+                    values: [organic_content, direct_message, services_marketplace]
           - name: signed_at
             tests: [not_null]
           - name: amount_usd

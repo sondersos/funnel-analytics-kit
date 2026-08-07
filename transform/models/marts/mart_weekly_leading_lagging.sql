@@ -36,7 +36,10 @@ weekly_revenue as (
     select
         cast(date_trunc('week', signed_at) as date) as week_start,
         channel,
-        'content_dm' as lane,
+        case
+            when channel = 'services_marketplace' then 'marketplace'
+            else 'content_dm'
+        end as lane,
         sum(amount_usd) as signed_revenue
     from {{ ref('stg_revenue') }}
     group by 1, 2, 3

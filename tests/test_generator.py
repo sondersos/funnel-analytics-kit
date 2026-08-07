@@ -147,6 +147,24 @@ def test_revenue_values_are_synthetic_rounded_and_in_range(generated: Path) -> N
     )
 
 
+def test_every_synthetic_win_has_one_revenue_row(generated: Path) -> None:
+    revenue = _rows(generated / "revenue.csv")
+    revenue_contacts = [row["contact_hash"] for row in revenue]
+    marketplace_wins = [
+        row["contact_hash"]
+        for row in _rows(generated / "marketplace_proposals.csv")
+        if row["hired_at"]
+    ]
+
+    assert len(revenue_contacts) == len(set(revenue_contacts))
+    assert set(marketplace_wins).issubset(revenue_contacts)
+    assert all(
+        row["channel"] == "services_marketplace"
+        for row in revenue
+        if row["contact_hash"] in marketplace_wins
+    )
+
+
 def test_seed_override_changes_output(tmp_path: Path) -> None:
     first = tmp_path / "first"
     second = tmp_path / "second"
@@ -163,4 +181,3 @@ def test_checked_in_raw_data_matches_generator(tmp_path: Path) -> None:
     checked_in = REPO_ROOT / "data" / "raw"
     for filename in CSV_FIELDS:
         assert _digest(checked_in / filename) == _digest(regenerated / filename)
-

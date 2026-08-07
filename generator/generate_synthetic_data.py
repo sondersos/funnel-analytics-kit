@@ -352,6 +352,18 @@ def generate_dataset(
                 "outcome": outcome,
             }
         )
+        if hired is not None:
+            revenue_sequence += 1
+            revenue_rows.append(
+                {
+                    "revenue_id": "rev_{:06d}".format(revenue_sequence),
+                    "contact_hash": contact,
+                    "channel": "services_marketplace",
+                    "signed_at": _timestamp(hired),
+                    "amount_usd": _money(config["revenue"], rng),
+                    "status": "signed",
+                }
+            )
 
     output_dir = Path(output_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
@@ -394,4 +406,3 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-

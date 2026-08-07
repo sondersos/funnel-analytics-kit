@@ -98,12 +98,12 @@ jobs:
 
       - name: Build Evidence sources
         working-directory: dashboard
-        run: npm run sources
+        run: npm run sources:strict
 
       - name: Build static Evidence site
         working-directory: dashboard
         run: |
-          npm run build
+          npm run build:strict
           test -f build/index.html
 
       - name: Upload dbt documentation

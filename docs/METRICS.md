@@ -92,21 +92,21 @@ Grain: `event_date × channel × lane × stage`.
 
 ### `fct_channel_conversion`
 
-Grain: `week_start × channel × from_stage × to_stage`, where the week is anchored to the `from_stage` event.
+Grain: `week_start × channel × from_stage × to_stage`. A complete week-channel-transition spine is emitted, including zero-entry transitions.
 
 | Required column | Type | Contract |
 |---|---|---|
-| `week_start` | date | ISO week of entry into `from_stage` |
+| `week_start` | date | ISO week containing both observed stages for converted contacts |
 | `channel` | text | Channel key |
 | `lane` | text | Funnel lane |
 | `from_stage` | text | Denominator stage |
 | `to_stage` | text | Immediately subsequent stage |
 | `from_stage_order` | integer | Order of denominator stage |
 | `eligible_contacts` | integer | Distinct contacts reaching `from_stage` in the week |
-| `converted_contacts` | integer | Members of that eligible set later reaching `to_stage` |
+| `converted_contacts` | integer | Members of that eligible set reaching `to_stage` in the same ISO week |
 | `conversion_rate` | decimal | `converted_contacts / eligible_contacts` |
 | `median_days_in_stage` | decimal | Median elapsed days for progressed contacts |
-| `trailing_4_week_conversion_rate` | decimal | Weighted rate across the current modeled entry week and preceding three weeks |
+| `trailing_4_week_conversion_rate` | decimal | Weighted rate across the current modeled week and preceding three weeks |
 | `is_trailing_4_week_bottleneck` | boolean | Lowest eligible four-week transition for the channel and lane |
 
 ### `mart_weekly_leading_lagging`
@@ -154,20 +154,20 @@ Which stage transition is converting efficiently for a channel, and which transi
 
 ### Definition
 
-For channel `c`, immediate transition `N → N+1`, and ISO entry week `w`:
+For channel `c`, immediate transition `N → N+1`, and ISO week `w`:
 
 ```text
 eligible_contacts(c, N, w)
   = distinct contacts whose stage N event occurs in week w
 
 converted_contacts(c, N→N+1, w)
-  = members of eligible_contacts who have a later stage N+1 event
+  = members of eligible_contacts who have a later stage N+1 event in week w
 
 stage_conversion_rate
   = converted_contacts / eligible_contacts
 ```
 
-The numerator is a subset of the denominator. `to_stage` must be the immediate next stage in the same lane. Progress may happen after the entry week; `week_start` remains anchored to entry into `from_stage`.
+The numerator is a subset of the denominator. `to_stage` must be the immediate next stage in the same lane, and same-week progression follows the plan's explicitly weekly metric definition. A contact that progresses in a later week remains in the original week's denominator but is not counted in that week's numerator; cohort curves are the governed view for eventual progression over time.
 
 ### Inclusion and exclusion
 
@@ -179,7 +179,7 @@ The numerator is a subset of the denominator. `to_stage` must be the immediate n
 
 ### Null behavior
 
-If `eligible_contacts = 0`, no conversion row is emitted. Any emitted `conversion_rate` has a positive denominator.
+The complete spine emits a row when `eligible_contacts = 0`; `conversion_rate` is then `NULL` and both counts are zero.
 
 ### Exact SQL source
 
@@ -194,10 +194,11 @@ If `eligible_contacts = 0`, no conversion row is emitted. Any emitted `conversio
 - `eligible_contacts > 0`
 - `converted_contacts >= 0`
 - `converted_contacts <= eligible_contacts`
+- every modeled week-channel pair contains every transition in its lane
 - non-null rates are between 0 and 1 inclusive
 - `to_stage` resolves to `from_stage_order + 1` in the lane stage map
 - grouping key is unique
-- executable tests: `assert_conversion_counts_consistent.sql` and `assert_conversion_rate_bounds.sql`
+- executable tests: `assert_conversion_counts_consistent.sql`, `assert_conversion_rate_bounds.sql`, and `assert_conversion_transition_spine_complete.sql`
 
 ## Metric 2: Time in stage
 
@@ -214,7 +215,7 @@ elapsed_days = (to_stage.event_ts - from_stage.event_ts) / 24 hours
 time_in_stage = median(elapsed_days)
 ```
 
-The median is calculated at the same weekly channel-transition grain as stage conversion, anchored to the `from_stage` entry week.
+The median is calculated at the same weekly channel-transition grain as stage conversion and therefore covers same-week progression only.
 
 ### Inclusion and exclusion
 
@@ -251,7 +252,7 @@ Which transition is the current limiting constraint for each channel?
 
 ### Definition
 
-For each modeled `from_stage` entry week, use that week and the preceding three calendar weeks. For each eligible channel-transition:
+For each modeled ISO week, use that week and the preceding three calendar weeks. For each eligible channel-transition:
 
 ```text
 trailing_4_week_conversion_rate
@@ -398,7 +399,7 @@ cumulative_conversion_rate
   = reached_contacts / cohort_size
 ```
 
-Content/DM dashboard targets are `Call Held` and `Client Signed`. The marketplace target is `Hired`.
+Content/DM dashboard targets are `Call Held` and `Client Signed`. Marketplace targets are `Interview` and `Hired`.
 
 ### Inclusion and exclusion
 
