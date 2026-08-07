@@ -1,0 +1,118 @@
+name: Deploy Evidence to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+env:
+  PYTHON_VERSION: "3.12"
+  NODE_VERSION: "20.19.5"
+  DBT_PROFILES_DIR: ${{ github.workspace }}/transform
+
+jobs:
+  build:
+    name: Build static Evidence site
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
+      - name: Configure GitHub Pages
+        id: pages
+        uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
+
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+
+      - name: Install data pipeline dependencies
+        run: |
+          python -m pip install --upgrade "pip==26.0.1"
+          python -m pip install \
+            "dbt-core==1.10.22" \
+            "dbt-duckdb==1.10.0" \
+            "duckdb==1.4.5" \
+            "pandas==2.3.3" \
+            "PyYAML==6.0.3"
+
+      - name: Prepare local dbt profile
+        working-directory: transform
+        run: |
+          mkdir -p ../data/warehouse
+          cp profiles.yml.example profiles.yml
+
+      - name: Generate reproducible synthetic data
+        run: python generator/generate_synthetic_data.py
+
+      - name: Ingest raw data into DuckDB
+        run: |
+          python ingestion/load_raw.py
+          test -f data/warehouse/funnel.duckdb
+
+      - name: Install dbt packages
+        working-directory: transform
+        run: |
+          if [[ -f packages.yml || -f dependencies.yml ]]; then
+            dbt deps --profiles-dir .
+          fi
+
+      - name: Build and test dbt project
+        working-directory: transform
+        run: dbt build --profiles-dir .
+
+      - name: Set up Node.js
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: dashboard/package-lock.json
+
+      - name: Install Evidence dependencies
+        working-directory: dashboard
+        run: npm ci
+
+      - name: Build Evidence sources and static site
+        working-directory: dashboard
+        env:
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          EVIDENCE_BUILD_DIR: ./build/${{ github.event.repository.name }}
+        run: |
+          npm run sources
+          npm run build
+          test -f "build/${{ github.event.repository.name }}/index.html"
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
+        with:
+          path: dashboard/build/${{ github.event.repository.name }}
+
+  deploy:
+    name: Publish to GitHub Pages
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy GitHub Pages artifact
+        id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
