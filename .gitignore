@@ -21,6 +21,7 @@ transform/target/
 transform/logs/
 transform/dbt_packages/
 transform/profiles.yml
+transform/.user.yml
 
 # Evidence / Node artifacts (owned by the dashboard integration)
 dashboard/node_modules/
@@ -31,4 +32,3 @@ dashboard/build/
 .DS_Store
 .idea/
 .vscode/
-
