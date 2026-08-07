@@ -5,12 +5,14 @@
 [![dbt](https://img.shields.io/badge/dbt-core-FF694B)](https://www.getdbt.com/)
 [![DuckDB](https://img.shields.io/badge/DuckDB-local-FFF000)](https://duckdb.org/)
 [![Evidence](https://img.shields.io/badge/Evidence.dev-BI_as_code-0f766e)](https://evidence.dev/)
+[![CI](https://github.com/sondersos/funnel-analytics-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/sondersos/funnel-analytics-kit/actions/workflows/ci.yml)
+[![Deploy](https://github.com/sondersos/funnel-analytics-kit/actions/workflows/deploy.yml/badge.svg)](https://github.com/sondersos/funnel-analytics-kit/actions/workflows/deploy.yml)
 
 An open-source, code-first funnel analytics layer for solo and small B2B service businesses. It turns scattered content, direct-message, marketplace, call, and revenue activity into one tested funnel model with SQL-defined metrics and a static BI dashboard.
 
-> **Dashboard:** GitHub Pages deployment target (pending first successful deploy): `https://sondersos.github.io/funnel-analytics-kit/`
+> **Live dashboard:** [https://sondersos.github.io/funnel-analytics-kit/](https://sondersos.github.io/funnel-analytics-kit/)
 
-No live URL is claimed yet. The dashboard is designed to publish at that path after CI builds the warehouse and deploys the Evidence static site. The screenshots below were captured from the repository's synthetic local build.
+GitHub Actions rebuilds the synthetic warehouse, runs the governed tests, and deploys the Evidence static site after a successful `main` CI run. The screenshots below were captured from the same synthetic build path.
 
 ---
 
@@ -30,14 +32,13 @@ Each outbound channel reports a different vanity metric, so small service busine
 
 ## Quick start
 
-From this local checkout:
+From a fresh clone:
 
 ```bash
-cd /path/to/funnel-analytics-kit
+git clone https://github.com/sondersos/funnel-analytics-kit.git
+cd funnel-analytics-kit
 make demo
 ```
-
-After the public repository exists, the equivalent fresh-clone command will be `git clone https://github.com/sondersos/funnel-analytics-kit.git`. That URL is intentionally not presented as working while GitHub returns 404.
 
 `make demo` creates a local Python environment, regenerates deterministic synthetic sources, loads DuckDB, builds and tests dbt models, generates dbt docs, installs the dashboard dependencies, and builds the Evidence site.
 
