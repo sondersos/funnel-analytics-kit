@@ -1,0 +1,9 @@
+funnel_analytics_kit:
+  target: "{{ env_var('DBT_TARGET', 'dev') }}"
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('FUNNEL_DUCKDB_PATH', '../data/warehouse/funnel.duckdb') }}"
+      schema: main
+      threads: 4
+

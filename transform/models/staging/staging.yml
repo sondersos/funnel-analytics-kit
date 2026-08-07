@@ -1,0 +1,99 @@
+version: 2
+
+models:
+  - name: stg_content
+    columns:
+      - name: touch_id
+        tests: [not_null, unique]
+      - name: contact_hash
+        tests: [not_null, unique]
+      - name: channel
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [organic_content]
+      - name: impression_at
+        tests: [not_null]
+      - name: hours_spent
+        tests: [not_null, non_negative]
+
+  - name: stg_outreach
+    columns:
+      - name: activity_id
+        tests: [not_null, unique]
+      - name: contact_hash
+        tests: [not_null]
+      - name: channel
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [organic_content, direct_message]
+      - name: hours_spent
+        tests: [not_null, non_negative]
+      - name: outcome
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [open, lost, won]
+
+  - name: stg_proposals
+    columns:
+      - name: proposal_id
+        tests: [not_null, unique]
+      - name: contact_hash
+        tests: [not_null, unique]
+      - name: channel
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [services_marketplace]
+      - name: proposal_sent_at
+        tests: [not_null]
+      - name: hours_spent
+        tests: [not_null, non_negative]
+      - name: outcome
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [open, lost, won]
+
+  - name: stg_calls
+    columns:
+      - name: call_id
+        tests: [not_null, unique]
+      - name: contact_hash
+        tests: [not_null]
+      - name: booked_at
+        tests: [not_null]
+      - name: duration_minutes
+        tests: [not_null, non_negative]
+      - name: hours_spent
+        tests: [not_null, non_negative]
+      - name: outcome
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [held, no_show]
+
+  - name: stg_revenue
+    columns:
+      - name: revenue_id
+        tests: [not_null, unique]
+      - name: contact_hash
+        tests: [not_null, unique]
+      - name: signed_at
+        tests: [not_null]
+      - name: amount_usd
+        tests: [not_null, non_negative]
+      - name: status
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [signed]

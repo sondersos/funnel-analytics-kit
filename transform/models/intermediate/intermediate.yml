@@ -1,0 +1,57 @@
+version: 2
+
+models:
+  - name: int_funnel_events
+    description: Canonical one-row-per-contact-stage-event contract across both funnel lanes.
+    columns:
+      - name: event_id
+        tests: [not_null, unique]
+      - name: contact_hash
+        tests: [not_null]
+      - name: channel
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [organic_content, direct_message, services_marketplace]
+      - name: lane
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [content_dm, marketplace]
+      - name: stage
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - Impression
+                  - Profile View
+                  - Engagement
+                  - Conversation Started
+                  - Qualified Lead
+                  - Call Booked
+                  - Call Held
+                  - Proposal Sent
+                  - Client Signed
+                  - Reply
+                  - Interview
+                  - Hired
+      - name: stage_order
+        tests:
+          - not_null
+          - accepted_range:
+              arguments:
+                min_value: 1
+                max_value: 9
+      - name: event_ts
+        tests: [not_null]
+      - name: source_detail
+        tests: [not_null]
+      - name: terminal_state
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [open, lost, won]
