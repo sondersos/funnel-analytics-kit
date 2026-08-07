@@ -1,0 +1,193 @@
+version: 2
+
+models:
+  - name: dim_channel
+    columns:
+      - name: channel_key
+        tests: [not_null, unique]
+      - name: channel
+        tests: [not_null, unique]
+      - name: lane
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [content_dm, marketplace]
+      - name: description
+        tests: [not_null]
+
+  - name: dim_date
+    columns:
+      - name: date_key
+        tests: [not_null, unique]
+      - name: date_day
+        tests: [not_null, unique]
+      - name: week_start
+        tests: [not_null]
+      - name: iso_year
+        tests: [not_null, non_negative]
+      - name: iso_week
+        tests:
+          - not_null
+          - accepted_range:
+              arguments:
+                min_value: 1
+                max_value: 53
+
+  - name: fct_funnel_events
+    columns:
+      - name: event_id
+        tests: [not_null, unique]
+      - name: contact_hash
+        tests: [not_null]
+      - name: channel_key
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_channel')
+                field: channel_key
+      - name: date_key
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_key
+      - name: stage_order
+        tests: [not_null, non_negative]
+      - name: event_ts
+        tests: [not_null]
+      - name: terminal_state
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [open, lost, won]
+      - name: days_in_stage
+        tests: [non_negative]
+
+  - name: fct_funnel_daily
+    columns:
+      - name: daily_funnel_key
+        tests: [not_null, unique]
+      - name: date_key
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_key
+      - name: week_start
+        tests: [not_null]
+      - name: channel_key
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_channel')
+                field: channel_key
+      - name: event_count
+        tests: [not_null, non_negative]
+      - name: contact_count
+        tests: [not_null, non_negative]
+      - name: won_event_count
+        tests: [not_null, non_negative]
+
+  - name: fct_channel_conversion
+    columns:
+      - name: conversion_key
+        tests: [not_null, unique]
+      - name: week_start
+        tests: [not_null]
+      - name: channel
+        tests: [not_null]
+      - name: from_stage
+        tests: [not_null]
+      - name: to_stage
+        tests: [not_null]
+      - name: eligible_contacts
+        tests: [not_null, non_negative]
+      - name: converted_contacts
+        tests: [not_null, non_negative]
+      - name: conversion_rate
+        tests:
+          - not_null
+          - accepted_range:
+              arguments:
+                min_value: 0
+                max_value: 1
+      - name: median_days_in_stage
+        tests: [non_negative]
+      - name: trailing_4_week_conversion_rate
+        tests:
+          - not_null
+          - accepted_range:
+              arguments:
+                min_value: 0
+                max_value: 1
+      - name: is_trailing_4_week_bottleneck
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [true, false]
+
+  - name: mart_weekly_leading_lagging
+    columns:
+      - name: weekly_metric_key
+        tests: [not_null, unique]
+      - name: week_start
+        tests: [not_null]
+      - name: channel
+        tests: [not_null]
+      - name: lane
+        tests: [not_null]
+      - name: reach_count
+        tests: [not_null, non_negative]
+      - name: engagement_count
+        tests: [not_null, non_negative]
+      - name: reply_count
+        tests: [not_null, non_negative]
+      - name: calls_booked_count
+        tests: [not_null, non_negative]
+      - name: leading_indicator_total
+        tests: [not_null, non_negative]
+      - name: clients_signed_count
+        tests: [not_null, non_negative]
+      - name: lagging_signed_revenue
+        tests: [not_null, non_negative]
+      - name: activity_hours
+        tests: [not_null, non_negative]
+      - name: cac_proxy_hours
+        tests: [non_negative]
+
+  - name: mart_cohort_conversion
+    columns:
+      - name: cohort_metric_key
+        tests: [not_null, unique]
+      - name: cohort_week
+        tests: [not_null]
+      - name: channel
+        tests: [not_null]
+      - name: lane
+        tests: [not_null]
+      - name: target_stage
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [Call Held, Client Signed, Interview, Hired]
+      - name: week_offset
+        tests: [not_null, non_negative]
+      - name: cohort_size
+        tests: [not_null, non_negative]
+      - name: reached_contacts
+        tests: [not_null, non_negative]
+      - name: cumulative_conversion_rate
+        tests:
+          - not_null
+          - accepted_range:
+              arguments:
+                min_value: 0
+                max_value: 1

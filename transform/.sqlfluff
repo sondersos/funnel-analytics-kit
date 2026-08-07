@@ -1,0 +1,11 @@
+[sqlfluff]
+dialect = duckdb
+templater = dbt
+rules = CP01, LT05, LT12
+max_line_length = 140
+
+[sqlfluff:templater:dbt]
+project_dir = .
+profiles_dir = .
+profile = funnel_analytics_kit
+target = dev
